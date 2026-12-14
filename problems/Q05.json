@@ -1,0 +1,37 @@
+{
+  "id": "Q05",
+  "title": "Matrix Multiplication",
+  "file": "matrix_ops.py",
+  "targetSymbol": "matrix_multiply",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "Q04"
+  ],
+  "importsFrom": [
+    "matrix_transpose (same file: matrix_ops.py)"
+  ],
+  "description": "Write matrix_multiply in matrix_ops.py to multiply two 2D matrices A (m x k) and B (k x n). Raise ValueError if inner dimensions do not match or inputs are empty.",
+  "mathHint": "C_{i, j} = sum_{t=0}^{k-1} A_{i, t} * B_{t, j}\n\nTip: Transposing B first lets you take dot products of rows cleanly.",
+  "io": {
+    "inputs": [
+      {
+        "name": "a",
+        "type": "list[list[float]]",
+        "description": "Left matrix of shape (m, k)"
+      },
+      {
+        "name": "b",
+        "type": "list[list[float]]",
+        "description": "Right matrix of shape (k, n)"
+      }
+    ],
+    "output": {
+      "type": "list[list[float]]",
+      "description": "Product matrix of shape (m, n)"
+    },
+    "example": "matrix_multiply([[1, 2], [3, 4]], [[5, 6], [7, 8]]) -> [[19, 22], [43, 50]]"
+  },
+  "problemFile": "problems/Q05.json",
+  "testFile": "tests/test_Q05.py"
+}

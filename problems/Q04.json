@@ -1,0 +1,27 @@
+{
+  "id": "Q04",
+  "title": "Matrix Transpose",
+  "file": "matrix_ops.py",
+  "targetSymbol": "matrix_transpose",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Write matrix_transpose in matrix_ops.py. Given a 2D rectangular matrix of shape (m, n), return its transpose of shape (n, m). Return [] for an empty matrix.",
+  "mathHint": "(A^T)_{j, i} = A_{i, j}  for 0 <= i < m, 0 <= j < n",
+  "io": {
+    "inputs": [
+      {
+        "name": "matrix",
+        "type": "list[list[float]]",
+        "description": "2D rectangular matrix of shape (m, n)"
+      }
+    ],
+    "output": {
+      "type": "list[list[float]]",
+      "description": "Transposed 2D matrix of shape (n, m)"
+    },
+    "example": "matrix_transpose([[1, 2, 3], [4, 5, 6]]) -> [[1, 4], [2, 5], [3, 6]]"
+  },
+  "problemFile": "problems/Q04.json",
+  "testFile": "tests/test_Q04.py"
+}

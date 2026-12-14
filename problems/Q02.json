@@ -1,0 +1,38 @@
+{
+  "id": "Q02",
+  "title": "Calculate Variance",
+  "file": "math_utils.py",
+  "targetSymbol": "calculate_variance",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "Q01"
+  ],
+  "importsFrom": [
+    "calculate_mean (same file: math_utils.py)"
+  ],
+  "description": "Write calculate_variance in math_utils.py to compute population variance (ddof=0) or sample variance (ddof=1) using your calculate_mean helper. Raise ValueError if len(values) <= ddof.",
+  "mathHint": "sigma^2 = (1 / (n - ddof)) * sum_{i=1}^{n} (x_i - mu)^2\n\nwhere mu = calculate_mean(values).",
+  "io": {
+    "inputs": [
+      {
+        "name": "values",
+        "type": "list[float]",
+        "description": "List of numerical values"
+      },
+      {
+        "name": "ddof",
+        "type": "int",
+        "default": "0",
+        "description": "Delta degrees of freedom (0 for population, 1 for sample)"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Variance of values"
+    },
+    "example": "calculate_variance([2.0, 4.0, 4.0, 4.0, 5.0, 5.0, 7.0, 9.0]) -> 4.0"
+  },
+  "problemFile": "problems/Q02.json",
+  "testFile": "tests/test_Q02.py"
+}

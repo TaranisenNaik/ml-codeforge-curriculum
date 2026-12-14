@@ -1,0 +1,27 @@
+{
+  "id": "Q10",
+  "title": "Sigmoid Activation",
+  "file": "activations.py",
+  "targetSymbol": "sigmoid",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Write a numerically stable sigmoid function in activations.py that accepts either a single float or a list of floats and returns the same shape.",
+  "mathHint": "sigmoid(x) = 1 / (1 + exp(-x))\n\nFor numerical stability when x < 0: sigmoid(x) = exp(x) / (1 + exp(x))",
+  "io": {
+    "inputs": [
+      {
+        "name": "x",
+        "type": "float | list[float]",
+        "description": "Scalar float or list of floats"
+      }
+    ],
+    "output": {
+      "type": "float | list[float]",
+      "description": "Sigmoid output in (0, 1), matching input type"
+    },
+    "example": "sigmoid(0.0) -> 0.5\nsigmoid([-1.0, 0.0, 1.0]) -> [0.268941, 0.5, 0.731059]"
+  },
+  "problemFile": "problems/Q10.json",
+  "testFile": "tests/test_Q10.py"
+}

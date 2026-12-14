@@ -1,0 +1,71 @@
+{
+  "id": "Q07",
+  "title": "Standardization",
+  "file": "preprocessing.py",
+  "targetSymbol": "StandardScaler",
+  "kind": "class",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "Q01",
+    "Q03"
+  ],
+  "importsFrom": [
+    "from math_utils import calculate_mean, calculate_std"
+  ],
+  "description": "Write a StandardScaler class in preprocessing.py with fit, transform, and fit_transform methods by importing calculate_mean and calculate_std from math_utils.py. If std == 0, return 0.0 for every element.",
+  "mathHint": "z = (x - mu) / sigma\n\nwhere mu = calculate_mean(data) and sigma = calculate_std(data).",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "StandardScaler",
+      "description": "Stateful z-score scaler class"
+    },
+    "methods": [
+      {
+        "name": "fit(self, data)",
+        "inputs": [
+          {
+            "name": "data",
+            "type": "list[float]",
+            "description": "1D training data to compute mean and std"
+          }
+        ],
+        "output": {
+          "type": "StandardScaler (self)",
+          "description": "Returns self for method chaining"
+        }
+      },
+      {
+        "name": "transform(self, data)",
+        "inputs": [
+          {
+            "name": "data",
+            "type": "list[float]",
+            "description": "1D data to standardize"
+          }
+        ],
+        "output": {
+          "type": "list[float]",
+          "description": "Standardized z-score values"
+        }
+      },
+      {
+        "name": "fit_transform(self, data)",
+        "inputs": [
+          {
+            "name": "data",
+            "type": "list[float]",
+            "description": "1D data to fit and standardize"
+          }
+        ],
+        "output": {
+          "type": "list[float]",
+          "description": "Standardized z-score values"
+        }
+      }
+    ],
+    "example": "StandardScaler().fit_transform([2.0, 4.0, 6.0]) -> [-1.2247, 0.0, 1.2247]"
+  },
+  "problemFile": "problems/Q07.json",
+  "testFile": "tests/test_Q07.py"
+}

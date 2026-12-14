@@ -1,0 +1,27 @@
+{
+  "id": "Q01",
+  "title": "Calculate Mean",
+  "file": "math_utils.py",
+  "targetSymbol": "calculate_mean",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Write a function calculate_mean from scratch in math_utils.py that computes the arithmetic mean of a non-empty list of numbers. Raise ValueError if the list is empty.",
+  "mathHint": "mu = (1 / n) * sum_{i=1}^{n} x_i\n\nRaise ValueError if len(values) == 0.",
+  "io": {
+    "inputs": [
+      {
+        "name": "values",
+        "type": "list[float]",
+        "description": "Non-empty list of numerical values"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Arithmetic mean of values"
+    },
+    "example": "calculate_mean([1.0, 2.0, 3.0, 4.0]) -> 2.5"
+  },
+  "problemFile": "problems/Q01.json",
+  "testFile": "tests/test_Q01.py"
+}

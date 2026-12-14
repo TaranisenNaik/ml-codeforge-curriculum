@@ -1,0 +1,119 @@
+{
+  "version": "1.0.0",
+  "name": "ML Core Foundations (Q01-Q10)",
+  "problems": [
+    {
+      "id": "Q01",
+      "order": 1,
+      "title": "Calculate Mean",
+      "file": "math_utils.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/Q01.json",
+      "testFile": "tests/test_Q01.py"
+    },
+    {
+      "id": "Q02",
+      "order": 2,
+      "title": "Calculate Variance",
+      "file": "math_utils.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "Q01"
+      ],
+      "problemFile": "problems/Q02.json",
+      "testFile": "tests/test_Q02.py"
+    },
+    {
+      "id": "Q03",
+      "order": 3,
+      "title": "Calculate Standard Deviation",
+      "file": "math_utils.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "Q02"
+      ],
+      "problemFile": "problems/Q03.json",
+      "testFile": "tests/test_Q03.py"
+    },
+    {
+      "id": "Q04",
+      "order": 4,
+      "title": "Matrix Transpose",
+      "file": "matrix_ops.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/Q04.json",
+      "testFile": "tests/test_Q04.py"
+    },
+    {
+      "id": "Q05",
+      "order": 5,
+      "title": "Matrix Multiplication",
+      "file": "matrix_ops.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "Q04"
+      ],
+      "problemFile": "problems/Q05.json",
+      "testFile": "tests/test_Q05.py"
+    },
+    {
+      "id": "Q06",
+      "order": 6,
+      "title": "Min-Max Scaling",
+      "file": "preprocessing.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/Q06.json",
+      "testFile": "tests/test_Q06.py"
+    },
+    {
+      "id": "Q07",
+      "order": 7,
+      "title": "Standardization",
+      "file": "preprocessing.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "Q01",
+        "Q03"
+      ],
+      "problemFile": "problems/Q07.json",
+      "testFile": "tests/test_Q07.py"
+    },
+    {
+      "id": "Q08",
+      "order": 8,
+      "title": "Mean Squared Error",
+      "file": "losses.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "Q01"
+      ],
+      "problemFile": "problems/Q08.json",
+      "testFile": "tests/test_Q08.py"
+    },
+    {
+      "id": "Q09",
+      "order": 9,
+      "title": "Mean Absolute Error",
+      "file": "losses.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "Q01"
+      ],
+      "problemFile": "problems/Q09.json",
+      "testFile": "tests/test_Q09.py"
+    },
+    {
+      "id": "Q10",
+      "order": 10,
+      "title": "Sigmoid Activation",
+      "file": "activations.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/Q10.json",
+      "testFile": "tests/test_Q10.py"
+    }
+  ]
+}

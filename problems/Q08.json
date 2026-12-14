@@ -1,0 +1,37 @@
+{
+  "id": "Q08",
+  "title": "Mean Squared Error",
+  "file": "losses.py",
+  "targetSymbol": "mean_squared_error",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "Q01"
+  ],
+  "importsFrom": [
+    "from math_utils import calculate_mean"
+  ],
+  "description": "Write mean_squared_error in losses.py using calculate_mean from math_utils. Raise ValueError if y_true and y_pred have different lengths or are empty.",
+  "mathHint": "MSE = (1 / n) * sum_{i=1}^{n} (y_true[i] - y_pred[i])^2",
+  "io": {
+    "inputs": [
+      {
+        "name": "y_true",
+        "type": "list[float]",
+        "description": "Ground-truth target values"
+      },
+      {
+        "name": "y_pred",
+        "type": "list[float]",
+        "description": "Predicted values (same length as y_true)"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Mean squared error"
+    },
+    "example": "mean_squared_error([3.0, -0.5, 2.0], [2.5, 0.0, 2.0]) -> 0.166666..."
+  },
+  "problemFile": "problems/Q08.json",
+  "testFile": "tests/test_Q08.py"
+}

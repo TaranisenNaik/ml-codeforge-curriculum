@@ -1,0 +1,65 @@
+{
+  "id": "Q06",
+  "title": "Min-Max Scaling",
+  "file": "preprocessing.py",
+  "targetSymbol": "MinMaxScaler",
+  "kind": "class",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Write a MinMaxScaler class in preprocessing.py with fit, transform, and fit_transform methods that scales 1D float data into [0.0, 1.0]. If all values are identical (max == min), return 0.0 for every element.",
+  "mathHint": "x_scaled = (x - x_min) / (x_max - x_min)\n\nIf x_max == x_min, return 0.0 for all elements.",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "MinMaxScaler",
+      "description": "Stateful scaler class"
+    },
+    "methods": [
+      {
+        "name": "fit(self, data)",
+        "inputs": [
+          {
+            "name": "data",
+            "type": "list[float]",
+            "description": "1D training data to compute min and max"
+          }
+        ],
+        "output": {
+          "type": "MinMaxScaler (self)",
+          "description": "Returns self for method chaining"
+        }
+      },
+      {
+        "name": "transform(self, data)",
+        "inputs": [
+          {
+            "name": "data",
+            "type": "list[float]",
+            "description": "1D data to scale using fitted min/max"
+          }
+        ],
+        "output": {
+          "type": "list[float]",
+          "description": "Scaled values in [0.0, 1.0]"
+        }
+      },
+      {
+        "name": "fit_transform(self, data)",
+        "inputs": [
+          {
+            "name": "data",
+            "type": "list[float]",
+            "description": "1D data to fit and immediately transform"
+          }
+        ],
+        "output": {
+          "type": "list[float]",
+          "description": "Scaled values in [0.0, 1.0]"
+        }
+      }
+    ],
+    "example": "MinMaxScaler().fit_transform([10.0, 20.0, 30.0]) -> [0.0, 0.5, 1.0]"
+  },
+  "problemFile": "problems/Q06.json",
+  "testFile": "tests/test_Q06.py"
+}

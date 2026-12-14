@@ -1,0 +1,37 @@
+{
+  "id": "Q09",
+  "title": "Mean Absolute Error",
+  "file": "losses.py",
+  "targetSymbol": "mean_absolute_error",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "Q01"
+  ],
+  "importsFrom": [
+    "from math_utils import calculate_mean"
+  ],
+  "description": "Write mean_absolute_error in losses.py using calculate_mean from math_utils. Raise ValueError if y_true and y_pred have different lengths or are empty.",
+  "mathHint": "MAE = (1 / n) * sum_{i=1}^{n} |y_true[i] - y_pred[i]|",
+  "io": {
+    "inputs": [
+      {
+        "name": "y_true",
+        "type": "list[float]",
+        "description": "Ground-truth target values"
+      },
+      {
+        "name": "y_pred",
+        "type": "list[float]",
+        "description": "Predicted values (same length as y_true)"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Mean absolute error"
+    },
+    "example": "mean_absolute_error([3.0, -0.5, 2.0], [2.5, 0.0, 2.0]) -> 0.333333..."
+  },
+  "problemFile": "problems/Q09.json",
+  "testFile": "tests/test_Q09.py"
+}
