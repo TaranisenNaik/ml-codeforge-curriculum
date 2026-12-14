@@ -1,0 +1,36 @@
+{
+  "id": "G002",
+  "stage": "Stage 2 \u2013 Machine Learning foundations",
+  "module": "Module 6: Gradients and optimization",
+  "title": "Calculate MSE Gradient",
+  "file": "regression_gradients.py",
+  "targetSymbol": "mse_gradient",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "L001"
+  ],
+  "description": "Implement mse_gradient(y_true, y_pred) in regression_gradients.py returning d(MSE)/d(y_pred).",
+  "mathHint": "d(MSE)/d(y_pred_i) = (2 / n) * (y_pred_i - y_true_i)",
+  "io": {
+    "inputs": [
+      {
+        "name": "y_true",
+        "type": "list[float]",
+        "description": "Ground-truth targets"
+      },
+      {
+        "name": "y_pred",
+        "type": "list[float]",
+        "description": "Predictions"
+      }
+    ],
+    "output": {
+      "type": "list[float]",
+      "description": "Gradient vector w.r.t. y_pred"
+    },
+    "example": "mse_gradient([1.0, 2.0], [2.0, 4.0]) -> [1.0, 2.0]"
+  },
+  "problemFile": "problems/G002.json",
+  "testFile": "tests/test_G002.py"
+}

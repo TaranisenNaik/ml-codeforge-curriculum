@@ -1,0 +1,61 @@
+{
+  "id": "G007",
+  "stage": "Stage 2 \u2013 Machine Learning foundations",
+  "module": "Module 6: Gradients and optimization",
+  "title": "Implement Stochastic Gradient Descent",
+  "file": "optimizers.py",
+  "targetSymbol": "SGD",
+  "kind": "class",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "G006"
+  ],
+  "description": "Implement SGD(lr=0.01) optimizer class in optimizers.py with step(params, grads).",
+  "mathHint": "theta <- theta - lr * grad",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "SGD",
+      "description": "SGD optimizer"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, lr=0.01)",
+        "inputs": [
+          {
+            "name": "lr",
+            "type": "float",
+            "default": "0.01",
+            "description": "Learning rate"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "step(self, params, grads)",
+        "inputs": [
+          {
+            "name": "params",
+            "type": "np.ndarray",
+            "description": "Parameters"
+          },
+          {
+            "name": "grads",
+            "type": "np.ndarray",
+            "description": "Gradients"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "Updated parameters"
+        }
+      }
+    ],
+    "example": "SGD(0.1).step(np.array([1.0]), np.array([2.0])) -> array([0.8])"
+  },
+  "problemFile": "problems/G007.json",
+  "testFile": "tests/test_G007.py"
+}

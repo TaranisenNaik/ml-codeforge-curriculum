@@ -1,0 +1,47 @@
+{
+  "id": "N007",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 10: Neural network components",
+  "title": "Implement Dropout Forward Pass",
+  "file": "regularization.py",
+  "targetSymbol": "dropout_forward",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [],
+  "description": "Implement inverted dropout_forward(X, p=0.5, training=True, seed=None) in regularization.py returning (out, mask). In eval mode (training=False), return (X, ones).",
+  "mathHint": "mask = (rand(X.shape) >= p) / (1 - p)\nout = X * mask  (in training mode)",
+  "io": {
+    "inputs": [
+      {
+        "name": "X",
+        "type": "np.ndarray",
+        "description": "Activations"
+      },
+      {
+        "name": "p",
+        "type": "float",
+        "default": "0.5",
+        "description": "Drop probability in [0, 1)"
+      },
+      {
+        "name": "training",
+        "type": "bool",
+        "default": "True",
+        "description": "Training flag"
+      },
+      {
+        "name": "seed",
+        "type": "int | None",
+        "default": "None",
+        "description": "Seed"
+      }
+    ],
+    "output": {
+      "type": "tuple[np.ndarray, np.ndarray]",
+      "description": "(output, mask)"
+    },
+    "example": "out, mask = dropout_forward(X, p=0.5, training=True, seed=0)"
+  },
+  "problemFile": "problems/N007.json",
+  "testFile": "tests/test_N007.py"
+}

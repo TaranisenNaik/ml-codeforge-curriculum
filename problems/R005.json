@@ -1,0 +1,80 @@
+{
+  "id": "R005",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 7: Regression algorithms",
+  "title": "Implement Polynomial Regression",
+  "file": "polynomial_regression.py",
+  "targetSymbol": "PolynomialRegression",
+  "kind": "class",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "P010",
+    "R004"
+  ],
+  "description": "Implement PolynomialRegression(degree=2) in polynomial_regression.py combining polynomial_features with linear regression.",
+  "mathHint": "Phi = polynomial_features(X, degree=degree)\nFit linear model on (Phi, y).",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "PolynomialRegression",
+      "description": "Polynomial regressor"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, degree=2)",
+        "inputs": [
+          {
+            "name": "degree",
+            "type": "int",
+            "default": "2",
+            "description": "Polynomial degree"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "fit(self, X, y)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "Features (n, d)"
+          },
+          {
+            "name": "y",
+            "type": "np.ndarray",
+            "description": "Targets (n,)"
+          }
+        ],
+        "output": {
+          "type": "PolynomialRegression",
+          "description": "self"
+        }
+      },
+      {
+        "name": "predict(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "Features (m, d)"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "Predictions (m,)"
+        }
+      }
+    ],
+    "example": "PolynomialRegression(degree=2).fit(X, y).predict([[4.0]])"
+  },
+  "problemFile": "problems/R005.json",
+  "testFile": "tests/test_R005.py",
+  "importsFrom": [
+    "from feature_engineering import polynomial_features",
+    "from linear_model import MultipleLinearRegression"
+  ]
+}

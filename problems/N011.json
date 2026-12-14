@@ -1,0 +1,70 @@
+{
+  "id": "N011",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 10: Neural network components",
+  "title": "Implement Sequential Model",
+  "file": "models.py",
+  "targetSymbol": "Sequential",
+  "kind": "class",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "N002",
+    "N003"
+  ],
+  "description": "Implement Sequential(layers) in models.py with forward(x) passing through layers in order and backward(grad) passing in reverse order.",
+  "mathHint": "forward: for layer in layers: x = layer.forward(x)\nbackward: for layer in reversed(layers): grad = layer.backward(grad)",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "Sequential",
+      "description": "Layer container"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, layers)",
+        "inputs": [
+          {
+            "name": "layers",
+            "type": "list",
+            "description": "Ordered layer objects with forward/backward"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "forward(self, x)",
+        "inputs": [
+          {
+            "name": "x",
+            "type": "np.ndarray",
+            "description": "Input"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "Output"
+        }
+      },
+      {
+        "name": "backward(self, grad)",
+        "inputs": [
+          {
+            "name": "grad",
+            "type": "np.ndarray",
+            "description": "Loss gradient"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "Input gradient"
+        }
+      }
+    ],
+    "example": "Sequential([layer1, layer2]).forward(x)"
+  },
+  "problemFile": "problems/N011.json",
+  "testFile": "tests/test_N011.py"
+}

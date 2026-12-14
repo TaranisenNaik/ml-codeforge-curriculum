@@ -1,0 +1,34 @@
+{
+  "id": "E001",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 9: Model evaluation",
+  "title": "Calculate Accuracy",
+  "file": "classification_metrics.py",
+  "targetSymbol": "accuracy_score",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Implement accuracy_score(y_true, y_pred) in classification_metrics.py.",
+  "mathHint": "Accuracy = (1 / n) * sum(y_true[i] == y_pred[i])",
+  "io": {
+    "inputs": [
+      {
+        "name": "y_true",
+        "type": "list",
+        "description": "True labels"
+      },
+      {
+        "name": "y_pred",
+        "type": "list",
+        "description": "Predicted labels"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Accuracy in [0, 1]"
+    },
+    "example": "accuracy_score([1, 0, 1, 1], [1, 0, 0, 1]) -> 0.75"
+  },
+  "problemFile": "problems/E001.json",
+  "testFile": "tests/test_E001.py"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "M001",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 1: NumPy and mathematical utilities",
+  "title": "Calculate Mean",
+  "file": "math_utils.py",
+  "targetSymbol": "calculate_mean",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Implement calculate_mean in math_utils.py to compute the arithmetic mean of a 1D list or NumPy array. Raise ValueError if empty.",
+  "mathHint": "mu = (1 / n) * sum_{i=1}^{n} x_i",
+  "io": {
+    "inputs": [
+      {
+        "name": "values",
+        "type": "list[float] | np.ndarray",
+        "description": "Non-empty 1D sequence of numbers"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Arithmetic mean"
+    },
+    "example": "calculate_mean([1.0, 2.0, 3.0, 4.0]) -> 2.5"
+  },
+  "problemFile": "problems/M001.json",
+  "testFile": "tests/test_M001.py"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "M013",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 1: NumPy and mathematical utilities",
+  "title": "Calculate Vector Dot Product",
+  "file": "matrix_ops.py",
+  "targetSymbol": "dot_product",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Implement dot_product in matrix_ops.py for two equal-length 1D vectors. Raise ValueError if lengths differ.",
+  "mathHint": "a \u00b7 b = sum_{i=1}^{n} a_i * b_i",
+  "io": {
+    "inputs": [
+      {
+        "name": "a",
+        "type": "list[float]",
+        "description": "First vector"
+      },
+      {
+        "name": "b",
+        "type": "list[float]",
+        "description": "Second vector"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Scalar dot product"
+    },
+    "example": "dot_product([1.0, 2.0, 3.0], [4.0, 5.0, 6.0]) -> 32.0"
+  },
+  "problemFile": "problems/M013.json",
+  "testFile": "tests/test_M013.py"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "D009",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 12: Advanced Deep Learning",
+  "title": "Implement Simple RNN Forward Pass",
+  "file": "rnn.py",
+  "targetSymbol": "SimpleRNN",
+  "kind": "class",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "M010",
+    "A004"
+  ],
+  "description": "Implement SimpleRNN(input_dim, hidden_dim, seed=42) in rnn.py with forward(X) processing sequence (T, input_dim) and returning (hidden_states, h_last).",
+  "mathHint": "h_t = tanh(x_t @ W_xh + h_{t-1} @ W_hh + b_h)",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "SimpleRNN",
+      "description": "Elman RNN"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, input_dim, hidden_dim, seed=42)",
+        "inputs": [
+          {
+            "name": "input_dim",
+            "type": "int",
+            "description": "Input size"
+          },
+          {
+            "name": "hidden_dim",
+            "type": "int",
+            "description": "Hidden size"
+          },
+          {
+            "name": "seed",
+            "type": "int",
+            "default": "42",
+            "description": "Seed"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "forward(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "Sequence (T, input_dim)"
+          }
+        ],
+        "output": {
+          "type": "tuple[np.ndarray, np.ndarray]",
+          "description": "(all_h of shape (T, H), h_last of shape (H,))"
+        }
+      }
+    ],
+    "example": "hs, h_last = SimpleRNN(4, 6).forward(np.ones((5, 4)))"
+  },
+  "problemFile": "problems/D009.json",
+  "testFile": "tests/test_D009.py"
+}

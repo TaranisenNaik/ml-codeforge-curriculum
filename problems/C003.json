@@ -1,0 +1,46 @@
+{
+  "id": "C003",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 8: Classification algorithms",
+  "title": "Calculate Logistic Regression Gradient",
+  "file": "logistic_regression.py",
+  "targetSymbol": "logistic_gradient",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "C002"
+  ],
+  "description": "Implement logistic_gradient(X, y, weights, bias) in logistic_regression.py returning (dw, db).",
+  "mathHint": "p = sigmoid(X @ w + b)\ndw = (1/n) * X^T @ (p - y)\ndb = (1/n) * sum(p - y)",
+  "io": {
+    "inputs": [
+      {
+        "name": "X",
+        "type": "np.ndarray",
+        "description": "Features (n, d)"
+      },
+      {
+        "name": "y",
+        "type": "np.ndarray",
+        "description": "Binary targets"
+      },
+      {
+        "name": "weights",
+        "type": "np.ndarray",
+        "description": "Weights (d,)"
+      },
+      {
+        "name": "bias",
+        "type": "float",
+        "description": "Bias"
+      }
+    ],
+    "output": {
+      "type": "tuple[np.ndarray, float]",
+      "description": "(dw, db)"
+    },
+    "example": "dw, db = logistic_gradient(X, y, w, b)"
+  },
+  "problemFile": "problems/C003.json",
+  "testFile": "tests/test_C003.py"
+}

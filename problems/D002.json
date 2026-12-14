@@ -1,0 +1,36 @@
+{
+  "id": "D002",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 12: Advanced Deep Learning",
+  "title": "Implement Positional Encoding",
+  "file": "positional_encoding.py",
+  "targetSymbol": "sinusoidal_positional_encoding",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "D001"
+  ],
+  "description": "Implement sinusoidal_positional_encoding(seq_len, d_model) in positional_encoding.py following Vaswani et al. (2017).",
+  "mathHint": "PE(pos, 2i) = sin(pos / 10000^(2i / d_model))\nPE(pos, 2i+1) = cos(pos / 10000^(2i / d_model))",
+  "io": {
+    "inputs": [
+      {
+        "name": "seq_len",
+        "type": "int",
+        "description": "Sequence length"
+      },
+      {
+        "name": "d_model",
+        "type": "int",
+        "description": "Model dimension (even)"
+      }
+    ],
+    "output": {
+      "type": "np.ndarray",
+      "description": "Positional encoding matrix (seq_len, d_model)"
+    },
+    "example": "sinusoidal_positional_encoding(10, 16).shape == (10, 16)"
+  },
+  "problemFile": "problems/D002.json",
+  "testFile": "tests/test_D002.py"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "M011",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 1: NumPy and mathematical utilities",
+  "title": "Calculate Matrix Determinant",
+  "file": "matrix_ops.py",
+  "targetSymbol": "matrix_determinant",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "M009"
+  ],
+  "description": "Implement matrix_determinant in matrix_ops.py for any square n x n matrix (via cofactor expansion or LU/Gaussian elimination). Raise ValueError if non-square.",
+  "mathHint": "det(A) = sum_{j=0}^{n-1} (-1)^j * A_{0,j} * det(M_{0,j})\nBase cases: 1x1 -> A[0][0]; 2x2 -> ad - bc.",
+  "io": {
+    "inputs": [
+      {
+        "name": "matrix",
+        "type": "list[list[float]]",
+        "description": "Square n x n matrix"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Determinant of the matrix"
+    },
+    "example": "matrix_determinant([[1, 2], [3, 4]]) -> -2.0"
+  },
+  "problemFile": "problems/M011.json",
+  "testFile": "tests/test_M011.py"
+}

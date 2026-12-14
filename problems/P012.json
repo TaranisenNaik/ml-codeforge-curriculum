@@ -1,0 +1,84 @@
+{
+  "id": "P012",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 2: Data preprocessing",
+  "title": "Implement a Data Pipeline",
+  "file": "pipeline.py",
+  "targetSymbol": "Pipeline",
+  "kind": "class",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "P002",
+    "P003"
+  ],
+  "description": "Implement Pipeline(steps) in pipeline.py chaining (name, transformer) steps sequentially with fit, transform, and fit_transform.",
+  "mathHint": "For steps [(n_1, T_1), ..., (n_k, T_k)]:\nfit_transform(X) = T_k.fit_transform(...T_1.fit_transform(X))",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "Pipeline",
+      "description": "Sequential data transformation pipeline"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, steps)",
+        "inputs": [
+          {
+            "name": "steps",
+            "type": "list[tuple[str, object]]",
+            "description": "List of (name, transformer) pairs"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "fit(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "any",
+            "description": "Input data"
+          }
+        ],
+        "output": {
+          "type": "Pipeline",
+          "description": "self"
+        }
+      },
+      {
+        "name": "transform(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "any",
+            "description": "Input data"
+          }
+        ],
+        "output": {
+          "type": "any",
+          "description": "Transformed output"
+        }
+      },
+      {
+        "name": "fit_transform(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "any",
+            "description": "Input data"
+          }
+        ],
+        "output": {
+          "type": "any",
+          "description": "Transformed output"
+        }
+      }
+    ],
+    "example": "Pipeline([('scale', MinMaxScaler())]).fit_transform([0.0, 5.0, 10.0]) -> [0.0, 0.5, 1.0]"
+  },
+  "problemFile": "problems/P012.json",
+  "testFile": "tests/test_P012.py"
+}

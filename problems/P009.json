@@ -1,0 +1,40 @@
+{
+  "id": "P009",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 2: Data preprocessing",
+  "title": "Implement Shuffle Dataset",
+  "file": "data_split.py",
+  "targetSymbol": "shuffle_dataset",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Implement shuffle_dataset in data_split.py that shuffles X and y in unison using random_state without mutating inputs.",
+  "mathHint": "Apply the same random permutation pi to both X and y: X'[i] = X[pi[i]], y'[i] = y[pi[i]].",
+  "io": {
+    "inputs": [
+      {
+        "name": "X",
+        "type": "list",
+        "description": "Feature rows"
+      },
+      {
+        "name": "y",
+        "type": "list",
+        "description": "Target labels"
+      },
+      {
+        "name": "random_state",
+        "type": "int | None",
+        "default": "None",
+        "description": "Random seed"
+      }
+    ],
+    "output": {
+      "type": "tuple[list, list]",
+      "description": "(X_shuffled, y_shuffled)"
+    },
+    "example": "shuffle_dataset([1, 2, 3], ['a', 'b', 'c'], random_state=0)"
+  },
+  "problemFile": "problems/P009.json",
+  "testFile": "tests/test_P009.py"
+}

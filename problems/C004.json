@@ -1,0 +1,82 @@
+{
+  "id": "C004",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 8: Classification algorithms",
+  "title": "Train Logistic Regression",
+  "file": "logistic_regression.py",
+  "targetSymbol": "LogisticRegression",
+  "kind": "class",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "C003",
+    "G006"
+  ],
+  "description": "Implement LogisticRegression(lr=0.1, epochs=1000) in logistic_regression.py with fit, predict_proba, and predict.",
+  "mathHint": "Repeat for epochs: dw, db = logistic_gradient(...); w -= lr * dw; b -= lr * db.\npredict(X) = (predict_proba(X) >= 0.5).astype(int)",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "LogisticRegression",
+      "description": "Binary logistic classifier"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, lr=0.1, epochs=1000)",
+        "inputs": [
+          {
+            "name": "lr",
+            "type": "float",
+            "default": "0.1",
+            "description": "Learning rate"
+          },
+          {
+            "name": "epochs",
+            "type": "int",
+            "default": "1000",
+            "description": "Iterations"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "fit(self, X, y)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "Features"
+          },
+          {
+            "name": "y",
+            "type": "np.ndarray",
+            "description": "Binary labels"
+          }
+        ],
+        "output": {
+          "type": "LogisticRegression",
+          "description": "self"
+        }
+      },
+      {
+        "name": "predict(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "Features"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "Predicted labels {0, 1}"
+        }
+      }
+    ],
+    "example": "LogisticRegression().fit(X, y).predict(X_test)"
+  },
+  "problemFile": "problems/C004.json",
+  "testFile": "tests/test_C004.py"
+}

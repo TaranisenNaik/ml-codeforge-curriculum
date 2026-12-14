@@ -1,119 +1,1846 @@
 {
-  "version": "1.0.0",
-  "name": "ML Core Foundations (Q01-Q10)",
+  "version": "2.0.0",
+  "name": "ML CodeForge Full Curriculum (Modules 1-12)",
+  "totalProblems": 132,
   "problems": [
     {
-      "id": "Q01",
+      "id": "M001",
       "order": 1,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 1: NumPy and mathematical utilities",
       "title": "Calculate Mean",
       "file": "math_utils.py",
       "difficulty": "Easy",
       "prerequisites": [],
-      "problemFile": "problems/Q01.json",
-      "testFile": "tests/test_Q01.py"
+      "problemFile": "problems/M001.json",
+      "testFile": "tests/test_M001.py"
     },
     {
-      "id": "Q02",
+      "id": "M002",
       "order": 2,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 1: NumPy and mathematical utilities",
+      "title": "Calculate Weighted Mean",
+      "file": "math_utils.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "M001"
+      ],
+      "problemFile": "problems/M002.json",
+      "testFile": "tests/test_M002.py"
+    },
+    {
+      "id": "M003",
+      "order": 3,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 1: NumPy and mathematical utilities",
+      "title": "Calculate Median",
+      "file": "math_utils.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/M003.json",
+      "testFile": "tests/test_M003.py"
+    },
+    {
+      "id": "M004",
+      "order": 4,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 1: NumPy and mathematical utilities",
       "title": "Calculate Variance",
       "file": "math_utils.py",
       "difficulty": "Easy",
       "prerequisites": [
-        "Q01"
+        "M001"
       ],
-      "problemFile": "problems/Q02.json",
-      "testFile": "tests/test_Q02.py"
+      "problemFile": "problems/M004.json",
+      "testFile": "tests/test_M004.py"
     },
     {
-      "id": "Q03",
-      "order": 3,
+      "id": "M005",
+      "order": 5,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 1: NumPy and mathematical utilities",
       "title": "Calculate Standard Deviation",
       "file": "math_utils.py",
       "difficulty": "Easy",
       "prerequisites": [
-        "Q02"
+        "M004"
       ],
-      "problemFile": "problems/Q03.json",
-      "testFile": "tests/test_Q03.py"
+      "problemFile": "problems/M005.json",
+      "testFile": "tests/test_M005.py"
     },
     {
-      "id": "Q04",
-      "order": 4,
-      "title": "Matrix Transpose",
-      "file": "matrix_ops.py",
-      "difficulty": "Easy",
-      "prerequisites": [],
-      "problemFile": "problems/Q04.json",
-      "testFile": "tests/test_Q04.py"
-    },
-    {
-      "id": "Q05",
-      "order": 5,
-      "title": "Matrix Multiplication",
-      "file": "matrix_ops.py",
-      "difficulty": "Medium",
-      "prerequisites": [
-        "Q04"
-      ],
-      "problemFile": "problems/Q05.json",
-      "testFile": "tests/test_Q05.py"
-    },
-    {
-      "id": "Q06",
+      "id": "M006",
       "order": 6,
-      "title": "Min-Max Scaling",
-      "file": "preprocessing.py",
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 1: NumPy and mathematical utilities",
+      "title": "Calculate Covariance",
+      "file": "statistics.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "M001"
+      ],
+      "problemFile": "problems/M006.json",
+      "testFile": "tests/test_M006.py"
+    },
+    {
+      "id": "M007",
+      "order": 7,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 1: NumPy and mathematical utilities",
+      "title": "Calculate Correlation",
+      "file": "statistics.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "M005",
+        "M006"
+      ],
+      "problemFile": "problems/M007.json",
+      "testFile": "tests/test_M007.py"
+    },
+    {
+      "id": "M008",
+      "order": 8,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 1: NumPy and mathematical utilities",
+      "title": "Calculate Percentiles",
+      "file": "statistics.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "M003"
+      ],
+      "problemFile": "problems/M008.json",
+      "testFile": "tests/test_M008.py"
+    },
+    {
+      "id": "M009",
+      "order": 9,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 1: NumPy and mathematical utilities",
+      "title": "Implement Matrix Transpose",
+      "file": "matrix_ops.py",
       "difficulty": "Easy",
       "prerequisites": [],
-      "problemFile": "problems/Q06.json",
-      "testFile": "tests/test_Q06.py"
+      "problemFile": "problems/M009.json",
+      "testFile": "tests/test_M009.py"
     },
     {
-      "id": "Q07",
-      "order": 7,
-      "title": "Standardization",
-      "file": "preprocessing.py",
+      "id": "M010",
+      "order": 10,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 1: NumPy and mathematical utilities",
+      "title": "Implement Matrix Multiplication",
+      "file": "matrix_ops.py",
       "difficulty": "Medium",
       "prerequisites": [
-        "Q01",
-        "Q03"
+        "M009",
+        "M013"
       ],
-      "problemFile": "problems/Q07.json",
-      "testFile": "tests/test_Q07.py"
+      "problemFile": "problems/M010.json",
+      "testFile": "tests/test_M010.py"
     },
     {
-      "id": "Q08",
-      "order": 8,
+      "id": "M011",
+      "order": 11,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 1: NumPy and mathematical utilities",
+      "title": "Calculate Matrix Determinant",
+      "file": "matrix_ops.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "M009"
+      ],
+      "problemFile": "problems/M011.json",
+      "testFile": "tests/test_M011.py"
+    },
+    {
+      "id": "M012",
+      "order": 12,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 1: NumPy and mathematical utilities",
+      "title": "Calculate Matrix Inverse",
+      "file": "matrix_ops.py",
+      "difficulty": "Hard",
+      "prerequisites": [
+        "M011"
+      ],
+      "problemFile": "problems/M012.json",
+      "testFile": "tests/test_M012.py"
+    },
+    {
+      "id": "M013",
+      "order": 13,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 1: NumPy and mathematical utilities",
+      "title": "Calculate Vector Dot Product",
+      "file": "matrix_ops.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/M013.json",
+      "testFile": "tests/test_M013.py"
+    },
+    {
+      "id": "M014",
+      "order": 14,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 1: NumPy and mathematical utilities",
+      "title": "Calculate Euclidean Distance",
+      "file": "distance.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/M014.json",
+      "testFile": "tests/test_M014.py"
+    },
+    {
+      "id": "M015",
+      "order": 15,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 1: NumPy and mathematical utilities",
+      "title": "Calculate Manhattan Distance",
+      "file": "distance.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/M015.json",
+      "testFile": "tests/test_M015.py"
+    },
+    {
+      "id": "M016",
+      "order": 16,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 1: NumPy and mathematical utilities",
+      "title": "Calculate Cosine Similarity",
+      "file": "distance.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "M013"
+      ],
+      "problemFile": "problems/M016.json",
+      "testFile": "tests/test_M016.py"
+    },
+    {
+      "id": "P001",
+      "order": 17,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 2: Data preprocessing",
+      "title": "Handle Missing Values",
+      "file": "imputation.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "M001",
+        "M003"
+      ],
+      "problemFile": "problems/P001.json",
+      "testFile": "tests/test_P001.py"
+    },
+    {
+      "id": "P002",
+      "order": 18,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 2: Data preprocessing",
+      "title": "Implement Min-Max Scaling",
+      "file": "scalers.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/P002.json",
+      "testFile": "tests/test_P002.py"
+    },
+    {
+      "id": "P003",
+      "order": 19,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 2: Data preprocessing",
+      "title": "Implement Standardization",
+      "file": "scalers.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "M001",
+        "M005"
+      ],
+      "problemFile": "problems/P003.json",
+      "testFile": "tests/test_P003.py"
+    },
+    {
+      "id": "P004",
+      "order": 20,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 2: Data preprocessing",
+      "title": "Implement Robust Scaling",
+      "file": "scalers.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "M003",
+        "M008"
+      ],
+      "problemFile": "problems/P004.json",
+      "testFile": "tests/test_P004.py"
+    },
+    {
+      "id": "P005",
+      "order": 21,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 2: Data preprocessing",
+      "title": "Implement One-Hot Encoding",
+      "file": "encoders.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/P005.json",
+      "testFile": "tests/test_P005.py"
+    },
+    {
+      "id": "P006",
+      "order": 22,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 2: Data preprocessing",
+      "title": "Implement Label Encoding",
+      "file": "encoders.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/P006.json",
+      "testFile": "tests/test_P006.py"
+    },
+    {
+      "id": "P007",
+      "order": 23,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 2: Data preprocessing",
+      "title": "Implement Train-Test Split",
+      "file": "data_split.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "P009"
+      ],
+      "problemFile": "problems/P007.json",
+      "testFile": "tests/test_P007.py"
+    },
+    {
+      "id": "P008",
+      "order": 24,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 2: Data preprocessing",
+      "title": "Implement K-Fold Splitting",
+      "file": "data_split.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "P009"
+      ],
+      "problemFile": "problems/P008.json",
+      "testFile": "tests/test_P008.py"
+    },
+    {
+      "id": "P009",
+      "order": 25,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 2: Data preprocessing",
+      "title": "Implement Shuffle Dataset",
+      "file": "data_split.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/P009.json",
+      "testFile": "tests/test_P009.py"
+    },
+    {
+      "id": "P010",
+      "order": 26,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 2: Data preprocessing",
+      "title": "Implement Polynomial Features",
+      "file": "feature_engineering.py",
+      "difficulty": "Medium",
+      "prerequisites": [],
+      "problemFile": "problems/P010.json",
+      "testFile": "tests/test_P010.py"
+    },
+    {
+      "id": "P011",
+      "order": 27,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 2: Data preprocessing",
+      "title": "Implement Feature Selection by Variance",
+      "file": "feature_selection.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "M004"
+      ],
+      "problemFile": "problems/P011.json",
+      "testFile": "tests/test_P011.py"
+    },
+    {
+      "id": "P012",
+      "order": 28,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 2: Data preprocessing",
+      "title": "Implement a Data Pipeline",
+      "file": "pipeline.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "P002",
+        "P003"
+      ],
+      "problemFile": "problems/P012.json",
+      "testFile": "tests/test_P012.py"
+    },
+    {
+      "id": "S001",
+      "order": 29,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 3: Probability and statistics",
+      "title": "Implement Bernoulli Distribution",
+      "file": "distributions.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/S001.json",
+      "testFile": "tests/test_S001.py"
+    },
+    {
+      "id": "S002",
+      "order": 30,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 3: Probability and statistics",
+      "title": "Implement Binomial Distribution",
+      "file": "distributions.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "S001"
+      ],
+      "problemFile": "problems/S002.json",
+      "testFile": "tests/test_S002.py"
+    },
+    {
+      "id": "S003",
+      "order": 31,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 3: Probability and statistics",
+      "title": "Implement Normal Distribution",
+      "file": "distributions.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/S003.json",
+      "testFile": "tests/test_S003.py"
+    },
+    {
+      "id": "S004",
+      "order": 32,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 3: Probability and statistics",
+      "title": "Calculate Probability Density",
+      "file": "distributions.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "S003"
+      ],
+      "problemFile": "problems/S004.json",
+      "testFile": "tests/test_S004.py"
+    },
+    {
+      "id": "S005",
+      "order": 33,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 3: Probability and statistics",
+      "title": "Implement Bayes' Theorem",
+      "file": "probability.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/S005.json",
+      "testFile": "tests/test_S005.py"
+    },
+    {
+      "id": "S006",
+      "order": 34,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 3: Probability and statistics",
+      "title": "Calculate Z-Score",
+      "file": "statistics.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "M001",
+        "M005"
+      ],
+      "problemFile": "problems/S006.json",
+      "testFile": "tests/test_S006.py"
+    },
+    {
+      "id": "S007",
+      "order": 35,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 3: Probability and statistics",
+      "title": "Calculate Entropy",
+      "file": "information_theory.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/S007.json",
+      "testFile": "tests/test_S007.py"
+    },
+    {
+      "id": "S008",
+      "order": 36,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 3: Probability and statistics",
+      "title": "Calculate Information Gain",
+      "file": "information_theory.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "S007"
+      ],
+      "problemFile": "problems/S008.json",
+      "testFile": "tests/test_S008.py"
+    },
+    {
+      "id": "S009",
+      "order": 37,
+      "stage": "Stage 1 \u2013 Foundations",
+      "module": "Module 3: Probability and statistics",
+      "title": "Calculate Gini Impurity",
+      "file": "information_theory.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/S009.json",
+      "testFile": "tests/test_S009.py"
+    },
+    {
+      "id": "L001",
+      "order": 38,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 4: Loss functions",
       "title": "Mean Squared Error",
-      "file": "losses.py",
+      "file": "regression_losses.py",
       "difficulty": "Easy",
       "prerequisites": [
-        "Q01"
+        "M001"
       ],
-      "problemFile": "problems/Q08.json",
-      "testFile": "tests/test_Q08.py"
+      "problemFile": "problems/L001.json",
+      "testFile": "tests/test_L001.py"
     },
     {
-      "id": "Q09",
-      "order": 9,
+      "id": "L002",
+      "order": 39,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 4: Loss functions",
       "title": "Mean Absolute Error",
-      "file": "losses.py",
+      "file": "regression_losses.py",
       "difficulty": "Easy",
       "prerequisites": [
-        "Q01"
+        "M001"
       ],
-      "problemFile": "problems/Q09.json",
-      "testFile": "tests/test_Q09.py"
+      "problemFile": "problems/L002.json",
+      "testFile": "tests/test_L002.py"
     },
     {
-      "id": "Q10",
-      "order": 10,
-      "title": "Sigmoid Activation",
+      "id": "L003",
+      "order": 40,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 4: Loss functions",
+      "title": "Root Mean Squared Error",
+      "file": "regression_losses.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "L001"
+      ],
+      "problemFile": "problems/L003.json",
+      "testFile": "tests/test_L003.py"
+    },
+    {
+      "id": "L004",
+      "order": 41,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 4: Loss functions",
+      "title": "Binary Cross Entropy",
+      "file": "classification_losses.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "M001"
+      ],
+      "problemFile": "problems/L004.json",
+      "testFile": "tests/test_L004.py"
+    },
+    {
+      "id": "L005",
+      "order": 42,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 4: Loss functions",
+      "title": "Categorical Cross Entropy",
+      "file": "classification_losses.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "L004"
+      ],
+      "problemFile": "problems/L005.json",
+      "testFile": "tests/test_L005.py"
+    },
+    {
+      "id": "L006",
+      "order": 43,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 4: Loss functions",
+      "title": "Hinge Loss",
+      "file": "classification_losses.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "M001"
+      ],
+      "problemFile": "problems/L006.json",
+      "testFile": "tests/test_L006.py"
+    },
+    {
+      "id": "L007",
+      "order": 44,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 4: Loss functions",
+      "title": "Huber Loss",
+      "file": "regression_losses.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "L001",
+        "L002"
+      ],
+      "problemFile": "problems/L007.json",
+      "testFile": "tests/test_L007.py"
+    },
+    {
+      "id": "A001",
+      "order": 45,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 5: Activation functions",
+      "title": "Implement Sigmoid",
       "file": "activations.py",
       "difficulty": "Easy",
       "prerequisites": [],
-      "problemFile": "problems/Q10.json",
-      "testFile": "tests/test_Q10.py"
+      "problemFile": "problems/A001.json",
+      "testFile": "tests/test_A001.py"
+    },
+    {
+      "id": "A002",
+      "order": 46,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 5: Activation functions",
+      "title": "Implement ReLU",
+      "file": "activations.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/A002.json",
+      "testFile": "tests/test_A002.py"
+    },
+    {
+      "id": "A003",
+      "order": 47,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 5: Activation functions",
+      "title": "Implement Leaky ReLU",
+      "file": "activations.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "A002"
+      ],
+      "problemFile": "problems/A003.json",
+      "testFile": "tests/test_A003.py"
+    },
+    {
+      "id": "A004",
+      "order": 48,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 5: Activation functions",
+      "title": "Implement Tanh",
+      "file": "activations.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/A004.json",
+      "testFile": "tests/test_A004.py"
+    },
+    {
+      "id": "A005",
+      "order": 49,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 5: Activation functions",
+      "title": "Implement Softmax",
+      "file": "activations.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "A001"
+      ],
+      "problemFile": "problems/A005.json",
+      "testFile": "tests/test_A005.py"
+    },
+    {
+      "id": "A006",
+      "order": 50,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 5: Activation functions",
+      "title": "Implement GELU",
+      "file": "activations.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "S003",
+        "A004"
+      ],
+      "problemFile": "problems/A006.json",
+      "testFile": "tests/test_A006.py"
+    },
+    {
+      "id": "A007",
+      "order": 51,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 5: Activation functions",
+      "title": "Implement ELU",
+      "file": "activations.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "A002"
+      ],
+      "problemFile": "problems/A007.json",
+      "testFile": "tests/test_A007.py"
+    },
+    {
+      "id": "G001",
+      "order": 52,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 6: Gradients and optimization",
+      "title": "Calculate Numerical Derivative",
+      "file": "numerical_gradients.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/G001.json",
+      "testFile": "tests/test_G001.py"
+    },
+    {
+      "id": "G002",
+      "order": 53,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 6: Gradients and optimization",
+      "title": "Calculate MSE Gradient",
+      "file": "regression_gradients.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "L001"
+      ],
+      "problemFile": "problems/G002.json",
+      "testFile": "tests/test_G002.py"
+    },
+    {
+      "id": "G003",
+      "order": 54,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 6: Gradients and optimization",
+      "title": "Calculate MAE Gradient",
+      "file": "regression_gradients.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "L002"
+      ],
+      "problemFile": "problems/G003.json",
+      "testFile": "tests/test_G003.py"
+    },
+    {
+      "id": "G004",
+      "order": 55,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 6: Gradients and optimization",
+      "title": "Calculate Sigmoid Derivative",
+      "file": "activation_gradients.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "A001"
+      ],
+      "problemFile": "problems/G004.json",
+      "testFile": "tests/test_G004.py"
+    },
+    {
+      "id": "G005",
+      "order": 56,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 6: Gradients and optimization",
+      "title": "Calculate ReLU Derivative",
+      "file": "activation_gradients.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "A002"
+      ],
+      "problemFile": "problems/G005.json",
+      "testFile": "tests/test_G005.py"
+    },
+    {
+      "id": "G006",
+      "order": 57,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 6: Gradients and optimization",
+      "title": "Implement Gradient Descent Update",
+      "file": "optimizers.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "G001"
+      ],
+      "problemFile": "problems/G006.json",
+      "testFile": "tests/test_G006.py"
+    },
+    {
+      "id": "G007",
+      "order": 58,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 6: Gradients and optimization",
+      "title": "Implement Stochastic Gradient Descent",
+      "file": "optimizers.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "G006"
+      ],
+      "problemFile": "problems/G007.json",
+      "testFile": "tests/test_G007.py"
+    },
+    {
+      "id": "G008",
+      "order": 59,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 6: Gradients and optimization",
+      "title": "Implement Mini-Batch Gradient Descent",
+      "file": "optimizers.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "P009",
+        "G007"
+      ],
+      "problemFile": "problems/G008.json",
+      "testFile": "tests/test_G008.py"
+    },
+    {
+      "id": "G009",
+      "order": 60,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 6: Gradients and optimization",
+      "title": "Implement Momentum",
+      "file": "optimizers.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "G007"
+      ],
+      "problemFile": "problems/G009.json",
+      "testFile": "tests/test_G009.py"
+    },
+    {
+      "id": "G010",
+      "order": 61,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 6: Gradients and optimization",
+      "title": "Implement RMSProp",
+      "file": "optimizers.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "G007"
+      ],
+      "problemFile": "problems/G010.json",
+      "testFile": "tests/test_G010.py"
+    },
+    {
+      "id": "G011",
+      "order": 62,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 6: Gradients and optimization",
+      "title": "Implement Adam",
+      "file": "optimizers.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "G009",
+        "G010"
+      ],
+      "problemFile": "problems/G011.json",
+      "testFile": "tests/test_G011.py"
+    },
+    {
+      "id": "G012",
+      "order": 63,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 6: Gradients and optimization",
+      "title": "Implement Learning Rate Decay",
+      "file": "schedulers.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "G006"
+      ],
+      "problemFile": "problems/G012.json",
+      "testFile": "tests/test_G012.py"
+    },
+    {
+      "id": "G013",
+      "order": 64,
+      "stage": "Stage 2 \u2013 Machine Learning foundations",
+      "module": "Module 6: Gradients and optimization",
+      "title": "Implement Gradient Clipping",
+      "file": "optimizers.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "M013"
+      ],
+      "problemFile": "problems/G013.json",
+      "testFile": "tests/test_G013.py"
+    },
+    {
+      "id": "R001",
+      "order": 65,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 7: Regression algorithms",
+      "title": "Implement Linear Prediction",
+      "file": "linear_model.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "M010"
+      ],
+      "problemFile": "problems/R001.json",
+      "testFile": "tests/test_R001.py"
+    },
+    {
+      "id": "R002",
+      "order": 66,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 7: Regression algorithms",
+      "title": "Calculate Linear Regression Cost",
+      "file": "linear_model.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "R001",
+        "L001"
+      ],
+      "problemFile": "problems/R002.json",
+      "testFile": "tests/test_R002.py"
+    },
+    {
+      "id": "R003",
+      "order": 67,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 7: Regression algorithms",
+      "title": "Train Linear Regression Using Gradient Descent",
+      "file": "linear_model.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "R002",
+        "G002",
+        "G006"
+      ],
+      "problemFile": "problems/R003.json",
+      "testFile": "tests/test_R003.py"
+    },
+    {
+      "id": "R004",
+      "order": 68,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 7: Regression algorithms",
+      "title": "Implement Multiple Linear Regression",
+      "file": "linear_model.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "R003",
+        "M012"
+      ],
+      "problemFile": "problems/R004.json",
+      "testFile": "tests/test_R004.py"
+    },
+    {
+      "id": "R005",
+      "order": 69,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 7: Regression algorithms",
+      "title": "Implement Polynomial Regression",
+      "file": "polynomial_regression.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "P010",
+        "R004"
+      ],
+      "problemFile": "problems/R005.json",
+      "testFile": "tests/test_R005.py"
+    },
+    {
+      "id": "R006",
+      "order": 70,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 7: Regression algorithms",
+      "title": "Implement Ridge Regression",
+      "file": "regularization.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "R003"
+      ],
+      "problemFile": "problems/R006.json",
+      "testFile": "tests/test_R006.py"
+    },
+    {
+      "id": "R007",
+      "order": 71,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 7: Regression algorithms",
+      "title": "Implement Lasso Regression",
+      "file": "regularization.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "R003"
+      ],
+      "problemFile": "problems/R007.json",
+      "testFile": "tests/test_R007.py"
+    },
+    {
+      "id": "R008",
+      "order": 72,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 7: Regression algorithms",
+      "title": "Implement Elastic Net",
+      "file": "regularization.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "R006",
+        "R007"
+      ],
+      "problemFile": "problems/R008.json",
+      "testFile": "tests/test_R008.py"
+    },
+    {
+      "id": "C001",
+      "order": 73,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 8: Classification algorithms",
+      "title": "Implement Logistic Prediction",
+      "file": "logistic_regression.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "A001",
+        "R001"
+      ],
+      "problemFile": "problems/C001.json",
+      "testFile": "tests/test_C001.py"
+    },
+    {
+      "id": "C002",
+      "order": 74,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 8: Classification algorithms",
+      "title": "Calculate Logistic Regression Loss",
+      "file": "logistic_regression.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "C001",
+        "L004"
+      ],
+      "problemFile": "problems/C002.json",
+      "testFile": "tests/test_C002.py"
+    },
+    {
+      "id": "C003",
+      "order": 75,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 8: Classification algorithms",
+      "title": "Calculate Logistic Regression Gradient",
+      "file": "logistic_regression.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "C002"
+      ],
+      "problemFile": "problems/C003.json",
+      "testFile": "tests/test_C003.py"
+    },
+    {
+      "id": "C004",
+      "order": 76,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 8: Classification algorithms",
+      "title": "Train Logistic Regression",
+      "file": "logistic_regression.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "C003",
+        "G006"
+      ],
+      "problemFile": "problems/C004.json",
+      "testFile": "tests/test_C004.py"
+    },
+    {
+      "id": "C005",
+      "order": 77,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 8: Classification algorithms",
+      "title": "Implement K-Nearest Neighbours",
+      "file": "knn.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "M014"
+      ],
+      "problemFile": "problems/C005.json",
+      "testFile": "tests/test_C005.py"
+    },
+    {
+      "id": "C006",
+      "order": 78,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 8: Classification algorithms",
+      "title": "Implement Naive Bayes",
+      "file": "naive_bayes.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "S004",
+        "S005"
+      ],
+      "problemFile": "problems/C006.json",
+      "testFile": "tests/test_C006.py"
+    },
+    {
+      "id": "C007",
+      "order": 79,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 8: Classification algorithms",
+      "title": "Implement Decision Tree Splitting",
+      "file": "decision_tree.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "S008",
+        "S009"
+      ],
+      "problemFile": "problems/C007.json",
+      "testFile": "tests/test_C007.py"
+    },
+    {
+      "id": "C008",
+      "order": 80,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 8: Classification algorithms",
+      "title": "Implement Decision Tree Classification",
+      "file": "decision_tree.py",
+      "difficulty": "Hard",
+      "prerequisites": [
+        "C007"
+      ],
+      "problemFile": "problems/C008.json",
+      "testFile": "tests/test_C008.py"
+    },
+    {
+      "id": "C009",
+      "order": 81,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 8: Classification algorithms",
+      "title": "Implement Random Forest",
+      "file": "random_forest.py",
+      "difficulty": "Hard",
+      "prerequisites": [
+        "C008"
+      ],
+      "problemFile": "problems/C009.json",
+      "testFile": "tests/test_C009.py"
+    },
+    {
+      "id": "C010",
+      "order": 82,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 8: Classification algorithms",
+      "title": "Implement Support Vector Machine",
+      "file": "svm.py",
+      "difficulty": "Hard",
+      "prerequisites": [
+        "L006",
+        "G006"
+      ],
+      "problemFile": "problems/C010.json",
+      "testFile": "tests/test_C010.py"
+    },
+    {
+      "id": "C011",
+      "order": 83,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 8: Classification algorithms",
+      "title": "Implement K-Means Clustering",
+      "file": "kmeans.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "M014"
+      ],
+      "problemFile": "problems/C011.json",
+      "testFile": "tests/test_C011.py"
+    },
+    {
+      "id": "C012",
+      "order": 84,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 8: Classification algorithms",
+      "title": "Implement DBSCAN",
+      "file": "dbscan.py",
+      "difficulty": "Hard",
+      "prerequisites": [
+        "M014"
+      ],
+      "problemFile": "problems/C012.json",
+      "testFile": "tests/test_C012.py"
+    },
+    {
+      "id": "C013",
+      "order": 85,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 8: Classification algorithms",
+      "title": "Implement Hierarchical Clustering",
+      "file": "hierarchical_clustering.py",
+      "difficulty": "Hard",
+      "prerequisites": [
+        "M014"
+      ],
+      "problemFile": "problems/C013.json",
+      "testFile": "tests/test_C013.py"
+    },
+    {
+      "id": "E001",
+      "order": 86,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 9: Model evaluation",
+      "title": "Calculate Accuracy",
+      "file": "classification_metrics.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/E001.json",
+      "testFile": "tests/test_E001.py"
+    },
+    {
+      "id": "E002",
+      "order": 87,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 9: Model evaluation",
+      "title": "Calculate Precision",
+      "file": "classification_metrics.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "E005"
+      ],
+      "problemFile": "problems/E002.json",
+      "testFile": "tests/test_E002.py"
+    },
+    {
+      "id": "E003",
+      "order": 88,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 9: Model evaluation",
+      "title": "Calculate Recall",
+      "file": "classification_metrics.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "E005"
+      ],
+      "problemFile": "problems/E003.json",
+      "testFile": "tests/test_E003.py"
+    },
+    {
+      "id": "E004",
+      "order": 89,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 9: Model evaluation",
+      "title": "Calculate F1 Score",
+      "file": "classification_metrics.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "E002",
+        "E003"
+      ],
+      "problemFile": "problems/E004.json",
+      "testFile": "tests/test_E004.py"
+    },
+    {
+      "id": "E005",
+      "order": 90,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 9: Model evaluation",
+      "title": "Implement Confusion Matrix",
+      "file": "classification_metrics.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/E005.json",
+      "testFile": "tests/test_E005.py"
+    },
+    {
+      "id": "E006",
+      "order": 91,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 9: Model evaluation",
+      "title": "Calculate ROC Curve",
+      "file": "roc_auc.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "E005"
+      ],
+      "problemFile": "problems/E006.json",
+      "testFile": "tests/test_E006.py"
+    },
+    {
+      "id": "E007",
+      "order": 92,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 9: Model evaluation",
+      "title": "Calculate AUC",
+      "file": "roc_auc.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "E006"
+      ],
+      "problemFile": "problems/E007.json",
+      "testFile": "tests/test_E007.py"
+    },
+    {
+      "id": "E008",
+      "order": 93,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 9: Model evaluation",
+      "title": "Calculate R-Squared",
+      "file": "regression_metrics.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "M001"
+      ],
+      "problemFile": "problems/E008.json",
+      "testFile": "tests/test_E008.py"
+    },
+    {
+      "id": "E009",
+      "order": 94,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 9: Model evaluation",
+      "title": "Calculate Adjusted R-Squared",
+      "file": "regression_metrics.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "E008"
+      ],
+      "problemFile": "problems/E009.json",
+      "testFile": "tests/test_E009.py"
+    },
+    {
+      "id": "E010",
+      "order": 95,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 9: Model evaluation",
+      "title": "Calculate Mean Absolute Percentage Error",
+      "file": "regression_metrics.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "M001"
+      ],
+      "problemFile": "problems/E010.json",
+      "testFile": "tests/test_E010.py"
+    },
+    {
+      "id": "E011",
+      "order": 96,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 9: Model evaluation",
+      "title": "Implement Cross-Validation",
+      "file": "model_selection.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "P008",
+        "E001"
+      ],
+      "problemFile": "problems/E011.json",
+      "testFile": "tests/test_E011.py"
+    },
+    {
+      "id": "E012",
+      "order": 97,
+      "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+      "module": "Module 9: Model evaluation",
+      "title": "Implement Grid Search",
+      "file": "model_selection.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "E011"
+      ],
+      "problemFile": "problems/E012.json",
+      "testFile": "tests/test_E012.py"
+    },
+    {
+      "id": "N001",
+      "order": 98,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 10: Neural network components",
+      "title": "Implement a Neuron",
+      "file": "neuron.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "M013",
+        "A001"
+      ],
+      "problemFile": "problems/N001.json",
+      "testFile": "tests/test_N001.py"
+    },
+    {
+      "id": "N002",
+      "order": 99,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 10: Neural network components",
+      "title": "Implement Dense Layer Forward Pass",
+      "file": "layers.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "M010"
+      ],
+      "problemFile": "problems/N002.json",
+      "testFile": "tests/test_N002.py"
+    },
+    {
+      "id": "N003",
+      "order": 100,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 10: Neural network components",
+      "title": "Implement Dense Layer Backward Pass",
+      "file": "layers.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "N002"
+      ],
+      "problemFile": "problems/N003.json",
+      "testFile": "tests/test_N003.py"
+    },
+    {
+      "id": "N004",
+      "order": 101,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 10: Neural network components",
+      "title": "Implement Weight Initialization",
+      "file": "initialization.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/N004.json",
+      "testFile": "tests/test_N004.py"
+    },
+    {
+      "id": "N005",
+      "order": 102,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 10: Neural network components",
+      "title": "Implement Xavier Initialization",
+      "file": "initialization.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "N004"
+      ],
+      "problemFile": "problems/N005.json",
+      "testFile": "tests/test_N005.py"
+    },
+    {
+      "id": "N006",
+      "order": 103,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 10: Neural network components",
+      "title": "Implement He Initialization",
+      "file": "initialization.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "N004"
+      ],
+      "problemFile": "problems/N006.json",
+      "testFile": "tests/test_N006.py"
+    },
+    {
+      "id": "N007",
+      "order": 104,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 10: Neural network components",
+      "title": "Implement Dropout Forward Pass",
+      "file": "regularization.py",
+      "difficulty": "Medium",
+      "prerequisites": [],
+      "problemFile": "problems/N007.json",
+      "testFile": "tests/test_N007.py"
+    },
+    {
+      "id": "N008",
+      "order": 105,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 10: Neural network components",
+      "title": "Implement Dropout Backward Pass",
+      "file": "regularization.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "N007"
+      ],
+      "problemFile": "problems/N008.json",
+      "testFile": "tests/test_N008.py"
+    },
+    {
+      "id": "N009",
+      "order": 106,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 10: Neural network components",
+      "title": "Implement Batch Normalization",
+      "file": "normalization.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "M001",
+        "M004"
+      ],
+      "problemFile": "problems/N009.json",
+      "testFile": "tests/test_N009.py"
+    },
+    {
+      "id": "N010",
+      "order": 107,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 10: Neural network components",
+      "title": "Implement Layer Normalization",
+      "file": "normalization.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "N009"
+      ],
+      "problemFile": "problems/N010.json",
+      "testFile": "tests/test_N010.py"
+    },
+    {
+      "id": "N011",
+      "order": 108,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 10: Neural network components",
+      "title": "Implement Sequential Model",
+      "file": "models.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "N002",
+        "N003"
+      ],
+      "problemFile": "problems/N011.json",
+      "testFile": "tests/test_N011.py"
+    },
+    {
+      "id": "N012",
+      "order": 109,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 10: Neural network components",
+      "title": "Implement Neural Network Training Loop",
+      "file": "trainer.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "N011",
+        "G006"
+      ],
+      "problemFile": "problems/N012.json",
+      "testFile": "tests/test_N012.py"
+    },
+    {
+      "id": "N013",
+      "order": 110,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 10: Neural network components",
+      "title": "Implement Backpropagation for a Two-Layer Network",
+      "file": "backpropagation.py",
+      "difficulty": "Hard",
+      "prerequisites": [
+        "N003",
+        "G005",
+        "G002"
+      ],
+      "problemFile": "problems/N013.json",
+      "testFile": "tests/test_N013.py"
+    },
+    {
+      "id": "N014",
+      "order": 111,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 10: Neural network components",
+      "title": "Implement a Multi-Layer Perceptron",
+      "file": "mlp.py",
+      "difficulty": "Hard",
+      "prerequisites": [
+        "N006",
+        "N013"
+      ],
+      "problemFile": "problems/N014.json",
+      "testFile": "tests/test_N014.py"
+    },
+    {
+      "id": "CNN001",
+      "order": 112,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 11: Convolutional Neural Networks",
+      "title": "Implement 2D Convolution",
+      "file": "convolution.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "M010"
+      ],
+      "problemFile": "problems/CNN001.json",
+      "testFile": "tests/test_CNN001.py"
+    },
+    {
+      "id": "CNN002",
+      "order": 113,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 11: Convolutional Neural Networks",
+      "title": "Implement Padding",
+      "file": "convolution.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/CNN002.json",
+      "testFile": "tests/test_CNN002.py"
+    },
+    {
+      "id": "CNN003",
+      "order": 114,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 11: Convolutional Neural Networks",
+      "title": "Implement Stride",
+      "file": "convolution.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "CNN001",
+        "CNN002"
+      ],
+      "problemFile": "problems/CNN003.json",
+      "testFile": "tests/test_CNN003.py"
+    },
+    {
+      "id": "CNN004",
+      "order": 115,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 11: Convolutional Neural Networks",
+      "title": "Implement Max Pooling",
+      "file": "pooling.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/CNN004.json",
+      "testFile": "tests/test_CNN004.py"
+    },
+    {
+      "id": "CNN005",
+      "order": 116,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 11: Convolutional Neural Networks",
+      "title": "Implement Average Pooling",
+      "file": "pooling.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "CNN004"
+      ],
+      "problemFile": "problems/CNN005.json",
+      "testFile": "tests/test_CNN005.py"
+    },
+    {
+      "id": "CNN006",
+      "order": 117,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 11: Convolutional Neural Networks",
+      "title": "Implement Flatten Layer",
+      "file": "layers.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "N002"
+      ],
+      "problemFile": "problems/CNN006.json",
+      "testFile": "tests/test_CNN006.py"
+    },
+    {
+      "id": "CNN007",
+      "order": 118,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 11: Convolutional Neural Networks",
+      "title": "Implement Convolution Backward Pass",
+      "file": "convolution.py",
+      "difficulty": "Hard",
+      "prerequisites": [
+        "CNN001"
+      ],
+      "problemFile": "problems/CNN007.json",
+      "testFile": "tests/test_CNN007.py"
+    },
+    {
+      "id": "CNN008",
+      "order": 119,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 11: Convolutional Neural Networks",
+      "title": "Implement Pooling Backward Pass",
+      "file": "pooling.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "CNN004"
+      ],
+      "problemFile": "problems/CNN008.json",
+      "testFile": "tests/test_CNN008.py"
+    },
+    {
+      "id": "CNN009",
+      "order": 120,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 11: Convolutional Neural Networks",
+      "title": "Build a Simple CNN",
+      "file": "cnn.py",
+      "difficulty": "Hard",
+      "prerequisites": [
+        "CNN003",
+        "CNN004",
+        "CNN006",
+        "N002",
+        "A002"
+      ],
+      "problemFile": "problems/CNN009.json",
+      "testFile": "tests/test_CNN009.py"
+    },
+    {
+      "id": "D001",
+      "order": 121,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 12: Advanced Deep Learning",
+      "title": "Implement Embedding Layer",
+      "file": "embeddings.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "N004"
+      ],
+      "problemFile": "problems/D001.json",
+      "testFile": "tests/test_D001.py"
+    },
+    {
+      "id": "D002",
+      "order": 122,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 12: Advanced Deep Learning",
+      "title": "Implement Positional Encoding",
+      "file": "positional_encoding.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "D001"
+      ],
+      "problemFile": "problems/D002.json",
+      "testFile": "tests/test_D002.py"
+    },
+    {
+      "id": "D003",
+      "order": 123,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 12: Advanced Deep Learning",
+      "title": "Implement Scaled Dot-Product Attention",
+      "file": "attention.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "M010",
+        "A005"
+      ],
+      "problemFile": "problems/D003.json",
+      "testFile": "tests/test_D003.py"
+    },
+    {
+      "id": "D004",
+      "order": 124,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 12: Advanced Deep Learning",
+      "title": "Implement Multi-Head Attention",
+      "file": "attention.py",
+      "difficulty": "Hard",
+      "prerequisites": [
+        "D003"
+      ],
+      "problemFile": "problems/D004.json",
+      "testFile": "tests/test_D004.py"
+    },
+    {
+      "id": "D005",
+      "order": 125,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 12: Advanced Deep Learning",
+      "title": "Implement Transformer Feed-Forward Network",
+      "file": "transformer.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "N002",
+        "A002"
+      ],
+      "problemFile": "problems/D005.json",
+      "testFile": "tests/test_D005.py"
+    },
+    {
+      "id": "D006",
+      "order": 126,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 12: Advanced Deep Learning",
+      "title": "Implement Residual Connections",
+      "file": "transformer.py",
+      "difficulty": "Easy",
+      "prerequisites": [],
+      "problemFile": "problems/D006.json",
+      "testFile": "tests/test_D006.py"
+    },
+    {
+      "id": "D007",
+      "order": 127,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 12: Advanced Deep Learning",
+      "title": "Implement Layer Normalization for Transformers",
+      "file": "normalization.py",
+      "difficulty": "Easy",
+      "prerequisites": [
+        "N010"
+      ],
+      "problemFile": "problems/D007.json",
+      "testFile": "tests/test_D007.py"
+    },
+    {
+      "id": "D008",
+      "order": 128,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 12: Advanced Deep Learning",
+      "title": "Build a Transformer Encoder Block",
+      "file": "transformer.py",
+      "difficulty": "Hard",
+      "prerequisites": [
+        "D004",
+        "D005",
+        "D006",
+        "D007"
+      ],
+      "problemFile": "problems/D008.json",
+      "testFile": "tests/test_D008.py"
+    },
+    {
+      "id": "D009",
+      "order": 129,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 12: Advanced Deep Learning",
+      "title": "Implement Simple RNN Forward Pass",
+      "file": "rnn.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "M010",
+        "A004"
+      ],
+      "problemFile": "problems/D009.json",
+      "testFile": "tests/test_D009.py"
+    },
+    {
+      "id": "D010",
+      "order": 130,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 12: Advanced Deep Learning",
+      "title": "Implement LSTM Cell",
+      "file": "lstm.py",
+      "difficulty": "Hard",
+      "prerequisites": [
+        "D009",
+        "A001"
+      ],
+      "problemFile": "problems/D010.json",
+      "testFile": "tests/test_D010.py"
+    },
+    {
+      "id": "D011",
+      "order": 131,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 12: Advanced Deep Learning",
+      "title": "Implement GRU Cell",
+      "file": "gru.py",
+      "difficulty": "Hard",
+      "prerequisites": [
+        "D009",
+        "A001"
+      ],
+      "problemFile": "problems/D011.json",
+      "testFile": "tests/test_D011.py"
+    },
+    {
+      "id": "D012",
+      "order": 132,
+      "stage": "Stage 4 \u2013 Neural Network foundations",
+      "module": "Module 12: Advanced Deep Learning",
+      "title": "Implement Beam Search",
+      "file": "decoding.py",
+      "difficulty": "Medium",
+      "prerequisites": [
+        "A005"
+      ],
+      "problemFile": "problems/D012.json",
+      "testFile": "tests/test_D012.py"
     }
   ]
 }

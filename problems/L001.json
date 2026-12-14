@@ -1,0 +1,39 @@
+{
+  "id": "L001",
+  "stage": "Stage 2 \u2013 Machine Learning foundations",
+  "module": "Module 4: Loss functions",
+  "title": "Mean Squared Error",
+  "file": "regression_losses.py",
+  "targetSymbol": "mse_loss",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "M001"
+  ],
+  "description": "Implement mse_loss(y_true, y_pred) in regression_losses.py. Raise ValueError on empty or mismatched lengths.",
+  "mathHint": "MSE = (1 / n) * sum_{i=1}^{n} (y_true[i] - y_pred[i])^2",
+  "io": {
+    "inputs": [
+      {
+        "name": "y_true",
+        "type": "list[float]",
+        "description": "Ground-truth targets"
+      },
+      {
+        "name": "y_pred",
+        "type": "list[float]",
+        "description": "Predicted values"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Mean squared error"
+    },
+    "example": "mse_loss([3.0, -0.5, 2.0], [2.5, 0.0, 2.0]) -> 0.166667"
+  },
+  "problemFile": "problems/L001.json",
+  "testFile": "tests/test_L001.py",
+  "importsFrom": [
+    "from math_utils import calculate_mean"
+  ]
+}

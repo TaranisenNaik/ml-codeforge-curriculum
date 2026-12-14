@@ -1,0 +1,42 @@
+{
+  "id": "L005",
+  "stage": "Stage 2 \u2013 Machine Learning foundations",
+  "module": "Module 4: Loss functions",
+  "title": "Categorical Cross Entropy",
+  "file": "classification_losses.py",
+  "targetSymbol": "categorical_cross_entropy",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "L004"
+  ],
+  "description": "Implement categorical_cross_entropy(y_true, y_pred, eps=1e-15) in classification_losses.py for 2D one-hot targets and predicted probability distributions.",
+  "mathHint": "CCE = -(1 / N) * sum_{i=1}^{N} sum_{c=1}^{C} y_{i,c} * log(clip(p_{i,c}, eps, 1-eps))",
+  "io": {
+    "inputs": [
+      {
+        "name": "y_true",
+        "type": "list[list[float]]",
+        "description": "One-hot ground truth (N x C)"
+      },
+      {
+        "name": "y_pred",
+        "type": "list[list[float]]",
+        "description": "Predicted probabilities (N x C)"
+      },
+      {
+        "name": "eps",
+        "type": "float",
+        "default": "1e-15",
+        "description": "Clipping epsilon"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Mean categorical cross-entropy"
+    },
+    "example": "categorical_cross_entropy([[1, 0], [0, 1]], [[0.8, 0.2], [0.1, 0.9]]) -> 0.164252"
+  },
+  "problemFile": "problems/L005.json",
+  "testFile": "tests/test_L005.py"
+}

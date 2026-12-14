@@ -1,0 +1,34 @@
+{
+  "id": "D006",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 12: Advanced Deep Learning",
+  "title": "Implement Residual Connections",
+  "file": "transformer.py",
+  "targetSymbol": "residual_add",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Implement residual_add(x, sublayer_output) in transformer.py returning x + sublayer_output (raising ValueError on shape mismatch).",
+  "mathHint": "y = x + F(x)",
+  "io": {
+    "inputs": [
+      {
+        "name": "x",
+        "type": "np.ndarray",
+        "description": "Input tensor"
+      },
+      {
+        "name": "sublayer_output",
+        "type": "np.ndarray",
+        "description": "Sublayer output tensor"
+      }
+    ],
+    "output": {
+      "type": "np.ndarray",
+      "description": "Residual sum x + sublayer_output"
+    },
+    "example": "residual_add(np.array([1.0, 2.0]), np.array([0.5, -0.5])) -> array([1.5, 1.5])"
+  },
+  "problemFile": "problems/D006.json",
+  "testFile": "tests/test_D006.py"
+}

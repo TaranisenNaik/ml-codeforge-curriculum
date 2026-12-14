@@ -1,0 +1,31 @@
+{
+  "id": "M012",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 1: NumPy and mathematical utilities",
+  "title": "Calculate Matrix Inverse",
+  "file": "matrix_ops.py",
+  "targetSymbol": "matrix_inverse",
+  "kind": "function",
+  "difficulty": "Hard",
+  "prerequisites": [
+    "M011"
+  ],
+  "description": "Implement matrix_inverse in matrix_ops.py using Gauss-Jordan elimination or adjugate/determinant. Raise ValueError if singular or non-square.",
+  "mathHint": "Augment [A | I] and row-reduce to [I | A^{-1}].\nA is invertible iff det(A) != 0.",
+  "io": {
+    "inputs": [
+      {
+        "name": "matrix",
+        "type": "list[list[float]]",
+        "description": "Invertible square matrix"
+      }
+    ],
+    "output": {
+      "type": "list[list[float]]",
+      "description": "Inverse matrix A^{-1}"
+    },
+    "example": "matrix_inverse([[4, 7], [2, 6]]) -> [[0.6, -0.7], [-0.2, 0.4]]"
+  },
+  "problemFile": "problems/M012.json",
+  "testFile": "tests/test_M012.py"
+}

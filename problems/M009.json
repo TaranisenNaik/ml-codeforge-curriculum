@@ -1,0 +1,29 @@
+{
+  "id": "M009",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 1: NumPy and mathematical utilities",
+  "title": "Implement Matrix Transpose",
+  "file": "matrix_ops.py",
+  "targetSymbol": "matrix_transpose",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Implement matrix_transpose in matrix_ops.py for a 2D list or NumPy array of shape (m, n), returning shape (n, m).",
+  "mathHint": "(A^T)_{j, i} = A_{i, j}",
+  "io": {
+    "inputs": [
+      {
+        "name": "matrix",
+        "type": "list[list[float]]",
+        "description": "2D matrix"
+      }
+    ],
+    "output": {
+      "type": "list[list[float]]",
+      "description": "Transposed 2D matrix"
+    },
+    "example": "matrix_transpose([[1, 2, 3], [4, 5, 6]]) -> [[1, 4], [2, 5], [3, 6]]"
+  },
+  "problemFile": "problems/M009.json",
+  "testFile": "tests/test_M009.py"
+}

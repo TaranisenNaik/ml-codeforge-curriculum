@@ -1,0 +1,103 @@
+{
+  "id": "N014",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 10: Neural network components",
+  "title": "Implement a Multi-Layer Perceptron",
+  "file": "mlp.py",
+  "targetSymbol": "MLP",
+  "kind": "class",
+  "difficulty": "Hard",
+  "prerequisites": [
+    "N006",
+    "N013"
+  ],
+  "description": "Implement MLP(input_dim, hidden_dim, output_dim, lr=0.05, seed=42) in mlp.py with fit(X, y, epochs=500) and predict(X).",
+  "mathHint": "2-layer ReLU (or tanh) MLP trained with backpropagation and gradient descent.",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "MLP",
+      "description": "Multi-Layer Perceptron"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, input_dim, hidden_dim, output_dim, lr=0.05, seed=42)",
+        "inputs": [
+          {
+            "name": "input_dim",
+            "type": "int",
+            "description": "Features"
+          },
+          {
+            "name": "hidden_dim",
+            "type": "int",
+            "description": "Hidden units"
+          },
+          {
+            "name": "output_dim",
+            "type": "int",
+            "description": "Output units"
+          },
+          {
+            "name": "lr",
+            "type": "float",
+            "default": "0.05",
+            "description": "Learning rate"
+          },
+          {
+            "name": "seed",
+            "type": "int",
+            "default": "42",
+            "description": "Seed"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "fit(self, X, y, epochs=500)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "(N, D)"
+          },
+          {
+            "name": "y",
+            "type": "np.ndarray",
+            "description": "(N, O)"
+          },
+          {
+            "name": "epochs",
+            "type": "int",
+            "default": "500",
+            "description": "Epochs"
+          }
+        ],
+        "output": {
+          "type": "MLP",
+          "description": "self"
+        }
+      },
+      {
+        "name": "predict(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "(M, D)"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "(M, O)"
+        }
+      }
+    ],
+    "example": "MLP(2, 8, 1).fit(X, y, epochs=1000).predict(X)"
+  },
+  "problemFile": "problems/N014.json",
+  "testFile": "tests/test_N014.py"
+}

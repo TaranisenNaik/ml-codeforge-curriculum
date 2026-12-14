@@ -1,0 +1,40 @@
+{
+  "id": "M005",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 1: NumPy and mathematical utilities",
+  "title": "Calculate Standard Deviation",
+  "file": "math_utils.py",
+  "targetSymbol": "calculate_std",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "M004"
+  ],
+  "description": "Implement calculate_std in math_utils.py using calculate_variance.",
+  "mathHint": "sigma = sqrt(calculate_variance(values, ddof=ddof))",
+  "io": {
+    "inputs": [
+      {
+        "name": "values",
+        "type": "list[float]",
+        "description": "Numerical sequence"
+      },
+      {
+        "name": "ddof",
+        "type": "int",
+        "default": "0",
+        "description": "Delta degrees of freedom"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Standard deviation"
+    },
+    "example": "calculate_std([2.0, 4.0, 4.0, 4.0, 5.0, 5.0, 7.0, 9.0]) -> 2.0"
+  },
+  "problemFile": "problems/M005.json",
+  "testFile": "tests/test_M005.py",
+  "importsFrom": [
+    "calculate_variance (math_utils.py)"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "C010",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 8: Classification algorithms",
+  "title": "Implement Support Vector Machine",
+  "file": "svm.py",
+  "targetSymbol": "LinearSVM",
+  "kind": "class",
+  "difficulty": "Hard",
+  "prerequisites": [
+    "L006",
+    "G006"
+  ],
+  "description": "Implement LinearSVM(lr=0.001, lambda_param=0.01, epochs=1000) in svm.py minimizing L2-regularized hinge loss for labels in {-1, +1}.",
+  "mathHint": "If y_i * (x_i \u00b7 w + b) >= 1: dw = 2*lambda*w, db = 0\nElse: dw = 2*lambda*w - y_i*x_i, db = -y_i",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "LinearSVM",
+      "description": "Linear max-margin classifier"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, lr=0.001, lambda_param=0.01, epochs=1000)",
+        "inputs": [
+          {
+            "name": "lr",
+            "type": "float",
+            "default": "0.001",
+            "description": "Learning rate"
+          },
+          {
+            "name": "lambda_param",
+            "type": "float",
+            "default": "0.01",
+            "description": "Regularization"
+          },
+          {
+            "name": "epochs",
+            "type": "int",
+            "default": "1000",
+            "description": "Iterations"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "fit(self, X, y)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "Features"
+          },
+          {
+            "name": "y",
+            "type": "np.ndarray",
+            "description": "Labels in {-1, +1}"
+          }
+        ],
+        "output": {
+          "type": "LinearSVM",
+          "description": "self"
+        }
+      },
+      {
+        "name": "predict(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "Features"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "Predicted labels in {-1, +1}"
+        }
+      }
+    ],
+    "example": "LinearSVM().fit(X, y).predict(X_test)"
+  },
+  "problemFile": "problems/C010.json",
+  "testFile": "tests/test_C010.py"
+}

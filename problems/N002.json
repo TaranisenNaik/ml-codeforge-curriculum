@@ -1,0 +1,41 @@
+{
+  "id": "N002",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 10: Neural network components",
+  "title": "Implement Dense Layer Forward Pass",
+  "file": "layers.py",
+  "targetSymbol": "dense_forward",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "M010"
+  ],
+  "description": "Implement dense_forward(X, W, b) in layers.py computing Z = X @ W + b.",
+  "mathHint": "Z = X @ W + b  where X:(N, D_in), W:(D_in, D_out), b:(D_out,)",
+  "io": {
+    "inputs": [
+      {
+        "name": "X",
+        "type": "np.ndarray",
+        "description": "Input batch (N, D_in)"
+      },
+      {
+        "name": "W",
+        "type": "np.ndarray",
+        "description": "Weights (D_in, D_out)"
+      },
+      {
+        "name": "b",
+        "type": "np.ndarray",
+        "description": "Bias (D_out,)"
+      }
+    ],
+    "output": {
+      "type": "np.ndarray",
+      "description": "Output (N, D_out)"
+    },
+    "example": "dense_forward(X, W, b).shape == (N, D_out)"
+  },
+  "problemFile": "problems/N002.json",
+  "testFile": "tests/test_N002.py"
+}

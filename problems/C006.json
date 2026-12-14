@@ -1,0 +1,64 @@
+{
+  "id": "C006",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 8: Classification algorithms",
+  "title": "Implement Naive Bayes",
+  "file": "naive_bayes.py",
+  "targetSymbol": "GaussianNB",
+  "kind": "class",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "S004",
+    "S005"
+  ],
+  "description": "Implement GaussianNB in naive_bayes.py modeling each feature per class as Gaussian and classifying via maximum log-posterior.",
+  "mathHint": "y_hat = argmax_c [ log P(c) + sum_j log N(x_j; mu_{c,j}, var_{c,j} + eps) ]",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "GaussianNB",
+      "description": "Gaussian Naive Bayes classifier"
+    },
+    "methods": [
+      {
+        "name": "fit(self, X, y)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "Features (n, d)"
+          },
+          {
+            "name": "y",
+            "type": "np.ndarray",
+            "description": "Class labels"
+          }
+        ],
+        "output": {
+          "type": "GaussianNB",
+          "description": "self"
+        }
+      },
+      {
+        "name": "predict(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "Features (m, d)"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "Predicted class labels"
+        }
+      }
+    ],
+    "example": "GaussianNB().fit(X, y).predict(X_test)"
+  },
+  "problemFile": "problems/C006.json",
+  "testFile": "tests/test_C006.py",
+  "importsFrom": [
+    "from distributions import normal_pdf"
+  ]
+}

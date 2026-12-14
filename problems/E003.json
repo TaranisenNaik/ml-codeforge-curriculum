@@ -1,0 +1,36 @@
+{
+  "id": "E003",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 9: Model evaluation",
+  "title": "Calculate Recall",
+  "file": "classification_metrics.py",
+  "targetSymbol": "recall_score",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "E005"
+  ],
+  "description": "Implement binary recall_score(y_true, y_pred) in classification_metrics.py (return 0.0 if TP + FN == 0).",
+  "mathHint": "Recall = TP / (TP + FN)",
+  "io": {
+    "inputs": [
+      {
+        "name": "y_true",
+        "type": "list[int]",
+        "description": "Binary true labels {0, 1}"
+      },
+      {
+        "name": "y_pred",
+        "type": "list[int]",
+        "description": "Binary predicted labels {0, 1}"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Recall in [0, 1]"
+    },
+    "example": "recall_score([1, 1, 1, 0], [1, 0, 1, 0]) -> 0.666667"
+  },
+  "problemFile": "problems/E003.json",
+  "testFile": "tests/test_E003.py"
+}

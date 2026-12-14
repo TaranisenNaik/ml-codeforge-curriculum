@@ -1,0 +1,54 @@
+{
+  "id": "G008",
+  "stage": "Stage 2 \u2013 Machine Learning foundations",
+  "module": "Module 6: Gradients and optimization",
+  "title": "Implement Mini-Batch Gradient Descent",
+  "file": "optimizers.py",
+  "targetSymbol": "create_mini_batches",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "P009",
+    "G007"
+  ],
+  "description": "Implement create_mini_batches(X, y, batch_size, shuffle=True, random_state=None) in optimizers.py yielding or returning list of (X_batch, y_batch) slices.",
+  "mathHint": "Shuffle (X, y) if shuffle=True, then slice into consecutive chunks of size batch_size.",
+  "io": {
+    "inputs": [
+      {
+        "name": "X",
+        "type": "list",
+        "description": "Features"
+      },
+      {
+        "name": "y",
+        "type": "list",
+        "description": "Targets"
+      },
+      {
+        "name": "batch_size",
+        "type": "int",
+        "description": "Samples per batch"
+      },
+      {
+        "name": "shuffle",
+        "type": "bool",
+        "default": "True",
+        "description": "Shuffle before batching"
+      },
+      {
+        "name": "random_state",
+        "type": "int | None",
+        "default": "None",
+        "description": "Random seed"
+      }
+    ],
+    "output": {
+      "type": "list[tuple[list, list]]",
+      "description": "List of (X_batch, y_batch) tuples"
+    },
+    "example": "len(create_mini_batches([1,2,3,4,5], [1,2,3,4,5], 2, shuffle=False)) -> 3"
+  },
+  "problemFile": "problems/G008.json",
+  "testFile": "tests/test_G008.py"
+}

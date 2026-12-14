@@ -1,0 +1,40 @@
+{
+  "id": "CNN002",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 11: Convolutional Neural Networks",
+  "title": "Implement Padding",
+  "file": "convolution.py",
+  "targetSymbol": "pad2d",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Implement pad2d(image, pad, value=0.0) in convolution.py adding constant padding around a 2D array.",
+  "mathHint": "Output shape is (H + 2*pad, W + 2*pad), with image centered at [pad:pad+H, pad:pad+W].",
+  "io": {
+    "inputs": [
+      {
+        "name": "image",
+        "type": "np.ndarray",
+        "description": "2D array (H, W)"
+      },
+      {
+        "name": "pad",
+        "type": "int",
+        "description": "Padding width"
+      },
+      {
+        "name": "value",
+        "type": "float",
+        "default": "0.0",
+        "description": "Pad fill value"
+      }
+    ],
+    "output": {
+      "type": "np.ndarray",
+      "description": "Padded 2D array"
+    },
+    "example": "pad2d(np.ones((2, 2)), 1).shape == (4, 4)"
+  },
+  "problemFile": "problems/CNN002.json",
+  "testFile": "tests/test_CNN002.py"
+}

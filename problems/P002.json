@@ -1,0 +1,67 @@
+{
+  "id": "P002",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 2: Data preprocessing",
+  "title": "Implement Min-Max Scaling",
+  "file": "scalers.py",
+  "targetSymbol": "MinMaxScaler",
+  "kind": "class",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Implement MinMaxScaler in scalers.py with fit, transform, and fit_transform for 1D float lists into [0, 1]. Return 0.0 when max == min.",
+  "mathHint": "x' = (x - x_min) / (x_max - x_min)",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "MinMaxScaler",
+      "description": "Min-max scaler"
+    },
+    "methods": [
+      {
+        "name": "fit(self, data)",
+        "inputs": [
+          {
+            "name": "data",
+            "type": "list[float]",
+            "description": "1D data"
+          }
+        ],
+        "output": {
+          "type": "MinMaxScaler",
+          "description": "self"
+        }
+      },
+      {
+        "name": "transform(self, data)",
+        "inputs": [
+          {
+            "name": "data",
+            "type": "list[float]",
+            "description": "1D data"
+          }
+        ],
+        "output": {
+          "type": "list[float]",
+          "description": "Scaled values"
+        }
+      },
+      {
+        "name": "fit_transform(self, data)",
+        "inputs": [
+          {
+            "name": "data",
+            "type": "list[float]",
+            "description": "1D data"
+          }
+        ],
+        "output": {
+          "type": "list[float]",
+          "description": "Scaled values"
+        }
+      }
+    ],
+    "example": "MinMaxScaler().fit_transform([10.0, 20.0, 30.0]) -> [0.0, 0.5, 1.0]"
+  },
+  "problemFile": "problems/P002.json",
+  "testFile": "tests/test_P002.py"
+}

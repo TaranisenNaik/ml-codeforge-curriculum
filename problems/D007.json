@@ -1,0 +1,61 @@
+{
+  "id": "D007",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 12: Advanced Deep Learning",
+  "title": "Implement Layer Normalization for Transformers",
+  "file": "normalization.py",
+  "targetSymbol": "TransformerLayerNorm",
+  "kind": "class",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "N010"
+  ],
+  "description": "Implement TransformerLayerNorm(d_model, eps=1e-6) in normalization.py with learnable gamma (ones) and beta (zeros) and forward(x) supporting 2D or 3D tensors.",
+  "mathHint": "Normalize along axis=-1: y = gamma * (x - mu) / sqrt(var + eps) + beta",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "TransformerLayerNorm",
+      "description": "Stateful LayerNorm module"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, d_model, eps=1e-6)",
+        "inputs": [
+          {
+            "name": "d_model",
+            "type": "int",
+            "description": "Feature dim"
+          },
+          {
+            "name": "eps",
+            "type": "float",
+            "default": "1e-6",
+            "description": "Epsilon"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "forward(self, x)",
+        "inputs": [
+          {
+            "name": "x",
+            "type": "np.ndarray",
+            "description": "(..., d_model)"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "(..., d_model)"
+        }
+      }
+    ],
+    "example": "TransformerLayerNorm(8).forward(np.random.randn(2, 5, 8)).shape == (2, 5, 8)"
+  },
+  "problemFile": "problems/D007.json",
+  "testFile": "tests/test_D007.py"
+}

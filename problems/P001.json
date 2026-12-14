@@ -1,0 +1,94 @@
+{
+  "id": "P001",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 2: Data preprocessing",
+  "title": "Handle Missing Values",
+  "file": "imputation.py",
+  "targetSymbol": "SimpleImputer",
+  "kind": "class",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "M001",
+    "M003"
+  ],
+  "description": "Implement SimpleImputer(strategy='mean') in imputation.py supporting 'mean', 'median', and 'constant' (with fill_value) on 2D data containing None or float('nan').",
+  "mathHint": "For each column j, collect non-missing entries and compute statistic s_j (mean, median, or fill_value). Replace missing entries in column j with s_j.",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "SimpleImputer",
+      "description": "Imputer class"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, strategy='mean', fill_value=0.0)",
+        "inputs": [
+          {
+            "name": "strategy",
+            "type": "str",
+            "default": "'mean'",
+            "description": "'mean' | 'median' | 'constant'"
+          },
+          {
+            "name": "fill_value",
+            "type": "float",
+            "default": "0.0",
+            "description": "Used when strategy='constant'"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Initializes imputer"
+        }
+      },
+      {
+        "name": "fit(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "list[list[float | None]]",
+            "description": "2D dataset"
+          }
+        ],
+        "output": {
+          "type": "SimpleImputer",
+          "description": "self"
+        }
+      },
+      {
+        "name": "transform(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "list[list[float | None]]",
+            "description": "2D dataset"
+          }
+        ],
+        "output": {
+          "type": "list[list[float]]",
+          "description": "Imputed 2D dataset"
+        }
+      },
+      {
+        "name": "fit_transform(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "list[list[float | None]]",
+            "description": "2D dataset"
+          }
+        ],
+        "output": {
+          "type": "list[list[float]]",
+          "description": "Imputed 2D dataset"
+        }
+      }
+    ],
+    "example": "SimpleImputer('mean').fit_transform([[1.0, None], [3.0, 4.0]]) -> [[1.0, 4.0], [3.0, 4.0]]"
+  },
+  "problemFile": "problems/P001.json",
+  "testFile": "tests/test_P001.py",
+  "importsFrom": [
+    "from math_utils import calculate_mean, calculate_median"
+  ]
+}

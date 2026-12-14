@@ -1,0 +1,37 @@
+{
+  "id": "D012",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 12: Advanced Deep Learning",
+  "title": "Implement Beam Search",
+  "file": "decoding.py",
+  "targetSymbol": "beam_search",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "A005"
+  ],
+  "description": "Implement beam_search(step_probs, beam_width=2) in decoding.py given a list of per-step probability distributions, returning the top-beam_width (sequence, log_prob) tuples sorted by descending log_prob.",
+  "mathHint": "Maintain top-k beams [(seq, score)]. At each step, expand each beam with all tokens v: new_score = score + log(p_v + 1e-12), then prune to top beam_width.",
+  "io": {
+    "inputs": [
+      {
+        "name": "step_probs",
+        "type": "list[list[float]]",
+        "description": "Per-step token probability distributions"
+      },
+      {
+        "name": "beam_width",
+        "type": "int",
+        "default": "2",
+        "description": "Number of beams to retain"
+      }
+    ],
+    "output": {
+      "type": "list[tuple[list[int], float]]",
+      "description": "Top-k (token_sequence, total_log_prob) sorted descending"
+    },
+    "example": "beam_search([[0.1, 0.9], [0.8, 0.2]], beam_width=2)[0][0] -> [1, 0]"
+  },
+  "problemFile": "problems/D012.json",
+  "testFile": "tests/test_D012.py"
+}

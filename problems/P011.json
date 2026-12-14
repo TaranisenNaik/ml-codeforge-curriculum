@@ -1,0 +1,87 @@
+{
+  "id": "P011",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 2: Data preprocessing",
+  "title": "Implement Feature Selection by Variance",
+  "file": "feature_selection.py",
+  "targetSymbol": "VarianceThreshold",
+  "kind": "class",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "M004"
+  ],
+  "description": "Implement VarianceThreshold(threshold=0.0) in feature_selection.py removing columns whose variance <= threshold.",
+  "mathHint": "Keep feature j iff Var(X[:, j]) > threshold.",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "VarianceThreshold",
+      "description": "Variance-based feature selector"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, threshold=0.0)",
+        "inputs": [
+          {
+            "name": "threshold",
+            "type": "float",
+            "default": "0.0",
+            "description": "Minimum variance"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "fit(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "list[list[float]]",
+            "description": "2D matrix"
+          }
+        ],
+        "output": {
+          "type": "VarianceThreshold",
+          "description": "self"
+        }
+      },
+      {
+        "name": "transform(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "list[list[float]]",
+            "description": "2D matrix"
+          }
+        ],
+        "output": {
+          "type": "list[list[float]]",
+          "description": "Filtered 2D matrix"
+        }
+      },
+      {
+        "name": "fit_transform(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "list[list[float]]",
+            "description": "2D matrix"
+          }
+        ],
+        "output": {
+          "type": "list[list[float]]",
+          "description": "Filtered 2D matrix"
+        }
+      }
+    ],
+    "example": "VarianceThreshold(0.0).fit_transform([[1, 5], [2, 5]]) -> [[1], [2]]"
+  },
+  "problemFile": "problems/P011.json",
+  "testFile": "tests/test_P011.py",
+  "importsFrom": [
+    "from math_utils import calculate_variance"
+  ]
+}

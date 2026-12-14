@@ -1,0 +1,74 @@
+{
+  "id": "P004",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 2: Data preprocessing",
+  "title": "Implement Robust Scaling",
+  "file": "scalers.py",
+  "targetSymbol": "RobustScaler",
+  "kind": "class",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "M003",
+    "M008"
+  ],
+  "description": "Implement RobustScaler in scalers.py centering by median and scaling by IQR (Q75 - Q25). Return 0.0 if IQR == 0.",
+  "mathHint": "x' = (x - median) / (Q75 - Q25)",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "RobustScaler",
+      "description": "Outlier-robust scaler"
+    },
+    "methods": [
+      {
+        "name": "fit(self, data)",
+        "inputs": [
+          {
+            "name": "data",
+            "type": "list[float]",
+            "description": "1D data"
+          }
+        ],
+        "output": {
+          "type": "RobustScaler",
+          "description": "self"
+        }
+      },
+      {
+        "name": "transform(self, data)",
+        "inputs": [
+          {
+            "name": "data",
+            "type": "list[float]",
+            "description": "1D data"
+          }
+        ],
+        "output": {
+          "type": "list[float]",
+          "description": "Scaled values"
+        }
+      },
+      {
+        "name": "fit_transform(self, data)",
+        "inputs": [
+          {
+            "name": "data",
+            "type": "list[float]",
+            "description": "1D data"
+          }
+        ],
+        "output": {
+          "type": "list[float]",
+          "description": "Scaled values"
+        }
+      }
+    ],
+    "example": "RobustScaler().fit_transform([1, 2, 3, 4, 5]) -> [-1.0, -0.5, 0.0, 0.5, 1.0]"
+  },
+  "problemFile": "problems/P004.json",
+  "testFile": "tests/test_P004.py",
+  "importsFrom": [
+    "from math_utils import calculate_median",
+    "from statistics import calculate_percentile"
+  ]
+}

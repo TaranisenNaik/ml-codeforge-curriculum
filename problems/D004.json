@@ -1,0 +1,82 @@
+{
+  "id": "D004",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 12: Advanced Deep Learning",
+  "title": "Implement Multi-Head Attention",
+  "file": "attention.py",
+  "targetSymbol": "MultiHeadAttention",
+  "kind": "class",
+  "difficulty": "Hard",
+  "prerequisites": [
+    "D003"
+  ],
+  "description": "Implement MultiHeadAttention(d_model, num_heads, seed=42) in attention.py with forward(Q, K, V, mask=None).",
+  "mathHint": "Project Q, K, V with W_q, W_k, W_v; split into num_heads of size d_k = d_model // num_heads; apply scaled_dot_product_attention; concat and project with W_o.",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "MultiHeadAttention",
+      "description": "Multi-head attention layer"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, d_model, num_heads, seed=42)",
+        "inputs": [
+          {
+            "name": "d_model",
+            "type": "int",
+            "description": "Model dimension"
+          },
+          {
+            "name": "num_heads",
+            "type": "int",
+            "description": "Attention heads"
+          },
+          {
+            "name": "seed",
+            "type": "int",
+            "default": "42",
+            "description": "Seed"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "forward(self, Q, K, V, mask=None)",
+        "inputs": [
+          {
+            "name": "Q",
+            "type": "np.ndarray",
+            "description": "(T, d_model)"
+          },
+          {
+            "name": "K",
+            "type": "np.ndarray",
+            "description": "(T, d_model)"
+          },
+          {
+            "name": "V",
+            "type": "np.ndarray",
+            "description": "(T, d_model)"
+          },
+          {
+            "name": "mask",
+            "type": "np.ndarray | None",
+            "default": "None",
+            "description": "Optional mask"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "(T, d_model)"
+        }
+      }
+    ],
+    "example": "MultiHeadAttention(8, 2).forward(X, X, X).shape == X.shape"
+  },
+  "problemFile": "problems/D004.json",
+  "testFile": "tests/test_D004.py"
+}

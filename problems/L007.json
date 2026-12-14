@@ -1,0 +1,43 @@
+{
+  "id": "L007",
+  "stage": "Stage 2 \u2013 Machine Learning foundations",
+  "module": "Module 4: Loss functions",
+  "title": "Huber Loss",
+  "file": "regression_losses.py",
+  "targetSymbol": "huber_loss",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "L001",
+    "L002"
+  ],
+  "description": "Implement huber_loss(y_true, y_pred, delta=1.0) in regression_losses.py combining quadratic loss for small errors and linear loss for large errors.",
+  "mathHint": "e = |y - y_hat|\nL_delta(e) = 0.5 * e^2 if e <= delta else delta * (e - 0.5 * delta)\nReturn mean over all samples.",
+  "io": {
+    "inputs": [
+      {
+        "name": "y_true",
+        "type": "list[float]",
+        "description": "Ground truth"
+      },
+      {
+        "name": "y_pred",
+        "type": "list[float]",
+        "description": "Predictions"
+      },
+      {
+        "name": "delta",
+        "type": "float",
+        "default": "1.0",
+        "description": "Threshold"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Mean Huber loss"
+    },
+    "example": "huber_loss([0.0, 0.0], [0.5, 2.0], delta=1.0) -> 0.8125"
+  },
+  "problemFile": "problems/L007.json",
+  "testFile": "tests/test_L007.py"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "M003",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 1: NumPy and mathematical utilities",
+  "title": "Calculate Median",
+  "file": "math_utils.py",
+  "targetSymbol": "calculate_median",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Implement calculate_median in math_utils.py for odd and even length sequences without mutating the input. Raise ValueError if empty.",
+  "mathHint": "Sort values -> x_(0) <= ... <= x_(n-1).\nIf n is odd: x_(n//2).\nIf n is even: (x_(n//2 - 1) + x_(n//2)) / 2.",
+  "io": {
+    "inputs": [
+      {
+        "name": "values",
+        "type": "list[float]",
+        "description": "Non-empty list of numbers"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Median value"
+    },
+    "example": "calculate_median([3.0, 1.0, 2.0]) -> 2.0; calculate_median([1.0, 2.0, 3.0, 4.0]) -> 2.5"
+  },
+  "problemFile": "problems/M003.json",
+  "testFile": "tests/test_M003.py"
+}

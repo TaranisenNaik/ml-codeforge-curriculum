@@ -1,0 +1,31 @@
+{
+  "id": "A005",
+  "stage": "Stage 2 \u2013 Machine Learning foundations",
+  "module": "Module 5: Activation functions",
+  "title": "Implement Softmax",
+  "file": "activations.py",
+  "targetSymbol": "softmax",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "A001"
+  ],
+  "description": "Implement numerically stable softmax(logits) in activations.py for a 1D vector (subtracting max(logits) before exp).",
+  "mathHint": "z_i = x_i - max(x)\nsoftmax(x)_i = exp(z_i) / sum_j exp(z_j)",
+  "io": {
+    "inputs": [
+      {
+        "name": "logits",
+        "type": "list[float] | np.ndarray",
+        "description": "1D logits"
+      }
+    ],
+    "output": {
+      "type": "list[float] | np.ndarray",
+      "description": "Probability distribution summing to 1.0"
+    },
+    "example": "softmax([1.0, 2.0, 3.0]) -> [0.09003, 0.24473, 0.66524]"
+  },
+  "problemFile": "problems/A005.json",
+  "testFile": "tests/test_A005.py"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "N006",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 10: Neural network components",
+  "title": "Implement He Initialization",
+  "file": "initialization.py",
+  "targetSymbol": "he_init",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "N004"
+  ],
+  "description": "Implement he_init(fan_in, fan_out, seed=None) in initialization.py using Kaiming normal variance 2 / fan_in (ideal for ReLU).",
+  "mathHint": "std = sqrt(2 / fan_in); W ~ N(0, std^2)",
+  "io": {
+    "inputs": [
+      {
+        "name": "fan_in",
+        "type": "int",
+        "description": "Input units"
+      },
+      {
+        "name": "fan_out",
+        "type": "int",
+        "description": "Output units"
+      },
+      {
+        "name": "seed",
+        "type": "int | None",
+        "default": "None",
+        "description": "Seed"
+      }
+    ],
+    "output": {
+      "type": "np.ndarray",
+      "description": "Matrix of shape (fan_in, fan_out)"
+    },
+    "example": "he_init(100, 50, seed=0).shape == (100, 50)"
+  },
+  "problemFile": "problems/N006.json",
+  "testFile": "tests/test_N006.py"
+}

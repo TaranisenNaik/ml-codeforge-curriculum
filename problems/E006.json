@@ -1,0 +1,36 @@
+{
+  "id": "E006",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 9: Model evaluation",
+  "title": "Calculate ROC Curve",
+  "file": "roc_auc.py",
+  "targetSymbol": "roc_curve",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "E005"
+  ],
+  "description": "Implement roc_curve(y_true, y_scores) in roc_auc.py returning (fpr, tpr, thresholds) sorted by descending threshold starting at (0.0, 0.0) and ending at (1.0, 1.0).",
+  "mathHint": "For each unique score threshold t: predict 1 if score >= t.\nTPR = TP / (TP + FN), FPR = FP / (FP + TN).",
+  "io": {
+    "inputs": [
+      {
+        "name": "y_true",
+        "type": "list[int]",
+        "description": "Binary labels {0, 1}"
+      },
+      {
+        "name": "y_scores",
+        "type": "list[float]",
+        "description": "Predicted scores/probabilities"
+      }
+    ],
+    "output": {
+      "type": "tuple[list[float], list[float], list[float]]",
+      "description": "(fpr, tpr, thresholds)"
+    },
+    "example": "fpr, tpr, thresholds = roc_curve([0, 0, 1, 1], [0.1, 0.4, 0.35, 0.8])"
+  },
+  "problemFile": "problems/E006.json",
+  "testFile": "tests/test_E006.py"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "M004",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 1: NumPy and mathematical utilities",
+  "title": "Calculate Variance",
+  "file": "math_utils.py",
+  "targetSymbol": "calculate_variance",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "M001"
+  ],
+  "description": "Implement calculate_variance in math_utils.py supporting ddof=0 (population) and ddof=1 (sample). Raise ValueError if len(values) <= ddof.",
+  "mathHint": "sigma^2 = (1 / (n - ddof)) * sum_{i=1}^{n} (x_i - mu)^2",
+  "io": {
+    "inputs": [
+      {
+        "name": "values",
+        "type": "list[float]",
+        "description": "Numerical sequence"
+      },
+      {
+        "name": "ddof",
+        "type": "int",
+        "default": "0",
+        "description": "Delta degrees of freedom"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Variance"
+    },
+    "example": "calculate_variance([2.0, 4.0, 4.0, 4.0, 5.0, 5.0, 7.0, 9.0]) -> 4.0"
+  },
+  "problemFile": "problems/M004.json",
+  "testFile": "tests/test_M004.py",
+  "importsFrom": [
+    "calculate_mean (math_utils.py)"
+  ]
+}

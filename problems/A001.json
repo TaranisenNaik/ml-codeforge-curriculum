@@ -1,0 +1,29 @@
+{
+  "id": "A001",
+  "stage": "Stage 2 \u2013 Machine Learning foundations",
+  "module": "Module 5: Activation functions",
+  "title": "Implement Sigmoid",
+  "file": "activations.py",
+  "targetSymbol": "sigmoid",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Implement numerically stable sigmoid(x) in activations.py supporting a scalar float or NumPy array / list.",
+  "mathHint": "sigmoid(x) = 1 / (1 + exp(-x)) for x >= 0; exp(x) / (1 + exp(x)) for x < 0.",
+  "io": {
+    "inputs": [
+      {
+        "name": "x",
+        "type": "float | np.ndarray | list[float]",
+        "description": "Input value(s)"
+      }
+    ],
+    "output": {
+      "type": "float | np.ndarray | list[float]",
+      "description": "Sigmoid output in (0, 1)"
+    },
+    "example": "sigmoid(0.0) -> 0.5"
+  },
+  "problemFile": "problems/A001.json",
+  "testFile": "tests/test_A001.py"
+}

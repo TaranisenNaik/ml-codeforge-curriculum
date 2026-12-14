@@ -1,0 +1,47 @@
+{
+  "id": "C002",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 8: Classification algorithms",
+  "title": "Calculate Logistic Regression Loss",
+  "file": "logistic_regression.py",
+  "targetSymbol": "logistic_loss",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "C001",
+    "L004"
+  ],
+  "description": "Implement logistic_loss(X, y, weights, bias) in logistic_regression.py returning binary cross-entropy.",
+  "mathHint": "p = logistic_predict_proba(X, w, b)\nJ = -(1/n) * sum(y*log(p) + (1-y)*log(1-p))",
+  "io": {
+    "inputs": [
+      {
+        "name": "X",
+        "type": "np.ndarray",
+        "description": "Features (n, d)"
+      },
+      {
+        "name": "y",
+        "type": "np.ndarray",
+        "description": "Binary targets {0, 1}"
+      },
+      {
+        "name": "weights",
+        "type": "np.ndarray",
+        "description": "Weights (d,)"
+      },
+      {
+        "name": "bias",
+        "type": "float",
+        "description": "Bias"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Binary cross-entropy loss"
+    },
+    "example": "logistic_loss(X, y, w, b) -> float"
+  },
+  "problemFile": "problems/C002.json",
+  "testFile": "tests/test_C002.py"
+}

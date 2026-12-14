@@ -1,0 +1,37 @@
+{
+  "id": "M010",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 1: NumPy and mathematical utilities",
+  "title": "Implement Matrix Multiplication",
+  "file": "matrix_ops.py",
+  "targetSymbol": "matrix_multiply",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "M009",
+    "M013"
+  ],
+  "description": "Implement matrix_multiply in matrix_ops.py for A (m x k) and B (k x n). Raise ValueError on shape mismatch.",
+  "mathHint": "C_{i, j} = sum_{t=0}^{k-1} A_{i, t} * B_{t, j}",
+  "io": {
+    "inputs": [
+      {
+        "name": "a",
+        "type": "list[list[float]]",
+        "description": "Left matrix (m x k)"
+      },
+      {
+        "name": "b",
+        "type": "list[list[float]]",
+        "description": "Right matrix (k x n)"
+      }
+    ],
+    "output": {
+      "type": "list[list[float]]",
+      "description": "Product matrix (m x n)"
+    },
+    "example": "matrix_multiply([[1, 2], [3, 4]], [[5, 6], [7, 8]]) -> [[19, 22], [43, 50]]"
+  },
+  "problemFile": "problems/M010.json",
+  "testFile": "tests/test_M010.py"
+}

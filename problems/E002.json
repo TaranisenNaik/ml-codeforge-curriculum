@@ -1,0 +1,36 @@
+{
+  "id": "E002",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 9: Model evaluation",
+  "title": "Calculate Precision",
+  "file": "classification_metrics.py",
+  "targetSymbol": "precision_score",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "E005"
+  ],
+  "description": "Implement binary precision_score(y_true, y_pred) in classification_metrics.py (return 0.0 if TP + FP == 0).",
+  "mathHint": "Precision = TP / (TP + FP)",
+  "io": {
+    "inputs": [
+      {
+        "name": "y_true",
+        "type": "list[int]",
+        "description": "Binary true labels {0, 1}"
+      },
+      {
+        "name": "y_pred",
+        "type": "list[int]",
+        "description": "Binary predicted labels {0, 1}"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Precision in [0, 1]"
+    },
+    "example": "precision_score([1, 0, 1, 0], [1, 1, 1, 0]) -> 0.666667"
+  },
+  "problemFile": "problems/E002.json",
+  "testFile": "tests/test_E002.py"
+}

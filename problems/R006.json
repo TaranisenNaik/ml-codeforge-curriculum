@@ -1,0 +1,87 @@
+{
+  "id": "R006",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 7: Regression algorithms",
+  "title": "Implement Ridge Regression",
+  "file": "regularization.py",
+  "targetSymbol": "RidgeRegression",
+  "kind": "class",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "R003"
+  ],
+  "description": "Implement RidgeRegression(alpha=1.0, lr=0.01, epochs=1000) in regularization.py with L2 penalty on weights (not bias).",
+  "mathHint": "J(w, b) = MSE + alpha * ||w||_2^2\ndw = (2/n) * X^T (y_hat - y) + 2 * alpha * w",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "RidgeRegression",
+      "description": "L2-regularized linear regressor"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, alpha=1.0, lr=0.01, epochs=1000)",
+        "inputs": [
+          {
+            "name": "alpha",
+            "type": "float",
+            "default": "1.0",
+            "description": "L2 strength"
+          },
+          {
+            "name": "lr",
+            "type": "float",
+            "default": "0.01",
+            "description": "Learning rate"
+          },
+          {
+            "name": "epochs",
+            "type": "int",
+            "default": "1000",
+            "description": "Iterations"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "fit(self, X, y)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "Features"
+          },
+          {
+            "name": "y",
+            "type": "np.ndarray",
+            "description": "Targets"
+          }
+        ],
+        "output": {
+          "type": "RidgeRegression",
+          "description": "self"
+        }
+      },
+      {
+        "name": "predict(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "Features"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "Predictions"
+        }
+      }
+    ],
+    "example": "RidgeRegression(alpha=0.1).fit(X, y).predict(X)"
+  },
+  "problemFile": "problems/R006.json",
+  "testFile": "tests/test_R006.py"
+}

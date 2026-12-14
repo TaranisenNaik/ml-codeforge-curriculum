@@ -1,0 +1,36 @@
+{
+  "id": "N008",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 10: Neural network components",
+  "title": "Implement Dropout Backward Pass",
+  "file": "regularization.py",
+  "targetSymbol": "dropout_backward",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "N007"
+  ],
+  "description": "Implement dropout_backward(dout, mask) in regularization.py.",
+  "mathHint": "dX = dout * mask",
+  "io": {
+    "inputs": [
+      {
+        "name": "dout",
+        "type": "np.ndarray",
+        "description": "Upstream gradient"
+      },
+      {
+        "name": "mask",
+        "type": "np.ndarray",
+        "description": "Scaled dropout mask from forward pass"
+      }
+    ],
+    "output": {
+      "type": "np.ndarray",
+      "description": "Gradient w.r.t. input X"
+    },
+    "example": "dX = dropout_backward(dout, mask)"
+  },
+  "problemFile": "problems/N008.json",
+  "testFile": "tests/test_N008.py"
+}

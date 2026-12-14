@@ -1,0 +1,34 @@
+{
+  "id": "G004",
+  "stage": "Stage 2 \u2013 Machine Learning foundations",
+  "module": "Module 6: Gradients and optimization",
+  "title": "Calculate Sigmoid Derivative",
+  "file": "activation_gradients.py",
+  "targetSymbol": "sigmoid_derivative",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "A001"
+  ],
+  "description": "Implement sigmoid_derivative(x) in activation_gradients.py.",
+  "mathHint": "s = sigmoid(x)\ns'(x) = s * (1 - s)",
+  "io": {
+    "inputs": [
+      {
+        "name": "x",
+        "type": "float",
+        "description": "Pre-activation input"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Derivative at x"
+    },
+    "example": "sigmoid_derivative(0.0) -> 0.25"
+  },
+  "problemFile": "problems/G004.json",
+  "testFile": "tests/test_G004.py",
+  "importsFrom": [
+    "from activations import sigmoid"
+  ]
+}

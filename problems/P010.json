@@ -1,0 +1,41 @@
+{
+  "id": "P010",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 2: Data preprocessing",
+  "title": "Implement Polynomial Features",
+  "file": "feature_engineering.py",
+  "targetSymbol": "polynomial_features",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [],
+  "description": "Implement polynomial_features in feature_engineering.py generating all monomial combinations of degree 0..degree (or 1..degree if include_bias=False) for each row of X.",
+  "mathHint": "For x = [x_1, x_2] and degree=2 with bias: [1, x_1, x_2, x_1^2, x_1*x_2, x_2^2].",
+  "io": {
+    "inputs": [
+      {
+        "name": "X",
+        "type": "list[list[float]]",
+        "description": "2D feature matrix"
+      },
+      {
+        "name": "degree",
+        "type": "int",
+        "default": "2",
+        "description": "Maximum polynomial degree"
+      },
+      {
+        "name": "include_bias",
+        "type": "bool",
+        "default": "True",
+        "description": "Include constant 1.0 column"
+      }
+    ],
+    "output": {
+      "type": "list[list[float]]",
+      "description": "Expanded polynomial feature matrix"
+    },
+    "example": "polynomial_features([[2.0, 3.0]], degree=2) -> [[1.0, 2.0, 3.0, 4.0, 6.0, 9.0]]"
+  },
+  "problemFile": "problems/P010.json",
+  "testFile": "tests/test_P010.py"
+}

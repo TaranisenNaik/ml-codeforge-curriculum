@@ -1,0 +1,57 @@
+{
+  "id": "E012",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 9: Model evaluation",
+  "title": "Implement Grid Search",
+  "file": "model_selection.py",
+  "targetSymbol": "grid_search",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "E011"
+  ],
+  "description": "Implement grid_search(model_cls, param_grid, X, y, scoring_fn, k=3) in model_selection.py returning (best_params, best_score) across all Cartesian combinations.",
+  "mathHint": "Iterate over itertools.product(*param_grid.values()), compute mean cross_val_score for each config, return highest-scoring dict and score.",
+  "io": {
+    "inputs": [
+      {
+        "name": "model_cls",
+        "type": "type",
+        "description": "Model class accepting **params"
+      },
+      {
+        "name": "param_grid",
+        "type": "dict[str, list]",
+        "description": "Hyperparameter grid"
+      },
+      {
+        "name": "X",
+        "type": "np.ndarray",
+        "description": "Features"
+      },
+      {
+        "name": "y",
+        "type": "np.ndarray",
+        "description": "Targets"
+      },
+      {
+        "name": "scoring_fn",
+        "type": "Callable",
+        "description": "Metric function (higher is better)"
+      },
+      {
+        "name": "k",
+        "type": "int",
+        "default": "3",
+        "description": "CV folds"
+      }
+    ],
+    "output": {
+      "type": "tuple[dict, float]",
+      "description": "(best_params, best_mean_score)"
+    },
+    "example": "best_params, best_score = grid_search(KNNClassifier, {'k': [1, 3]}, X, y, accuracy_score)"
+  },
+  "problemFile": "problems/E012.json",
+  "testFile": "tests/test_E012.py"
+}

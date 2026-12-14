@@ -1,0 +1,43 @@
+{
+  "id": "CNN005",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 11: Convolutional Neural Networks",
+  "title": "Implement Average Pooling",
+  "file": "pooling.py",
+  "targetSymbol": "avg_pool2d",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "CNN004"
+  ],
+  "description": "Implement avg_pool2d(feature_map, pool_size=2, stride=2) in pooling.py.",
+  "mathHint": "out[i, j] = mean(feature_map[i*s : i*s+p, j*s : j*s+p])",
+  "io": {
+    "inputs": [
+      {
+        "name": "feature_map",
+        "type": "np.ndarray",
+        "description": "2D array (H, W)"
+      },
+      {
+        "name": "pool_size",
+        "type": "int",
+        "default": "2",
+        "description": "Window size"
+      },
+      {
+        "name": "stride",
+        "type": "int",
+        "default": "2",
+        "description": "Stride"
+      }
+    ],
+    "output": {
+      "type": "np.ndarray",
+      "description": "Average-pooled 2D array"
+    },
+    "example": "avg_pool2d(np.array([[1,2],[3,4]]), 2, 2) -> [[2.5]]"
+  },
+  "problemFile": "problems/CNN005.json",
+  "testFile": "tests/test_CNN005.py"
+}

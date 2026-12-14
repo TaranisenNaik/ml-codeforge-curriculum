@@ -1,0 +1,58 @@
+{
+  "id": "N013",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 10: Neural network components",
+  "title": "Implement Backpropagation for a Two-Layer Network",
+  "file": "backpropagation.py",
+  "targetSymbol": "two_layer_backprop",
+  "kind": "function",
+  "difficulty": "Hard",
+  "prerequisites": [
+    "N003",
+    "G005",
+    "G002"
+  ],
+  "description": "Implement two_layer_backprop(X, y, W1, b1, W2, b2) in backpropagation.py for a 2-layer ReLU + linear MSE network, returning (loss, dW1, db1, dW2, db2).",
+  "mathHint": "Z1 = X@W1+b1; A1 = ReLU(Z1); Z2 = A1@W2+b2\nL = mean((Z2-y)^2); dZ2 = 2*(Z2-y)/N\ndW2 = A1^T@dZ2; db2 = sum(dZ2,0); dA1 = dZ2@W2^T; dZ1 = dA1*(Z1>0)\ndW1 = X^T@dZ1; db1 = sum(dZ1,0)",
+  "io": {
+    "inputs": [
+      {
+        "name": "X",
+        "type": "np.ndarray",
+        "description": "Input (N, D)"
+      },
+      {
+        "name": "y",
+        "type": "np.ndarray",
+        "description": "Targets (N, O)"
+      },
+      {
+        "name": "W1",
+        "type": "np.ndarray",
+        "description": "(D, H)"
+      },
+      {
+        "name": "b1",
+        "type": "np.ndarray",
+        "description": "(H,)"
+      },
+      {
+        "name": "W2",
+        "type": "np.ndarray",
+        "description": "(H, O)"
+      },
+      {
+        "name": "b2",
+        "type": "np.ndarray",
+        "description": "(O,)"
+      }
+    ],
+    "output": {
+      "type": "tuple[float, np.ndarray, np.ndarray, np.ndarray, np.ndarray]",
+      "description": "(loss, dW1, db1, dW2, db2)"
+    },
+    "example": "loss, dW1, db1, dW2, db2 = two_layer_backprop(X, y, W1, b1, W2, b2)"
+  },
+  "problemFile": "problems/N013.json",
+  "testFile": "tests/test_N013.py"
+}

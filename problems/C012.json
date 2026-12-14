@@ -1,0 +1,62 @@
+{
+  "id": "C012",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 8: Classification algorithms",
+  "title": "Implement DBSCAN",
+  "file": "dbscan.py",
+  "targetSymbol": "DBSCAN",
+  "kind": "class",
+  "difficulty": "Hard",
+  "prerequisites": [
+    "M014"
+  ],
+  "description": "Implement DBSCAN(eps=0.5, min_samples=3) in dbscan.py with fit_predict(X) labeling noise points as -1 and clusters starting from 0.",
+  "mathHint": "Core point has >= min_samples points within radius eps. Expand density-reachable clusters via BFS/DFS; unvisited non-core points are noise (-1).",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "DBSCAN",
+      "description": "Density-based clustering"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, eps=0.5, min_samples=3)",
+        "inputs": [
+          {
+            "name": "eps",
+            "type": "float",
+            "default": "0.5",
+            "description": "Neighborhood radius"
+          },
+          {
+            "name": "min_samples",
+            "type": "int",
+            "default": "3",
+            "description": "Minimum points for core"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "fit_predict(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "Data (n, d)"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "Cluster labels (-1 for noise)"
+        }
+      }
+    ],
+    "example": "DBSCAN(eps=1.5, min_samples=2).fit_predict(X)"
+  },
+  "problemFile": "problems/C012.json",
+  "testFile": "tests/test_C012.py"
+}

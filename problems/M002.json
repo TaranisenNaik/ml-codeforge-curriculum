@@ -1,0 +1,36 @@
+{
+  "id": "M002",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 1: NumPy and mathematical utilities",
+  "title": "Calculate Weighted Mean",
+  "file": "math_utils.py",
+  "targetSymbol": "calculate_weighted_mean",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "M001"
+  ],
+  "description": "Implement calculate_weighted_mean in math_utils.py. Raise ValueError if lengths differ, inputs are empty, or sum of weights is 0.",
+  "mathHint": "mu_w = (sum_{i=1}^{n} w_i * x_i) / (sum_{i=1}^{n} w_i)",
+  "io": {
+    "inputs": [
+      {
+        "name": "values",
+        "type": "list[float]",
+        "description": "Numerical values"
+      },
+      {
+        "name": "weights",
+        "type": "list[float]",
+        "description": "Corresponding weights"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Weighted arithmetic mean"
+    },
+    "example": "calculate_weighted_mean([10.0, 20.0], [1.0, 3.0]) -> 17.5"
+  },
+  "problemFile": "problems/M002.json",
+  "testFile": "tests/test_M002.py"
+}

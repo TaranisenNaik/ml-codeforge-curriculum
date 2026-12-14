@@ -1,0 +1,67 @@
+{
+  "id": "P005",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 2: Data preprocessing",
+  "title": "Implement One-Hot Encoding",
+  "file": "encoders.py",
+  "targetSymbol": "OneHotEncoder",
+  "kind": "class",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Implement OneHotEncoder in encoders.py mapping sorted unique categories to binary indicator vectors.",
+  "mathHint": "For K sorted unique categories, category k maps to e_k in {0, 1}^K with 1 at index k and 0 elsewhere.",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "OneHotEncoder",
+      "description": "One-hot encoder"
+    },
+    "methods": [
+      {
+        "name": "fit(self, labels)",
+        "inputs": [
+          {
+            "name": "labels",
+            "type": "list[str | int]",
+            "description": "1D categorical labels"
+          }
+        ],
+        "output": {
+          "type": "OneHotEncoder",
+          "description": "self"
+        }
+      },
+      {
+        "name": "transform(self, labels)",
+        "inputs": [
+          {
+            "name": "labels",
+            "type": "list[str | int]",
+            "description": "1D labels"
+          }
+        ],
+        "output": {
+          "type": "list[list[int]]",
+          "description": "2D one-hot encoded matrix"
+        }
+      },
+      {
+        "name": "fit_transform(self, labels)",
+        "inputs": [
+          {
+            "name": "labels",
+            "type": "list[str | int]",
+            "description": "1D labels"
+          }
+        ],
+        "output": {
+          "type": "list[list[int]]",
+          "description": "2D one-hot encoded matrix"
+        }
+      }
+    ],
+    "example": "OneHotEncoder().fit_transform(['cat', 'dog', 'cat']) -> [[1, 0], [0, 1], [1, 0]]"
+  },
+  "problemFile": "problems/P005.json",
+  "testFile": "tests/test_P005.py"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "R003",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 7: Regression algorithms",
+  "title": "Train Linear Regression Using Gradient Descent",
+  "file": "linear_model.py",
+  "targetSymbol": "LinearRegressionGD",
+  "kind": "class",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "R002",
+    "G002",
+    "G006"
+  ],
+  "description": "Implement LinearRegressionGD(lr=0.01, epochs=1000) in linear_model.py with fit(X, y) and predict(X).",
+  "mathHint": "dw = (2 / n) * X^T @ (y_hat - y)\ndb = (2 / n) * sum(y_hat - y)\nw -= lr * dw; b -= lr * db",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "LinearRegressionGD",
+      "description": "Gradient-descent linear regressor"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, lr=0.01, epochs=1000)",
+        "inputs": [
+          {
+            "name": "lr",
+            "type": "float",
+            "default": "0.01",
+            "description": "Learning rate"
+          },
+          {
+            "name": "epochs",
+            "type": "int",
+            "default": "1000",
+            "description": "Iterations"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "fit(self, X, y)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "Features (n, d)"
+          },
+          {
+            "name": "y",
+            "type": "np.ndarray",
+            "description": "Targets (n,)"
+          }
+        ],
+        "output": {
+          "type": "LinearRegressionGD",
+          "description": "self"
+        }
+      },
+      {
+        "name": "predict(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "Features (m, d)"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "Predictions (m,)"
+        }
+      }
+    ],
+    "example": "LinearRegressionGD(lr=0.05, epochs=1000).fit(X, y).predict([[4.0]])"
+  },
+  "problemFile": "problems/R003.json",
+  "testFile": "tests/test_R003.py"
+}

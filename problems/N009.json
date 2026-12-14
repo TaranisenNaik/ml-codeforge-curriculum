@@ -1,0 +1,48 @@
+{
+  "id": "N009",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 10: Neural network components",
+  "title": "Implement Batch Normalization",
+  "file": "normalization.py",
+  "targetSymbol": "batch_norm_forward",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "M001",
+    "M004"
+  ],
+  "description": "Implement batch_norm_forward(X, gamma, beta, eps=1e-5) in normalization.py normalizing each feature across the batch (axis=0).",
+  "mathHint": "mu = mean(X, axis=0); var = var(X, axis=0)\nX_hat = (X - mu) / sqrt(var + eps)\nout = gamma * X_hat + beta",
+  "io": {
+    "inputs": [
+      {
+        "name": "X",
+        "type": "np.ndarray",
+        "description": "Batch (N, D)"
+      },
+      {
+        "name": "gamma",
+        "type": "np.ndarray",
+        "description": "Scale (D,)"
+      },
+      {
+        "name": "beta",
+        "type": "np.ndarray",
+        "description": "Shift (D,)"
+      },
+      {
+        "name": "eps",
+        "type": "float",
+        "default": "1e-5",
+        "description": "Stability epsilon"
+      }
+    ],
+    "output": {
+      "type": "np.ndarray",
+      "description": "Normalized output (N, D)"
+    },
+    "example": "batch_norm_forward(X, np.ones(D), np.zeros(D))"
+  },
+  "problemFile": "problems/N009.json",
+  "testFile": "tests/test_N009.py"
+}

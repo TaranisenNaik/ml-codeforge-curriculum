@@ -1,0 +1,40 @@
+{
+  "id": "G001",
+  "stage": "Stage 2 \u2013 Machine Learning foundations",
+  "module": "Module 6: Gradients and optimization",
+  "title": "Calculate Numerical Derivative",
+  "file": "numerical_gradients.py",
+  "targetSymbol": "numerical_derivative",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Implement central-difference numerical_derivative(f, x, eps=1e-5) in numerical_gradients.py.",
+  "mathHint": "f'(x) \u2248 (f(x + eps) - f(x - eps)) / (2 * eps)",
+  "io": {
+    "inputs": [
+      {
+        "name": "f",
+        "type": "Callable[[float], float]",
+        "description": "Scalar function"
+      },
+      {
+        "name": "x",
+        "type": "float",
+        "description": "Point at which to differentiate"
+      },
+      {
+        "name": "eps",
+        "type": "float",
+        "default": "1e-5",
+        "description": "Step size"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Approximate derivative f'(x)"
+    },
+    "example": "numerical_derivative(lambda x: x**2, 3.0) -> 6.0"
+  },
+  "problemFile": "problems/G001.json",
+  "testFile": "tests/test_G001.py"
+}

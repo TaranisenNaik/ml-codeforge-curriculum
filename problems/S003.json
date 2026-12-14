@@ -1,0 +1,41 @@
+{
+  "id": "S003",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 3: Probability and statistics",
+  "title": "Implement Normal Distribution",
+  "file": "distributions.py",
+  "targetSymbol": "normal_cdf",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Implement normal_cdf(x, mu=0.0, sigma=1.0) in distributions.py computing the cumulative distribution function P(X <= x). Raise ValueError if sigma <= 0.",
+  "mathHint": "Phi(x) = 0.5 * (1 + erf((x - mu) / (sigma * sqrt(2))))",
+  "io": {
+    "inputs": [
+      {
+        "name": "x",
+        "type": "float",
+        "description": "Evaluation point"
+      },
+      {
+        "name": "mu",
+        "type": "float",
+        "default": "0.0",
+        "description": "Mean"
+      },
+      {
+        "name": "sigma",
+        "type": "float",
+        "default": "1.0",
+        "description": "Standard deviation (> 0)"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "CDF value in (0, 1)"
+    },
+    "example": "normal_cdf(0.0) -> 0.5"
+  },
+  "problemFile": "problems/S003.json",
+  "testFile": "tests/test_S003.py"
+}

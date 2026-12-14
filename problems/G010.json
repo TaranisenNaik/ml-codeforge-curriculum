@@ -1,0 +1,73 @@
+{
+  "id": "G010",
+  "stage": "Stage 2 \u2013 Machine Learning foundations",
+  "module": "Module 6: Gradients and optimization",
+  "title": "Implement RMSProp",
+  "file": "optimizers.py",
+  "targetSymbol": "RMSProp",
+  "kind": "class",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "G007"
+  ],
+  "description": "Implement RMSProp(lr=0.001, beta=0.9, eps=1e-8) in optimizers.py.",
+  "mathHint": "s_t = beta * s_{t-1} + (1 - beta) * grad^2\ntheta_t = theta_{t-1} - lr * grad / (sqrt(s_t) + eps)",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "RMSProp",
+      "description": "RMSProp optimizer"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, lr=0.001, beta=0.9, eps=1e-8)",
+        "inputs": [
+          {
+            "name": "lr",
+            "type": "float",
+            "default": "0.001",
+            "description": "Learning rate"
+          },
+          {
+            "name": "beta",
+            "type": "float",
+            "default": "0.9",
+            "description": "Decay rate"
+          },
+          {
+            "name": "eps",
+            "type": "float",
+            "default": "1e-8",
+            "description": "Stability term"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "step(self, params, grads)",
+        "inputs": [
+          {
+            "name": "params",
+            "type": "np.ndarray",
+            "description": "Parameters"
+          },
+          {
+            "name": "grads",
+            "type": "np.ndarray",
+            "description": "Gradients"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "Updated parameters"
+        }
+      }
+    ],
+    "example": "RMSProp(lr=0.1).step(np.array([1.0]), np.array([2.0]))"
+  },
+  "problemFile": "problems/G010.json",
+  "testFile": "tests/test_G010.py"
+}

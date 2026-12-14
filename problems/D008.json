@@ -1,0 +1,80 @@
+{
+  "id": "D008",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 12: Advanced Deep Learning",
+  "title": "Build a Transformer Encoder Block",
+  "file": "transformer.py",
+  "targetSymbol": "TransformerEncoderBlock",
+  "kind": "class",
+  "difficulty": "Hard",
+  "prerequisites": [
+    "D004",
+    "D005",
+    "D006",
+    "D007"
+  ],
+  "description": "Implement TransformerEncoderBlock(d_model, num_heads, d_ff, seed=42) in transformer.py combining MultiHeadAttention, Residual + LayerNorm, and FeedForwardNetwork + Residual + LayerNorm.",
+  "mathHint": "x1 = LN1(x + MHA(x, x, x, mask))\nx2 = LN2(x1 + FFN(x1))",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "TransformerEncoderBlock",
+      "description": "Transformer encoder layer"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, d_model, num_heads, d_ff, seed=42)",
+        "inputs": [
+          {
+            "name": "d_model",
+            "type": "int",
+            "description": "Model dim"
+          },
+          {
+            "name": "num_heads",
+            "type": "int",
+            "description": "Heads"
+          },
+          {
+            "name": "d_ff",
+            "type": "int",
+            "description": "FFN hidden dim"
+          },
+          {
+            "name": "seed",
+            "type": "int",
+            "default": "42",
+            "description": "Seed"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "forward(self, x, mask=None)",
+        "inputs": [
+          {
+            "name": "x",
+            "type": "np.ndarray",
+            "description": "(T, d_model)"
+          },
+          {
+            "name": "mask",
+            "type": "np.ndarray | None",
+            "default": "None",
+            "description": "Optional mask"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "(T, d_model)"
+        }
+      }
+    ],
+    "example": "TransformerEncoderBlock(8, 2, 16).forward(X).shape == X.shape"
+  },
+  "problemFile": "problems/D008.json",
+  "testFile": "tests/test_D008.py"
+}

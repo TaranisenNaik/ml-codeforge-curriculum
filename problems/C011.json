@@ -1,0 +1,82 @@
+{
+  "id": "C011",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 8: Classification algorithms",
+  "title": "Implement K-Means Clustering",
+  "file": "kmeans.py",
+  "targetSymbol": "KMeans",
+  "kind": "class",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "M014"
+  ],
+  "description": "Implement KMeans(k=2, max_iters=100, random_state=None) in kmeans.py with fit(X) and predict(X).",
+  "mathHint": "1. Initialize k centroids.\n2. Assign each point to nearest centroid.\n3. Recompute centroids as cluster means until convergence.",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "KMeans",
+      "description": "K-Means clustering"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, k=2, max_iters=100, random_state=None)",
+        "inputs": [
+          {
+            "name": "k",
+            "type": "int",
+            "default": "2",
+            "description": "Clusters"
+          },
+          {
+            "name": "max_iters",
+            "type": "int",
+            "default": "100",
+            "description": "Max iterations"
+          },
+          {
+            "name": "random_state",
+            "type": "int | None",
+            "default": "None",
+            "description": "Seed"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "fit(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "Data (n, d)"
+          }
+        ],
+        "output": {
+          "type": "KMeans",
+          "description": "self"
+        }
+      },
+      {
+        "name": "predict(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "Data (m, d)"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "Cluster indices"
+        }
+      }
+    ],
+    "example": "KMeans(k=2, random_state=0).fit(X).predict(X)"
+  },
+  "problemFile": "problems/C011.json",
+  "testFile": "tests/test_C011.py"
+}

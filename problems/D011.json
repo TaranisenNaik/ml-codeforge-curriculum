@@ -1,0 +1,72 @@
+{
+  "id": "D011",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 12: Advanced Deep Learning",
+  "title": "Implement GRU Cell",
+  "file": "gru.py",
+  "targetSymbol": "GRUCell",
+  "kind": "class",
+  "difficulty": "Hard",
+  "prerequisites": [
+    "D009",
+    "A001"
+  ],
+  "description": "Implement GRUCell(input_dim, hidden_dim, seed=42) in gru.py with forward(x_t, h_prev) returning h_t.",
+  "mathHint": "z = sigmoid(x@Wz + h@Uz + bz)\nr = sigmoid(x@Wr + h@Ur + br)\nh_tilde = tanh(x@Wh + (r*h)@Uh + bh)\nh_t = (1 - z)*h + z*h_tilde",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "GRUCell",
+      "description": "Single-step GRU cell"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, input_dim, hidden_dim, seed=42)",
+        "inputs": [
+          {
+            "name": "input_dim",
+            "type": "int",
+            "description": "Input dim"
+          },
+          {
+            "name": "hidden_dim",
+            "type": "int",
+            "description": "Hidden dim"
+          },
+          {
+            "name": "seed",
+            "type": "int",
+            "default": "42",
+            "description": "Seed"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "forward(self, x_t, h_prev)",
+        "inputs": [
+          {
+            "name": "x_t",
+            "type": "np.ndarray",
+            "description": "(input_dim,)"
+          },
+          {
+            "name": "h_prev",
+            "type": "np.ndarray",
+            "description": "(hidden_dim,)"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "Next hidden state h_t"
+        }
+      }
+    ],
+    "example": "h = GRUCell(4, 6).forward(x, np.zeros(6))"
+  },
+  "problemFile": "problems/D011.json",
+  "testFile": "tests/test_D011.py"
+}

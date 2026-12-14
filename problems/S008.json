@@ -1,0 +1,44 @@
+{
+  "id": "S008",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 3: Probability and statistics",
+  "title": "Calculate Information Gain",
+  "file": "information_theory.py",
+  "targetSymbol": "information_gain",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "S007"
+  ],
+  "description": "Implement information_gain(parent_labels, left_labels, right_labels) in information_theory.py.",
+  "mathHint": "IG = H(parent) - (|L|/N)*H(L) - (|R|/N)*H(R)",
+  "io": {
+    "inputs": [
+      {
+        "name": "parent",
+        "type": "list",
+        "description": "Labels before split"
+      },
+      {
+        "name": "left",
+        "type": "list",
+        "description": "Left child labels"
+      },
+      {
+        "name": "right",
+        "type": "list",
+        "description": "Right child labels"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Information gain in bits"
+    },
+    "example": "information_gain([0,0,1,1], [0,0], [1,1]) -> 1.0"
+  },
+  "problemFile": "problems/S008.json",
+  "testFile": "tests/test_S008.py",
+  "importsFrom": [
+    "calculate_entropy (information_theory.py)"
+  ]
+}

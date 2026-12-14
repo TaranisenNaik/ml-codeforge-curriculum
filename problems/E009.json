@@ -1,0 +1,41 @@
+{
+  "id": "E009",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 9: Model evaluation",
+  "title": "Calculate Adjusted R-Squared",
+  "file": "regression_metrics.py",
+  "targetSymbol": "adjusted_r2_score",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "E008"
+  ],
+  "description": "Implement adjusted_r2_score(y_true, y_pred, n_features) in regression_metrics.py.",
+  "mathHint": "R^2_adj = 1 - (1 - R^2) * (n - 1) / (n - p - 1)",
+  "io": {
+    "inputs": [
+      {
+        "name": "y_true",
+        "type": "list[float]",
+        "description": "True values"
+      },
+      {
+        "name": "y_pred",
+        "type": "list[float]",
+        "description": "Predicted values"
+      },
+      {
+        "name": "n_features",
+        "type": "int",
+        "description": "Number of predictors p"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Adjusted R^2"
+    },
+    "example": "adjusted_r2_score([1, 2, 3, 4], [1, 2, 3, 4], n_features=1) -> 1.0"
+  },
+  "problemFile": "problems/E009.json",
+  "testFile": "tests/test_E009.py"
+}

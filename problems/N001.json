@@ -1,0 +1,66 @@
+{
+  "id": "N001",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 10: Neural network components",
+  "title": "Implement a Neuron",
+  "file": "neuron.py",
+  "targetSymbol": "Neuron",
+  "kind": "class",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "M013",
+    "A001"
+  ],
+  "description": "Implement Neuron(weights, bias, activation) in neuron.py with forward(inputs) computing activation(w \u00b7 x + b).",
+  "mathHint": "z = sum_i w_i * x_i + b; y = activation(z)",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "Neuron",
+      "description": "Single artificial neuron"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, weights, bias, activation)",
+        "inputs": [
+          {
+            "name": "weights",
+            "type": "list[float]",
+            "description": "Weights"
+          },
+          {
+            "name": "bias",
+            "type": "float",
+            "description": "Bias"
+          },
+          {
+            "name": "activation",
+            "type": "Callable[[float], float]",
+            "description": "Activation function"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "forward(self, inputs)",
+        "inputs": [
+          {
+            "name": "inputs",
+            "type": "list[float]",
+            "description": "Input vector"
+          }
+        ],
+        "output": {
+          "type": "float",
+          "description": "Activated output"
+        }
+      }
+    ],
+    "example": "Neuron([1.0, -1.0], 0.0, sigmoid).forward([2.0, 2.0]) -> 0.5"
+  },
+  "problemFile": "problems/N001.json",
+  "testFile": "tests/test_N001.py"
+}

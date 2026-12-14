@@ -1,0 +1,67 @@
+{
+  "id": "G009",
+  "stage": "Stage 2 \u2013 Machine Learning foundations",
+  "module": "Module 6: Gradients and optimization",
+  "title": "Implement Momentum",
+  "file": "optimizers.py",
+  "targetSymbol": "Momentum",
+  "kind": "class",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "G007"
+  ],
+  "description": "Implement Momentum(lr=0.01, beta=0.9) optimizer in optimizers.py maintaining velocity state.",
+  "mathHint": "v_t = beta * v_{t-1} + grad\ntheta_t = theta_{t-1} - lr * v_t",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "Momentum",
+      "description": "SGD with momentum"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, lr=0.01, beta=0.9)",
+        "inputs": [
+          {
+            "name": "lr",
+            "type": "float",
+            "default": "0.01",
+            "description": "Learning rate"
+          },
+          {
+            "name": "beta",
+            "type": "float",
+            "default": "0.9",
+            "description": "Momentum coefficient"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "step(self, params, grads)",
+        "inputs": [
+          {
+            "name": "params",
+            "type": "np.ndarray",
+            "description": "Parameters"
+          },
+          {
+            "name": "grads",
+            "type": "np.ndarray",
+            "description": "Gradients"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "Updated parameters"
+        }
+      }
+    ],
+    "example": "opt = Momentum(lr=0.1, beta=0.9); opt.step(w, g)"
+  },
+  "problemFile": "problems/G009.json",
+  "testFile": "tests/test_G009.py"
+}

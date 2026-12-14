@@ -1,0 +1,35 @@
+{
+  "id": "S006",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 3: Probability and statistics",
+  "title": "Calculate Z-Score",
+  "file": "statistics.py",
+  "targetSymbol": "calculate_z_scores",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "M001",
+    "M005"
+  ],
+  "description": "Implement calculate_z_scores(values) in statistics.py returning the z-score for every element. Return all 0.0 if std == 0.",
+  "mathHint": "z_i = (x_i - mu) / sigma",
+  "io": {
+    "inputs": [
+      {
+        "name": "values",
+        "type": "list[float]",
+        "description": "Non-empty list of numbers"
+      }
+    ],
+    "output": {
+      "type": "list[float]",
+      "description": "List of z-scores"
+    },
+    "example": "calculate_z_scores([2.0, 4.0, 6.0]) -> [-1.2247, 0.0, 1.2247]"
+  },
+  "problemFile": "problems/S006.json",
+  "testFile": "tests/test_S006.py",
+  "importsFrom": [
+    "from math_utils import calculate_mean, calculate_std"
+  ]
+}

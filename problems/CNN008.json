@@ -1,0 +1,48 @@
+{
+  "id": "CNN008",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 11: Convolutional Neural Networks",
+  "title": "Implement Pooling Backward Pass",
+  "file": "pooling.py",
+  "targetSymbol": "max_pool2d_backward",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "CNN004"
+  ],
+  "description": "Implement max_pool2d_backward(dout, feature_map, pool_size=2, stride=2) in pooling.py routing each gradient to the argmax position in its window.",
+  "mathHint": "For each window (i, j): find (r*, c*) = argmax(window); dX[i*s+r*, j*s+c*] += dout[i, j].",
+  "io": {
+    "inputs": [
+      {
+        "name": "dout",
+        "type": "np.ndarray",
+        "description": "Upstream gradient"
+      },
+      {
+        "name": "feature_map",
+        "type": "np.ndarray",
+        "description": "Original 2D input"
+      },
+      {
+        "name": "pool_size",
+        "type": "int",
+        "default": "2",
+        "description": "Pool size"
+      },
+      {
+        "name": "stride",
+        "type": "int",
+        "default": "2",
+        "description": "Stride"
+      }
+    ],
+    "output": {
+      "type": "np.ndarray",
+      "description": "Gradient of shape feature_map.shape"
+    },
+    "example": "max_pool2d_backward(np.array([[5.0]]), np.array([[1,2],[3,4]])) -> [[0,0],[0,5]]"
+  },
+  "problemFile": "problems/CNN008.json",
+  "testFile": "tests/test_CNN008.py"
+}

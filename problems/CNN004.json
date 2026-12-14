@@ -1,0 +1,41 @@
+{
+  "id": "CNN004",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 11: Convolutional Neural Networks",
+  "title": "Implement Max Pooling",
+  "file": "pooling.py",
+  "targetSymbol": "max_pool2d",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Implement max_pool2d(feature_map, pool_size=2, stride=2) in pooling.py.",
+  "mathHint": "out[i, j] = max(feature_map[i*s : i*s+p, j*s : j*s+p])",
+  "io": {
+    "inputs": [
+      {
+        "name": "feature_map",
+        "type": "np.ndarray",
+        "description": "2D array (H, W)"
+      },
+      {
+        "name": "pool_size",
+        "type": "int",
+        "default": "2",
+        "description": "Window size"
+      },
+      {
+        "name": "stride",
+        "type": "int",
+        "default": "2",
+        "description": "Stride"
+      }
+    ],
+    "output": {
+      "type": "np.ndarray",
+      "description": "Pooled 2D array"
+    },
+    "example": "max_pool2d(np.array([[1,2],[3,4]]), 2, 2) -> [[4]]"
+  },
+  "problemFile": "problems/CNN004.json",
+  "testFile": "tests/test_CNN004.py"
+}

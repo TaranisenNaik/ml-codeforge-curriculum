@@ -1,0 +1,34 @@
+{
+  "id": "M015",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 1: NumPy and mathematical utilities",
+  "title": "Calculate Manhattan Distance",
+  "file": "distance.py",
+  "targetSymbol": "manhattan_distance",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Implement manhattan_distance in distance.py between two equal-length vectors.",
+  "mathHint": "d_1(a, b) = sum_{i=1}^{n} |a_i - b_i|",
+  "io": {
+    "inputs": [
+      {
+        "name": "a",
+        "type": "list[float]",
+        "description": "First vector"
+      },
+      {
+        "name": "b",
+        "type": "list[float]",
+        "description": "Second vector"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "L1 Manhattan distance"
+    },
+    "example": "manhattan_distance([1, 2], [4, 6]) -> 7.0"
+  },
+  "problemFile": "problems/M015.json",
+  "testFile": "tests/test_M015.py"
+}

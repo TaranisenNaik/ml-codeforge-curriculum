@@ -1,0 +1,56 @@
+{
+  "id": "E011",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 9: Model evaluation",
+  "title": "Implement Cross-Validation",
+  "file": "model_selection.py",
+  "targetSymbol": "cross_val_score",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "P008",
+    "E001"
+  ],
+  "description": "Implement cross_val_score(model_fn, X, y, scoring_fn, k=5) in model_selection.py returning a list of k fold scores.",
+  "mathHint": "For each (train_idx, val_idx) from k_fold_split: instantiate model_fn(), fit on train, predict on val, score with scoring_fn.",
+  "io": {
+    "inputs": [
+      {
+        "name": "model_fn",
+        "type": "Callable[[], object]",
+        "description": "Zero-arg factory returning a fresh model with fit/predict"
+      },
+      {
+        "name": "X",
+        "type": "np.ndarray",
+        "description": "Features"
+      },
+      {
+        "name": "y",
+        "type": "np.ndarray",
+        "description": "Targets"
+      },
+      {
+        "name": "scoring_fn",
+        "type": "Callable[[y_true, y_pred], float]",
+        "description": "Metric function"
+      },
+      {
+        "name": "k",
+        "type": "int",
+        "default": "5",
+        "description": "Number of folds"
+      }
+    ],
+    "output": {
+      "type": "list[float]",
+      "description": "Score per fold"
+    },
+    "example": "cross_val_score(lambda: KNNClassifier(k=1), X, y, accuracy_score, k=3)"
+  },
+  "problemFile": "problems/E011.json",
+  "testFile": "tests/test_E011.py",
+  "importsFrom": [
+    "from data_split import k_fold_split"
+  ]
+}

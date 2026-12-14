@@ -1,0 +1,39 @@
+{
+  "id": "L002",
+  "stage": "Stage 2 \u2013 Machine Learning foundations",
+  "module": "Module 4: Loss functions",
+  "title": "Mean Absolute Error",
+  "file": "regression_losses.py",
+  "targetSymbol": "mae_loss",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "M001"
+  ],
+  "description": "Implement mae_loss(y_true, y_pred) in regression_losses.py.",
+  "mathHint": "MAE = (1 / n) * sum_{i=1}^{n} |y_true[i] - y_pred[i]|",
+  "io": {
+    "inputs": [
+      {
+        "name": "y_true",
+        "type": "list[float]",
+        "description": "Ground-truth targets"
+      },
+      {
+        "name": "y_pred",
+        "type": "list[float]",
+        "description": "Predicted values"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Mean absolute error"
+    },
+    "example": "mae_loss([3.0, -0.5, 2.0], [2.5, 0.0, 2.0]) -> 0.333333"
+  },
+  "problemFile": "problems/L002.json",
+  "testFile": "tests/test_L002.py",
+  "importsFrom": [
+    "from math_utils import calculate_mean"
+  ]
+}

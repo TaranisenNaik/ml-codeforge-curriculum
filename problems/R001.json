@@ -1,0 +1,41 @@
+{
+  "id": "R001",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 7: Regression algorithms",
+  "title": "Implement Linear Prediction",
+  "file": "linear_model.py",
+  "targetSymbol": "linear_predict",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "M010"
+  ],
+  "description": "Implement linear_predict(X, weights, bias) in linear_model.py computing y_hat = X @ w + b.",
+  "mathHint": "y_hat = X @ w + b",
+  "io": {
+    "inputs": [
+      {
+        "name": "X",
+        "type": "np.ndarray",
+        "description": "Input matrix of shape (n, d)"
+      },
+      {
+        "name": "weights",
+        "type": "np.ndarray",
+        "description": "Weight vector of shape (d,)"
+      },
+      {
+        "name": "bias",
+        "type": "float",
+        "description": "Scalar bias"
+      }
+    ],
+    "output": {
+      "type": "np.ndarray",
+      "description": "Predictions of shape (n,)"
+    },
+    "example": "linear_predict(np.array([[1, 2]]), np.array([3, 4]), 1.0) -> array([12.0])"
+  },
+  "problemFile": "problems/R001.json",
+  "testFile": "tests/test_R001.py"
+}

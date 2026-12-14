@@ -1,0 +1,37 @@
+{
+  "id": "A007",
+  "stage": "Stage 2 \u2013 Machine Learning foundations",
+  "module": "Module 5: Activation functions",
+  "title": "Implement ELU",
+  "file": "activations.py",
+  "targetSymbol": "elu",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "A002"
+  ],
+  "description": "Implement elu(x, alpha=1.0) in activations.py.",
+  "mathHint": "ELU(x) = x if x > 0 else alpha * (exp(x) - 1)",
+  "io": {
+    "inputs": [
+      {
+        "name": "x",
+        "type": "float | np.ndarray",
+        "description": "Input value(s)"
+      },
+      {
+        "name": "alpha",
+        "type": "float",
+        "default": "1.0",
+        "description": "Scale for negative inputs"
+      }
+    ],
+    "output": {
+      "type": "float | np.ndarray",
+      "description": "ELU output"
+    },
+    "example": "elu(-1.0, alpha=1.0) -> -0.632121"
+  },
+  "problemFile": "problems/A007.json",
+  "testFile": "tests/test_A007.py"
+}

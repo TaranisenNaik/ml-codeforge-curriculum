@@ -1,0 +1,29 @@
+{
+  "id": "A004",
+  "stage": "Stage 2 \u2013 Machine Learning foundations",
+  "module": "Module 5: Activation functions",
+  "title": "Implement Tanh",
+  "file": "activations.py",
+  "targetSymbol": "tanh",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Implement tanh(x) in activations.py.",
+  "mathHint": "tanh(x) = (exp(x) - exp(-x)) / (exp(x) + exp(-x))",
+  "io": {
+    "inputs": [
+      {
+        "name": "x",
+        "type": "float | np.ndarray | list[float]",
+        "description": "Input value(s)"
+      }
+    ],
+    "output": {
+      "type": "float | np.ndarray | list[float]",
+      "description": "Hyperbolic tangent in (-1, 1)"
+    },
+    "example": "tanh(0.0) -> 0.0"
+  },
+  "problemFile": "problems/A004.json",
+  "testFile": "tests/test_A004.py"
+}

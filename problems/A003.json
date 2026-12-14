@@ -1,0 +1,37 @@
+{
+  "id": "A003",
+  "stage": "Stage 2 \u2013 Machine Learning foundations",
+  "module": "Module 5: Activation functions",
+  "title": "Implement Leaky ReLU",
+  "file": "activations.py",
+  "targetSymbol": "leaky_relu",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "A002"
+  ],
+  "description": "Implement leaky_relu(x, alpha=0.01) in activations.py.",
+  "mathHint": "LeakyReLU(x) = x if x > 0 else alpha * x",
+  "io": {
+    "inputs": [
+      {
+        "name": "x",
+        "type": "float | np.ndarray | list[float]",
+        "description": "Input value(s)"
+      },
+      {
+        "name": "alpha",
+        "type": "float",
+        "default": "0.01",
+        "description": "Negative slope"
+      }
+    ],
+    "output": {
+      "type": "float | np.ndarray | list[float]",
+      "description": "Activated output"
+    },
+    "example": "leaky_relu(-2.0, alpha=0.1) -> -0.2"
+  },
+  "problemFile": "problems/A003.json",
+  "testFile": "tests/test_A003.py"
+}

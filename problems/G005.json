@@ -1,0 +1,31 @@
+{
+  "id": "G005",
+  "stage": "Stage 2 \u2013 Machine Learning foundations",
+  "module": "Module 6: Gradients and optimization",
+  "title": "Calculate ReLU Derivative",
+  "file": "activation_gradients.py",
+  "targetSymbol": "relu_derivative",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "A002"
+  ],
+  "description": "Implement relu_derivative(x) in activation_gradients.py returning 1.0 for x > 0 else 0.0.",
+  "mathHint": "ReLU'(x) = 1.0 if x > 0 else 0.0",
+  "io": {
+    "inputs": [
+      {
+        "name": "x",
+        "type": "float",
+        "description": "Pre-activation input"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Derivative (1.0 or 0.0)"
+    },
+    "example": "relu_derivative(2.0) -> 1.0; relu_derivative(-1.0) -> 0.0"
+  },
+  "problemFile": "problems/G005.json",
+  "testFile": "tests/test_G005.py"
+}

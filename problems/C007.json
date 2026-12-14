@@ -1,0 +1,37 @@
+{
+  "id": "C007",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 8: Classification algorithms",
+  "title": "Implement Decision Tree Splitting",
+  "file": "decision_tree.py",
+  "targetSymbol": "find_best_split",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "S008",
+    "S009"
+  ],
+  "description": "Implement find_best_split(X, y) in decision_tree.py returning (best_feature_idx, best_threshold, best_gain) maximizing Gini or entropy gain.",
+  "mathHint": "For each feature j and candidate threshold t: split into X[:,j] <= t and > t, compute impurity reduction, pick maximum.",
+  "io": {
+    "inputs": [
+      {
+        "name": "X",
+        "type": "np.ndarray",
+        "description": "2D feature array"
+      },
+      {
+        "name": "y",
+        "type": "np.ndarray",
+        "description": "1D class labels"
+      }
+    ],
+    "output": {
+      "type": "tuple[int, float, float]",
+      "description": "(best_feature, best_threshold, best_gain)"
+    },
+    "example": "feat, thresh, gain = find_best_split(X, y)"
+  },
+  "problemFile": "problems/C007.json",
+  "testFile": "tests/test_C007.py"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "P007",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 2: Data preprocessing",
+  "title": "Implement Train-Test Split",
+  "file": "data_split.py",
+  "targetSymbol": "train_test_split",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "P009"
+  ],
+  "description": "Implement train_test_split in data_split.py returning (X_train, X_test, y_train, y_test) with optional shuffling and random_state.",
+  "mathHint": "n_test = int(round(len(X) * test_size)) (at least 1 if test_size > 0).",
+  "io": {
+    "inputs": [
+      {
+        "name": "X",
+        "type": "list",
+        "description": "Feature rows"
+      },
+      {
+        "name": "y",
+        "type": "list",
+        "description": "Target labels"
+      },
+      {
+        "name": "test_size",
+        "type": "float",
+        "default": "0.2",
+        "description": "Fraction for test split"
+      },
+      {
+        "name": "random_state",
+        "type": "int | None",
+        "default": "None",
+        "description": "Random seed"
+      }
+    ],
+    "output": {
+      "type": "tuple[list, list, list, list]",
+      "description": "(X_train, X_test, y_train, y_test)"
+    },
+    "example": "train_test_split([1,2,3,4,5], [0,1,0,1,0], test_size=0.2, random_state=42)"
+  },
+  "problemFile": "problems/P007.json",
+  "testFile": "tests/test_P007.py"
+}

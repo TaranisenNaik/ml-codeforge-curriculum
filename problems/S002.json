@@ -1,0 +1,41 @@
+{
+  "id": "S002",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 3: Probability and statistics",
+  "title": "Implement Binomial Distribution",
+  "file": "distributions.py",
+  "targetSymbol": "binomial_pmf",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "S001"
+  ],
+  "description": "Implement binomial_pmf(k, n, p) in distributions.py computing P(X=k) for k successes in n independent Bernoulli(p) trials.",
+  "mathHint": "P(X = k) = C(n, k) * p^k * (1 - p)^(n - k)",
+  "io": {
+    "inputs": [
+      {
+        "name": "k",
+        "type": "int",
+        "description": "Number of successes (0 <= k <= n)"
+      },
+      {
+        "name": "n",
+        "type": "int",
+        "description": "Total trials (n >= 0)"
+      },
+      {
+        "name": "p",
+        "type": "float",
+        "description": "Success probability in [0, 1]"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Binomial PMF value"
+    },
+    "example": "binomial_pmf(2, 4, 0.5) -> 0.375"
+  },
+  "problemFile": "problems/S002.json",
+  "testFile": "tests/test_S002.py"
+}

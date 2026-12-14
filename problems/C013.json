@@ -1,0 +1,56 @@
+{
+  "id": "C013",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 8: Classification algorithms",
+  "title": "Implement Hierarchical Clustering",
+  "file": "hierarchical_clustering.py",
+  "targetSymbol": "AgglomerativeClustering",
+  "kind": "class",
+  "difficulty": "Hard",
+  "prerequisites": [
+    "M014"
+  ],
+  "description": "Implement AgglomerativeClustering(n_clusters=2) in hierarchical_clustering.py using single-linkage (or average-linkage) bottom-up merging.",
+  "mathHint": "Start with each sample as its own cluster. Repeatedly merge the two closest clusters until n_clusters remain.",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "AgglomerativeClustering",
+      "description": "Bottom-up hierarchical clustering"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, n_clusters=2)",
+        "inputs": [
+          {
+            "name": "n_clusters",
+            "type": "int",
+            "default": "2",
+            "description": "Target cluster count"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "fit_predict(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "Data (n, d)"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "Cluster assignments"
+        }
+      }
+    ],
+    "example": "AgglomerativeClustering(n_clusters=2).fit_predict(X)"
+  },
+  "problemFile": "problems/C013.json",
+  "testFile": "tests/test_C013.py"
+}

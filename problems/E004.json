@@ -1,0 +1,37 @@
+{
+  "id": "E004",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 9: Model evaluation",
+  "title": "Calculate F1 Score",
+  "file": "classification_metrics.py",
+  "targetSymbol": "f1_score",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "E002",
+    "E003"
+  ],
+  "description": "Implement binary f1_score(y_true, y_pred) in classification_metrics.py using precision_score and recall_score.",
+  "mathHint": "F1 = 2 * (Precision * Recall) / (Precision + Recall)  (0.0 if denominator is 0)",
+  "io": {
+    "inputs": [
+      {
+        "name": "y_true",
+        "type": "list[int]",
+        "description": "Binary true labels"
+      },
+      {
+        "name": "y_pred",
+        "type": "list[int]",
+        "description": "Binary predicted labels"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "F1 score in [0, 1]"
+    },
+    "example": "f1_score([1, 1, 0, 0], [1, 0, 1, 0]) -> 0.5"
+  },
+  "problemFile": "problems/E004.json",
+  "testFile": "tests/test_E004.py"
+}

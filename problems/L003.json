@@ -1,0 +1,39 @@
+{
+  "id": "L003",
+  "stage": "Stage 2 \u2013 Machine Learning foundations",
+  "module": "Module 4: Loss functions",
+  "title": "Root Mean Squared Error",
+  "file": "regression_losses.py",
+  "targetSymbol": "rmse_loss",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "L001"
+  ],
+  "description": "Implement rmse_loss(y_true, y_pred) in regression_losses.py using mse_loss.",
+  "mathHint": "RMSE = sqrt(MSE(y_true, y_pred))",
+  "io": {
+    "inputs": [
+      {
+        "name": "y_true",
+        "type": "list[float]",
+        "description": "Ground-truth targets"
+      },
+      {
+        "name": "y_pred",
+        "type": "list[float]",
+        "description": "Predicted values"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Root mean squared error"
+    },
+    "example": "rmse_loss([1.0, 3.0], [3.0, 5.0]) -> 2.0"
+  },
+  "problemFile": "problems/L003.json",
+  "testFile": "tests/test_L003.py",
+  "importsFrom": [
+    "mse_loss (regression_losses.py)"
+  ]
+}

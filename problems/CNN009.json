@@ -1,0 +1,76 @@
+{
+  "id": "CNN009",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 11: Convolutional Neural Networks",
+  "title": "Build a Simple CNN",
+  "file": "cnn.py",
+  "targetSymbol": "SimpleCNN",
+  "kind": "class",
+  "difficulty": "Hard",
+  "prerequisites": [
+    "CNN003",
+    "CNN004",
+    "CNN006",
+    "N002",
+    "A002"
+  ],
+  "description": "Implement SimpleCNN(input_shape, num_classes, kernel_size=3, seed=42) in cnn.py composing Conv2D -> ReLU -> MaxPool2D -> Flatten -> Dense forward pass.",
+  "mathHint": "x -> conv2d -> relu -> max_pool2d -> flatten -> x @ W + b -> logits of shape (num_classes,)",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "SimpleCNN",
+      "description": "Simple CNN classifier"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, input_shape, num_classes, kernel_size=3, seed=42)",
+        "inputs": [
+          {
+            "name": "input_shape",
+            "type": "tuple[int, int]",
+            "description": "(H, W)"
+          },
+          {
+            "name": "num_classes",
+            "type": "int",
+            "description": "Output classes"
+          },
+          {
+            "name": "kernel_size",
+            "type": "int",
+            "default": "3",
+            "description": "Conv kernel size"
+          },
+          {
+            "name": "seed",
+            "type": "int",
+            "default": "42",
+            "description": "Seed"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "forward(self, image)",
+        "inputs": [
+          {
+            "name": "image",
+            "type": "np.ndarray",
+            "description": "2D image (H, W)"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "Logits (num_classes,)"
+        }
+      }
+    ],
+    "example": "SimpleCNN((8, 8), num_classes=3).forward(np.ones((8, 8))).shape == (3,)"
+  },
+  "problemFile": "problems/CNN009.json",
+  "testFile": "tests/test_CNN009.py"
+}

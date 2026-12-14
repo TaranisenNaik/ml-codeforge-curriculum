@@ -1,0 +1,43 @@
+{
+  "id": "S004",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 3: Probability and statistics",
+  "title": "Calculate Probability Density",
+  "file": "distributions.py",
+  "targetSymbol": "normal_pdf",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "S003"
+  ],
+  "description": "Implement normal_pdf(x, mu=0.0, sigma=1.0) in distributions.py computing the Gaussian probability density function. Raise ValueError if sigma <= 0.",
+  "mathHint": "f(x) = (1 / (sigma * sqrt(2*pi))) * exp(-0.5 * ((x - mu) / sigma)^2)",
+  "io": {
+    "inputs": [
+      {
+        "name": "x",
+        "type": "float",
+        "description": "Evaluation point"
+      },
+      {
+        "name": "mu",
+        "type": "float",
+        "default": "0.0",
+        "description": "Mean"
+      },
+      {
+        "name": "sigma",
+        "type": "float",
+        "default": "1.0",
+        "description": "Standard deviation (> 0)"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Probability density at x"
+    },
+    "example": "normal_pdf(0.0, 0.0, 1.0) -> 0.398942..."
+  },
+  "problemFile": "problems/S004.json",
+  "testFile": "tests/test_S004.py"
+}

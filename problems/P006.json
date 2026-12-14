@@ -1,0 +1,67 @@
+{
+  "id": "P006",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 2: Data preprocessing",
+  "title": "Implement Label Encoding",
+  "file": "encoders.py",
+  "targetSymbol": "LabelEncoder",
+  "kind": "class",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Implement LabelEncoder in encoders.py with fit, transform, fit_transform, and inverse_transform mapping sorted unique labels to 0..K-1.",
+  "mathHint": "Bijection f: sorted(unique(labels)) -> {0, 1, ..., K-1}.",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "LabelEncoder",
+      "description": "Integer label encoder"
+    },
+    "methods": [
+      {
+        "name": "fit(self, labels)",
+        "inputs": [
+          {
+            "name": "labels",
+            "type": "list[str]",
+            "description": "Labels"
+          }
+        ],
+        "output": {
+          "type": "LabelEncoder",
+          "description": "self"
+        }
+      },
+      {
+        "name": "transform(self, labels)",
+        "inputs": [
+          {
+            "name": "labels",
+            "type": "list[str]",
+            "description": "Labels"
+          }
+        ],
+        "output": {
+          "type": "list[int]",
+          "description": "Encoded integer IDs"
+        }
+      },
+      {
+        "name": "inverse_transform(self, ids)",
+        "inputs": [
+          {
+            "name": "ids",
+            "type": "list[int]",
+            "description": "Encoded IDs"
+          }
+        ],
+        "output": {
+          "type": "list[str]",
+          "description": "Original labels"
+        }
+      }
+    ],
+    "example": "LabelEncoder().fit_transform(['b', 'a', 'b']) -> [1, 0, 1]"
+  },
+  "problemFile": "problems/P006.json",
+  "testFile": "tests/test_P006.py"
+}

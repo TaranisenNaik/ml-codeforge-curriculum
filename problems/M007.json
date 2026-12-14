@@ -1,0 +1,41 @@
+{
+  "id": "M007",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 1: NumPy and mathematical utilities",
+  "title": "Calculate Correlation",
+  "file": "statistics.py",
+  "targetSymbol": "calculate_correlation",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "M005",
+    "M006"
+  ],
+  "description": "Implement Pearson correlation coefficient in statistics.py. Raise ValueError if either sequence has zero standard deviation.",
+  "mathHint": "r = Cov(X, Y) / (sigma_X * sigma_Y)",
+  "io": {
+    "inputs": [
+      {
+        "name": "x",
+        "type": "list[float]",
+        "description": "First variable"
+      },
+      {
+        "name": "y",
+        "type": "list[float]",
+        "description": "Second variable"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Pearson correlation coefficient in [-1, 1]"
+    },
+    "example": "calculate_correlation([1, 2, 3], [2, 4, 6]) -> 1.0"
+  },
+  "problemFile": "problems/M007.json",
+  "testFile": "tests/test_M007.py",
+  "importsFrom": [
+    "calculate_covariance",
+    "from math_utils import calculate_std"
+  ]
+}

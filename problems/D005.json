@@ -1,0 +1,67 @@
+{
+  "id": "D005",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 12: Advanced Deep Learning",
+  "title": "Implement Transformer Feed-Forward Network",
+  "file": "transformer.py",
+  "targetSymbol": "FeedForwardNetwork",
+  "kind": "class",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "N002",
+    "A002"
+  ],
+  "description": "Implement position-wise FeedForwardNetwork(d_model, d_ff, seed=42) in transformer.py: Linear(d_model -> d_ff) -> ReLU -> Linear(d_ff -> d_model).",
+  "mathHint": "FFN(x) = max(0, x W_1 + b_1) W_2 + b_2",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "FeedForwardNetwork",
+      "description": "Position-wise FFN"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, d_model, d_ff, seed=42)",
+        "inputs": [
+          {
+            "name": "d_model",
+            "type": "int",
+            "description": "Model dim"
+          },
+          {
+            "name": "d_ff",
+            "type": "int",
+            "description": "Inner dim"
+          },
+          {
+            "name": "seed",
+            "type": "int",
+            "default": "42",
+            "description": "Seed"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "forward(self, x)",
+        "inputs": [
+          {
+            "name": "x",
+            "type": "np.ndarray",
+            "description": "(..., d_model)"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "(..., d_model)"
+        }
+      }
+    ],
+    "example": "FeedForwardNetwork(8, 32).forward(np.ones((4, 8))).shape == (4, 8)"
+  },
+  "problemFile": "problems/D005.json",
+  "testFile": "tests/test_D005.py"
+}

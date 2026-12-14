@@ -1,0 +1,45 @@
+{
+  "id": "M006",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 1: NumPy and mathematical utilities",
+  "title": "Calculate Covariance",
+  "file": "statistics.py",
+  "targetSymbol": "calculate_covariance",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "M001"
+  ],
+  "description": "Implement calculate_covariance in statistics.py between two equal-length sequences x and y (default ddof=0). Raise ValueError on length mismatch or len <= ddof.",
+  "mathHint": "Cov(X, Y) = (1 / (n - ddof)) * sum_{i=1}^{n} (x_i - mu_x)(y_i - mu_y)",
+  "io": {
+    "inputs": [
+      {
+        "name": "x",
+        "type": "list[float]",
+        "description": "First variable"
+      },
+      {
+        "name": "y",
+        "type": "list[float]",
+        "description": "Second variable"
+      },
+      {
+        "name": "ddof",
+        "type": "int",
+        "default": "0",
+        "description": "Delta degrees of freedom"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Covariance between x and y"
+    },
+    "example": "calculate_covariance([1, 2, 3], [2, 4, 6]) -> 1.333333..."
+  },
+  "problemFile": "problems/M006.json",
+  "testFile": "tests/test_M006.py",
+  "importsFrom": [
+    "from math_utils import calculate_mean"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "E008",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 9: Model evaluation",
+  "title": "Calculate R-Squared",
+  "file": "regression_metrics.py",
+  "targetSymbol": "r2_score",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "M001"
+  ],
+  "description": "Implement r2_score(y_true, y_pred) in regression_metrics.py.",
+  "mathHint": "R^2 = 1 - SS_res / SS_tot = 1 - sum((y - y_hat)^2) / sum((y - y_bar)^2)",
+  "io": {
+    "inputs": [
+      {
+        "name": "y_true",
+        "type": "list[float]",
+        "description": "True values"
+      },
+      {
+        "name": "y_pred",
+        "type": "list[float]",
+        "description": "Predicted values"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Coefficient of determination R^2"
+    },
+    "example": "r2_score([1.0, 2.0, 3.0], [1.0, 2.0, 3.0]) -> 1.0"
+  },
+  "problemFile": "problems/E008.json",
+  "testFile": "tests/test_E008.py"
+}

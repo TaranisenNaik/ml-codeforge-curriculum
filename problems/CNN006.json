@@ -1,0 +1,55 @@
+{
+  "id": "CNN006",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 11: Convolutional Neural Networks",
+  "title": "Implement Flatten Layer",
+  "file": "layers.py",
+  "targetSymbol": "Flatten",
+  "kind": "class",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "N002"
+  ],
+  "description": "Implement Flatten in layers.py reshaping (N, ...) -> (N, -1) on forward and restoring original shape on backward.",
+  "mathHint": "forward: save X.shape, return X.reshape(N, -1)\nbackward: return dout.reshape(saved_shape)",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "Flatten",
+      "description": "Flatten layer"
+    },
+    "methods": [
+      {
+        "name": "forward(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "Batch tensor (N, ...)"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "(N, D)"
+        }
+      },
+      {
+        "name": "backward(self, dout)",
+        "inputs": [
+          {
+            "name": "dout",
+            "type": "np.ndarray",
+            "description": "(N, D)"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "Original shape"
+        }
+      }
+    ],
+    "example": "Flatten().forward(np.zeros((2, 3, 4))).shape == (2, 12)"
+  },
+  "problemFile": "problems/CNN006.json",
+  "testFile": "tests/test_CNN006.py"
+}

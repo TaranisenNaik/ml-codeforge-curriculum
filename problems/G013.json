@@ -1,0 +1,36 @@
+{
+  "id": "G013",
+  "stage": "Stage 2 \u2013 Machine Learning foundations",
+  "module": "Module 6: Gradients and optimization",
+  "title": "Implement Gradient Clipping",
+  "file": "optimizers.py",
+  "targetSymbol": "clip_gradients",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "M013"
+  ],
+  "description": "Implement clip_gradients(grads, max_norm) in optimizers.py scaling the gradient vector if its L2 norm exceeds max_norm.",
+  "mathHint": "norm = ||g||_2\nIf norm > max_norm: g_clipped = g * (max_norm / norm) else g",
+  "io": {
+    "inputs": [
+      {
+        "name": "grads",
+        "type": "np.ndarray",
+        "description": "Gradient array"
+      },
+      {
+        "name": "max_norm",
+        "type": "float",
+        "description": "Maximum allowed L2 norm"
+      }
+    ],
+    "output": {
+      "type": "np.ndarray",
+      "description": "Clipped gradient array"
+    },
+    "example": "clip_gradients(np.array([3.0, 4.0]), max_norm=2.5) -> array([1.5, 2.0])"
+  },
+  "problemFile": "problems/G013.json",
+  "testFile": "tests/test_G013.py"
+}

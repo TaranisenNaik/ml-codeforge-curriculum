@@ -1,0 +1,94 @@
+{
+  "id": "R008",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 7: Regression algorithms",
+  "title": "Implement Elastic Net",
+  "file": "regularization.py",
+  "targetSymbol": "ElasticNet",
+  "kind": "class",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "R006",
+    "R007"
+  ],
+  "description": "Implement ElasticNet(alpha=0.1, l1_ratio=0.5, lr=0.01, epochs=1000) in regularization.py combining L1 and L2 penalties.",
+  "mathHint": "Penalty = alpha * (l1_ratio * ||w||_1 + 0.5 * (1 - l1_ratio) * ||w||_2^2)",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "ElasticNet",
+      "description": "L1+L2 regularized regressor"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, alpha=0.1, l1_ratio=0.5, lr=0.01, epochs=1000)",
+        "inputs": [
+          {
+            "name": "alpha",
+            "type": "float",
+            "default": "0.1",
+            "description": "Regularization strength"
+          },
+          {
+            "name": "l1_ratio",
+            "type": "float",
+            "default": "0.5",
+            "description": "L1 vs L2 mix"
+          },
+          {
+            "name": "lr",
+            "type": "float",
+            "default": "0.01",
+            "description": "Learning rate"
+          },
+          {
+            "name": "epochs",
+            "type": "int",
+            "default": "1000",
+            "description": "Iterations"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "fit(self, X, y)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "Features"
+          },
+          {
+            "name": "y",
+            "type": "np.ndarray",
+            "description": "Targets"
+          }
+        ],
+        "output": {
+          "type": "ElasticNet",
+          "description": "self"
+        }
+      },
+      {
+        "name": "predict(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "Features"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "Predictions"
+        }
+      }
+    ],
+    "example": "ElasticNet(alpha=0.05, l1_ratio=0.5).fit(X, y).predict(X)"
+  },
+  "problemFile": "problems/R008.json",
+  "testFile": "tests/test_R008.py"
+}

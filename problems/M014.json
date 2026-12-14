@@ -1,0 +1,34 @@
+{
+  "id": "M014",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 1: NumPy and mathematical utilities",
+  "title": "Calculate Euclidean Distance",
+  "file": "distance.py",
+  "targetSymbol": "euclidean_distance",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Implement euclidean_distance in distance.py between two equal-length vectors. Raise ValueError if lengths differ.",
+  "mathHint": "d_2(a, b) = sqrt(sum_{i=1}^{n} (a_i - b_i)^2)",
+  "io": {
+    "inputs": [
+      {
+        "name": "a",
+        "type": "list[float]",
+        "description": "First vector"
+      },
+      {
+        "name": "b",
+        "type": "list[float]",
+        "description": "Second vector"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "L2 Euclidean distance"
+    },
+    "example": "euclidean_distance([0, 0], [3, 4]) -> 5.0"
+  },
+  "problemFile": "problems/M014.json",
+  "testFile": "tests/test_M014.py"
+}

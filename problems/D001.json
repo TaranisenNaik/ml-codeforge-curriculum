@@ -1,0 +1,66 @@
+{
+  "id": "D001",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 12: Advanced Deep Learning",
+  "title": "Implement Embedding Layer",
+  "file": "embeddings.py",
+  "targetSymbol": "Embedding",
+  "kind": "class",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "N004"
+  ],
+  "description": "Implement Embedding(vocab_size, embed_dim, seed=42) in embeddings.py with forward(token_ids) looking up rows of weight matrix W (vocab_size, embed_dim).",
+  "mathHint": "out = W[token_ids]  (shape: (*token_ids.shape, embed_dim))",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "Embedding",
+      "description": "Token embedding lookup table"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, vocab_size, embed_dim, seed=42)",
+        "inputs": [
+          {
+            "name": "vocab_size",
+            "type": "int",
+            "description": "Vocabulary size"
+          },
+          {
+            "name": "embed_dim",
+            "type": "int",
+            "description": "Embedding dimension"
+          },
+          {
+            "name": "seed",
+            "type": "int",
+            "default": "42",
+            "description": "Seed"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "forward(self, token_ids)",
+        "inputs": [
+          {
+            "name": "token_ids",
+            "type": "list[int] | np.ndarray",
+            "description": "Integer token IDs"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "Embeddings (*shape, embed_dim)"
+        }
+      }
+    ],
+    "example": "Embedding(10, 4).forward([1, 3, 1]).shape == (3, 4)"
+  },
+  "problemFile": "problems/D001.json",
+  "testFile": "tests/test_D001.py"
+}

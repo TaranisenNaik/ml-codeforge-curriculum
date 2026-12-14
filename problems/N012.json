@@ -1,0 +1,62 @@
+{
+  "id": "N012",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 10: Neural network components",
+  "title": "Implement Neural Network Training Loop",
+  "file": "trainer.py",
+  "targetSymbol": "train_model",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "N011",
+    "G006"
+  ],
+  "description": "Implement train_model(model, X, y, loss_fn, loss_grad_fn, lr, epochs) in trainer.py calling forward, loss, backward, and model.update(lr), returning loss history.",
+  "mathHint": "For epoch in range(epochs): pred = model.forward(X); loss = loss_fn(y, pred); grad = loss_grad_fn(y, pred); model.backward(grad); model.update(lr).",
+  "io": {
+    "inputs": [
+      {
+        "name": "model",
+        "type": "object",
+        "description": "Model with forward, backward, update(lr)"
+      },
+      {
+        "name": "X",
+        "type": "np.ndarray",
+        "description": "Inputs"
+      },
+      {
+        "name": "y",
+        "type": "np.ndarray",
+        "description": "Targets"
+      },
+      {
+        "name": "loss_fn",
+        "type": "Callable",
+        "description": "Loss function"
+      },
+      {
+        "name": "loss_grad_fn",
+        "type": "Callable",
+        "description": "Loss gradient function"
+      },
+      {
+        "name": "lr",
+        "type": "float",
+        "description": "Learning rate"
+      },
+      {
+        "name": "epochs",
+        "type": "int",
+        "description": "Epochs"
+      }
+    ],
+    "output": {
+      "type": "list[float]",
+      "description": "Loss value per epoch"
+    },
+    "example": "history = train_model(model, X, y, mse, mse_grad, lr=0.01, epochs=100)"
+  },
+  "problemFile": "problems/N012.json",
+  "testFile": "tests/test_N012.py"
+}

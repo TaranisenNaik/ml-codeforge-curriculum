@@ -1,0 +1,36 @@
+{
+  "id": "E010",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 9: Model evaluation",
+  "title": "Calculate Mean Absolute Percentage Error",
+  "file": "regression_metrics.py",
+  "targetSymbol": "mape_score",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "M001"
+  ],
+  "description": "Implement mape_score(y_true, y_pred) in regression_metrics.py returning percentage error in [0, inf) (as percentage 0-100). Raise ValueError if any y_true is 0.",
+  "mathHint": "MAPE = (100 / n) * sum(|(y_i - y_hat_i) / y_i|)",
+  "io": {
+    "inputs": [
+      {
+        "name": "y_true",
+        "type": "list[float]",
+        "description": "Non-zero true targets"
+      },
+      {
+        "name": "y_pred",
+        "type": "list[float]",
+        "description": "Predicted values"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "MAPE in percent"
+    },
+    "example": "mape_score([100.0, 200.0], [110.0, 180.0]) -> 10.0"
+  },
+  "problemFile": "problems/E010.json",
+  "testFile": "tests/test_E010.py"
+}

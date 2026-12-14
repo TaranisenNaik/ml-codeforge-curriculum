@@ -1,0 +1,41 @@
+{
+  "id": "CNN007",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 11: Convolutional Neural Networks",
+  "title": "Implement Convolution Backward Pass",
+  "file": "convolution.py",
+  "targetSymbol": "conv2d_backward",
+  "kind": "function",
+  "difficulty": "Hard",
+  "prerequisites": [
+    "CNN001"
+  ],
+  "description": "Implement conv2d_backward(dout, image, kernel) in convolution.py returning (d_image, d_kernel) for valid stride-1 2D convolution.",
+  "mathHint": "For each output position (i, j):\nd_kernel += dout[i,j] * image[i:i+kH, j:j+kW]\nd_image[i:i+kH, j:j+kW] += dout[i,j] * kernel",
+  "io": {
+    "inputs": [
+      {
+        "name": "dout",
+        "type": "np.ndarray",
+        "description": "Upstream gradient (H_out, W_out)"
+      },
+      {
+        "name": "image",
+        "type": "np.ndarray",
+        "description": "Input image (H, W)"
+      },
+      {
+        "name": "kernel",
+        "type": "np.ndarray",
+        "description": "Kernel (kH, kW)"
+      }
+    ],
+    "output": {
+      "type": "tuple[np.ndarray, np.ndarray]",
+      "description": "(d_image, d_kernel)"
+    },
+    "example": "d_img, d_ker = conv2d_backward(dout, image, kernel)"
+  },
+  "problemFile": "problems/CNN007.json",
+  "testFile": "tests/test_CNN007.py"
+}

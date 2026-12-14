@@ -1,0 +1,41 @@
+{
+  "id": "N003",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 10: Neural network components",
+  "title": "Implement Dense Layer Backward Pass",
+  "file": "layers.py",
+  "targetSymbol": "dense_backward",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "N002"
+  ],
+  "description": "Implement dense_backward(dZ, X, W) in layers.py returning (dX, dW, db).",
+  "mathHint": "dX = dZ @ W^T\ndW = X^T @ dZ\ndb = sum(dZ, axis=0)",
+  "io": {
+    "inputs": [
+      {
+        "name": "dZ",
+        "type": "np.ndarray",
+        "description": "Upstream gradient (N, D_out)"
+      },
+      {
+        "name": "X",
+        "type": "np.ndarray",
+        "description": "Cached input (N, D_in)"
+      },
+      {
+        "name": "W",
+        "type": "np.ndarray",
+        "description": "Weights (D_in, D_out)"
+      }
+    ],
+    "output": {
+      "type": "tuple[np.ndarray, np.ndarray, np.ndarray]",
+      "description": "(dX, dW, db)"
+    },
+    "example": "dX, dW, db = dense_backward(dZ, X, W)"
+  },
+  "problemFile": "problems/N003.json",
+  "testFile": "tests/test_N003.py"
+}

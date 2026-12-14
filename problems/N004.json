@@ -1,0 +1,41 @@
+{
+  "id": "N004",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 10: Neural network components",
+  "title": "Implement Weight Initialization",
+  "file": "initialization.py",
+  "targetSymbol": "random_normal_init",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Implement random_normal_init(shape, scale=0.01, seed=None) in initialization.py returning a Gaussian-initialized NumPy array.",
+  "mathHint": "W ~ N(0, scale^2)",
+  "io": {
+    "inputs": [
+      {
+        "name": "shape",
+        "type": "tuple[int, ...]",
+        "description": "Target tensor shape"
+      },
+      {
+        "name": "scale",
+        "type": "float",
+        "default": "0.01",
+        "description": "Standard deviation"
+      },
+      {
+        "name": "seed",
+        "type": "int | None",
+        "default": "None",
+        "description": "Random seed"
+      }
+    ],
+    "output": {
+      "type": "np.ndarray",
+      "description": "Initialized weight array"
+    },
+    "example": "random_normal_init((4, 8), scale=0.01, seed=42).shape == (4, 8)"
+  },
+  "problemFile": "problems/N004.json",
+  "testFile": "tests/test_N004.py"
+}

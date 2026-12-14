@@ -1,0 +1,80 @@
+{
+  "id": "G011",
+  "stage": "Stage 2 \u2013 Machine Learning foundations",
+  "module": "Module 6: Gradients and optimization",
+  "title": "Implement Adam",
+  "file": "optimizers.py",
+  "targetSymbol": "Adam",
+  "kind": "class",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "G009",
+    "G010"
+  ],
+  "description": "Implement Adam(lr=0.001, beta1=0.9, beta2=0.999, eps=1e-8) in optimizers.py with bias correction.",
+  "mathHint": "t += 1\nm_t = b1*m + (1-b1)*g; v_t = b2*v + (1-b2)*g^2\nm_hat = m_t / (1 - b1^t); v_hat = v_t / (1 - b2^t)\ntheta <- theta - lr * m_hat / (sqrt(v_hat) + eps)",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "Adam",
+      "description": "Adam optimizer"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, lr=0.001, beta1=0.9, beta2=0.999, eps=1e-8)",
+        "inputs": [
+          {
+            "name": "lr",
+            "type": "float",
+            "default": "0.001",
+            "description": "Learning rate"
+          },
+          {
+            "name": "beta1",
+            "type": "float",
+            "default": "0.9",
+            "description": "First moment decay"
+          },
+          {
+            "name": "beta2",
+            "type": "float",
+            "default": "0.999",
+            "description": "Second moment decay"
+          },
+          {
+            "name": "eps",
+            "type": "float",
+            "default": "1e-8",
+            "description": "Epsilon"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "step(self, params, grads)",
+        "inputs": [
+          {
+            "name": "params",
+            "type": "np.ndarray",
+            "description": "Parameters"
+          },
+          {
+            "name": "grads",
+            "type": "np.ndarray",
+            "description": "Gradients"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "Updated parameters"
+        }
+      }
+    ],
+    "example": "Adam(lr=0.1).step(np.array([1.0]), np.array([1.0])) -> array([0.9])"
+  },
+  "problemFile": "problems/G011.json",
+  "testFile": "tests/test_G011.py"
+}

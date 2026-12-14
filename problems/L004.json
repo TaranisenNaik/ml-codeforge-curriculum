@@ -1,0 +1,42 @@
+{
+  "id": "L004",
+  "stage": "Stage 2 \u2013 Machine Learning foundations",
+  "module": "Module 4: Loss functions",
+  "title": "Binary Cross Entropy",
+  "file": "classification_losses.py",
+  "targetSymbol": "binary_cross_entropy",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "M001"
+  ],
+  "description": "Implement binary_cross_entropy(y_true, y_pred, eps=1e-15) in classification_losses.py with probability clipping for numerical stability.",
+  "mathHint": "p = clip(y_pred, eps, 1 - eps)\nBCE = -(1 / n) * sum(y * log(p) + (1 - y) * log(1 - p))",
+  "io": {
+    "inputs": [
+      {
+        "name": "y_true",
+        "type": "list[int]",
+        "description": "Binary targets in {0, 1}"
+      },
+      {
+        "name": "y_pred",
+        "type": "list[float]",
+        "description": "Predicted probabilities in [0, 1]"
+      },
+      {
+        "name": "eps",
+        "type": "float",
+        "default": "1e-15",
+        "description": "Clipping epsilon"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Binary cross-entropy loss"
+    },
+    "example": "binary_cross_entropy([1, 0], [0.9, 0.1]) -> 0.105361"
+  },
+  "problemFile": "problems/L004.json",
+  "testFile": "tests/test_L004.py"
+}

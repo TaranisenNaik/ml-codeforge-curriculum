@@ -1,0 +1,39 @@
+{
+  "id": "M016",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 1: NumPy and mathematical utilities",
+  "title": "Calculate Cosine Similarity",
+  "file": "distance.py",
+  "targetSymbol": "cosine_similarity",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "M013"
+  ],
+  "description": "Implement cosine_similarity in distance.py. Raise ValueError if either vector has zero norm.",
+  "mathHint": "cos(theta) = (a \u00b7 b) / (||a||_2 * ||b||_2)",
+  "io": {
+    "inputs": [
+      {
+        "name": "a",
+        "type": "list[float]",
+        "description": "First non-zero vector"
+      },
+      {
+        "name": "b",
+        "type": "list[float]",
+        "description": "Second non-zero vector"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Cosine similarity in [-1, 1]"
+    },
+    "example": "cosine_similarity([1, 0], [0, 1]) -> 0.0"
+  },
+  "problemFile": "problems/M016.json",
+  "testFile": "tests/test_M016.py",
+  "importsFrom": [
+    "from matrix_ops import dot_product"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "E005",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 9: Model evaluation",
+  "title": "Implement Confusion Matrix",
+  "file": "classification_metrics.py",
+  "targetSymbol": "confusion_matrix",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Implement confusion_matrix(y_true, y_pred) in classification_metrics.py returning [[TN, FP], [FN, TP]] for binary {0, 1} labels.",
+  "mathHint": "Row = true class (0, 1), Col = predicted class (0, 1): [[TN, FP], [FN, TP]].",
+  "io": {
+    "inputs": [
+      {
+        "name": "y_true",
+        "type": "list[int]",
+        "description": "Binary true labels {0, 1}"
+      },
+      {
+        "name": "y_pred",
+        "type": "list[int]",
+        "description": "Binary predicted labels {0, 1}"
+      }
+    ],
+    "output": {
+      "type": "list[list[int]]",
+      "description": "2x2 confusion matrix [[TN, FP], [FN, TP]]"
+    },
+    "example": "confusion_matrix([0, 0, 1, 1], [0, 1, 0, 1]) -> [[1, 1], [1, 1]]"
+  },
+  "problemFile": "problems/E005.json",
+  "testFile": "tests/test_E005.py"
+}

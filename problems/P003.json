@@ -1,0 +1,73 @@
+{
+  "id": "P003",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 2: Data preprocessing",
+  "title": "Implement Standardization",
+  "file": "scalers.py",
+  "targetSymbol": "StandardScaler",
+  "kind": "class",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "M001",
+    "M005"
+  ],
+  "description": "Implement StandardScaler in scalers.py using calculate_mean and calculate_std.",
+  "mathHint": "z = (x - mu) / sigma (return 0.0 if sigma == 0)",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "StandardScaler",
+      "description": "Z-score scaler"
+    },
+    "methods": [
+      {
+        "name": "fit(self, data)",
+        "inputs": [
+          {
+            "name": "data",
+            "type": "list[float]",
+            "description": "1D data"
+          }
+        ],
+        "output": {
+          "type": "StandardScaler",
+          "description": "self"
+        }
+      },
+      {
+        "name": "transform(self, data)",
+        "inputs": [
+          {
+            "name": "data",
+            "type": "list[float]",
+            "description": "1D data"
+          }
+        ],
+        "output": {
+          "type": "list[float]",
+          "description": "Standardized values"
+        }
+      },
+      {
+        "name": "fit_transform(self, data)",
+        "inputs": [
+          {
+            "name": "data",
+            "type": "list[float]",
+            "description": "1D data"
+          }
+        ],
+        "output": {
+          "type": "list[float]",
+          "description": "Standardized values"
+        }
+      }
+    ],
+    "example": "StandardScaler().fit_transform([2.0, 4.0, 6.0]) -> [-1.2247, 0.0, 1.2247]"
+  },
+  "problemFile": "problems/P003.json",
+  "testFile": "tests/test_P003.py",
+  "importsFrom": [
+    "from math_utils import calculate_mean, calculate_std"
+  ]
+}

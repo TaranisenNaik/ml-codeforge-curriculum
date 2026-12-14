@@ -1,0 +1,32 @@
+{
+  "id": "A006",
+  "stage": "Stage 2 \u2013 Machine Learning foundations",
+  "module": "Module 5: Activation functions",
+  "title": "Implement GELU",
+  "file": "activations.py",
+  "targetSymbol": "gelu",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "S003",
+    "A004"
+  ],
+  "description": "Implement gelu(x) (Gaussian Error Linear Unit) in activations.py using exact erf form or tanh approximation.",
+  "mathHint": "GELU(x) = 0.5 * x * (1 + erf(x / sqrt(2)))",
+  "io": {
+    "inputs": [
+      {
+        "name": "x",
+        "type": "float | np.ndarray",
+        "description": "Input value(s)"
+      }
+    ],
+    "output": {
+      "type": "float | np.ndarray",
+      "description": "GELU output"
+    },
+    "example": "gelu(0.0) -> 0.0; gelu(1.0) -> 0.841345"
+  },
+  "problemFile": "problems/A006.json",
+  "testFile": "tests/test_A006.py"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "C005",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 8: Classification algorithms",
+  "title": "Implement K-Nearest Neighbours",
+  "file": "knn.py",
+  "targetSymbol": "KNNClassifier",
+  "kind": "class",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "M014"
+  ],
+  "description": "Implement KNNClassifier(k=3) in knn.py using Euclidean distance and majority voting.",
+  "mathHint": "For query x, find k training points with smallest d_2(x, x_i) and return the most common label.",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "KNNClassifier",
+      "description": "K-Nearest Neighbors classifier"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, k=3)",
+        "inputs": [
+          {
+            "name": "k",
+            "type": "int",
+            "default": "3",
+            "description": "Number of neighbors"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "fit(self, X, y)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "list[list[float]]",
+            "description": "Training features"
+          },
+          {
+            "name": "y",
+            "type": "list",
+            "description": "Labels"
+          }
+        ],
+        "output": {
+          "type": "KNNClassifier",
+          "description": "self"
+        }
+      },
+      {
+        "name": "predict(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "list[list[float]]",
+            "description": "Query points"
+          }
+        ],
+        "output": {
+          "type": "list",
+          "description": "Predicted labels"
+        }
+      }
+    ],
+    "example": "KNNClassifier(k=3).fit(X_train, y_train).predict(X_test)"
+  },
+  "problemFile": "problems/C005.json",
+  "testFile": "tests/test_C005.py",
+  "importsFrom": [
+    "from distance import euclidean_distance"
+  ]
+}

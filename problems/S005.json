@@ -1,0 +1,39 @@
+{
+  "id": "S005",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 3: Probability and statistics",
+  "title": "Implement Bayes' Theorem",
+  "file": "probability.py",
+  "targetSymbol": "bayes_theorem",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [],
+  "description": "Implement bayes_theorem(prior, likelihood, evidence) in probability.py returning the posterior P(A|B). Raise ValueError if evidence == 0.",
+  "mathHint": "P(A | B) = (P(B | A) * P(A)) / P(B)",
+  "io": {
+    "inputs": [
+      {
+        "name": "prior",
+        "type": "float",
+        "description": "P(A)"
+      },
+      {
+        "name": "likelihood",
+        "type": "float",
+        "description": "P(B | A)"
+      },
+      {
+        "name": "evidence",
+        "type": "float",
+        "description": "P(B) > 0"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Posterior probability P(A | B)"
+    },
+    "example": "bayes_theorem(0.01, 0.9, 0.05) -> 0.18"
+  },
+  "problemFile": "problems/S005.json",
+  "testFile": "tests/test_S005.py"
+}

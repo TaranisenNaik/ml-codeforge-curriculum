@@ -1,0 +1,47 @@
+{
+  "id": "N010",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 10: Neural network components",
+  "title": "Implement Layer Normalization",
+  "file": "normalization.py",
+  "targetSymbol": "layer_norm_forward",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "N009"
+  ],
+  "description": "Implement layer_norm_forward(X, gamma, beta, eps=1e-5) in normalization.py normalizing across the last axis (axis=-1).",
+  "mathHint": "mu = mean(X, axis=-1, keepdims=True); var = var(X, axis=-1, keepdims=True)\nout = gamma * (X - mu) / sqrt(var + eps) + beta",
+  "io": {
+    "inputs": [
+      {
+        "name": "X",
+        "type": "np.ndarray",
+        "description": "Input (..., D)"
+      },
+      {
+        "name": "gamma",
+        "type": "np.ndarray",
+        "description": "Scale (D,)"
+      },
+      {
+        "name": "beta",
+        "type": "np.ndarray",
+        "description": "Shift (D,)"
+      },
+      {
+        "name": "eps",
+        "type": "float",
+        "default": "1e-5",
+        "description": "Epsilon"
+      }
+    ],
+    "output": {
+      "type": "np.ndarray",
+      "description": "Layer-normalized output"
+    },
+    "example": "layer_norm_forward(X, np.ones(D), np.zeros(D))"
+  },
+  "problemFile": "problems/N010.json",
+  "testFile": "tests/test_N010.py"
+}

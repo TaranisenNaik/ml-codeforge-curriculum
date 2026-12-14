@@ -1,0 +1,49 @@
+{
+  "id": "CNN003",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 11: Convolutional Neural Networks",
+  "title": "Implement Stride",
+  "file": "convolution.py",
+  "targetSymbol": "conv2d_strided",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "CNN001",
+    "CNN002"
+  ],
+  "description": "Implement conv2d_strided(image, kernel, stride=1, padding=0) in convolution.py.",
+  "mathHint": "H_out = (H + 2*padding - kH) // stride + 1\nW_out = (W + 2*padding - kW) // stride + 1",
+  "io": {
+    "inputs": [
+      {
+        "name": "image",
+        "type": "np.ndarray",
+        "description": "2D image (H, W)"
+      },
+      {
+        "name": "kernel",
+        "type": "np.ndarray",
+        "description": "2D kernel (kH, kW)"
+      },
+      {
+        "name": "stride",
+        "type": "int",
+        "default": "1",
+        "description": "Stride"
+      },
+      {
+        "name": "padding",
+        "type": "int",
+        "default": "0",
+        "description": "Zero-padding"
+      }
+    ],
+    "output": {
+      "type": "np.ndarray",
+      "description": "Output feature map"
+    },
+    "example": "conv2d_strided(np.ones((4, 4)), np.ones((2, 2)), stride=2).shape == (2, 2)"
+  },
+  "problemFile": "problems/CNN003.json",
+  "testFile": "tests/test_CNN003.py"
+}

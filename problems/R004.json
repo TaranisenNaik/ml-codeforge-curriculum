@@ -1,0 +1,61 @@
+{
+  "id": "R004",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 7: Regression algorithms",
+  "title": "Implement Multiple Linear Regression",
+  "file": "linear_model.py",
+  "targetSymbol": "MultipleLinearRegression",
+  "kind": "class",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "R003",
+    "M012"
+  ],
+  "description": "Implement MultipleLinearRegression in linear_model.py using the Normal Equation (or pseudoinverse) for multi-feature X with intercept.",
+  "mathHint": "Augment X with column of 1s -> X_b.\ntheta = (X_b^T X_b)^{-1} X_b^T y",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "MultipleLinearRegression",
+      "description": "Closed-form OLS regressor"
+    },
+    "methods": [
+      {
+        "name": "fit(self, X, y)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "Features (n, d)"
+          },
+          {
+            "name": "y",
+            "type": "np.ndarray",
+            "description": "Targets (n,)"
+          }
+        ],
+        "output": {
+          "type": "MultipleLinearRegression",
+          "description": "self"
+        }
+      },
+      {
+        "name": "predict(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "Features (m, d)"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "Predictions (m,)"
+        }
+      }
+    ],
+    "example": "MultipleLinearRegression().fit(X, y).predict(X_test)"
+  },
+  "problemFile": "problems/R004.json",
+  "testFile": "tests/test_R004.py"
+}

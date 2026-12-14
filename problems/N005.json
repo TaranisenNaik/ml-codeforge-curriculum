@@ -1,0 +1,42 @@
+{
+  "id": "N005",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 10: Neural network components",
+  "title": "Implement Xavier Initialization",
+  "file": "initialization.py",
+  "targetSymbol": "xavier_init",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "N004"
+  ],
+  "description": "Implement xavier_init(fan_in, fan_out, seed=None) in initialization.py using Glorot normal variance 2 / (fan_in + fan_out).",
+  "mathHint": "std = sqrt(2 / (fan_in + fan_out)); W ~ N(0, std^2)",
+  "io": {
+    "inputs": [
+      {
+        "name": "fan_in",
+        "type": "int",
+        "description": "Input units"
+      },
+      {
+        "name": "fan_out",
+        "type": "int",
+        "description": "Output units"
+      },
+      {
+        "name": "seed",
+        "type": "int | None",
+        "default": "None",
+        "description": "Seed"
+      }
+    ],
+    "output": {
+      "type": "np.ndarray",
+      "description": "Matrix of shape (fan_in, fan_out)"
+    },
+    "example": "xavier_init(100, 100, seed=0).shape == (100, 100)"
+  },
+  "problemFile": "problems/N005.json",
+  "testFile": "tests/test_N005.py"
+}

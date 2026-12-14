@@ -1,0 +1,41 @@
+{
+  "id": "G006",
+  "stage": "Stage 2 \u2013 Machine Learning foundations",
+  "module": "Module 6: Gradients and optimization",
+  "title": "Implement Gradient Descent Update",
+  "file": "optimizers.py",
+  "targetSymbol": "gradient_descent_step",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "G001"
+  ],
+  "description": "Implement gradient_descent_step(params, grads, lr) in optimizers.py returning updated parameters.",
+  "mathHint": "theta_{t+1} = theta_t - lr * grad",
+  "io": {
+    "inputs": [
+      {
+        "name": "params",
+        "type": "list[float]",
+        "description": "Current parameter values"
+      },
+      {
+        "name": "grads",
+        "type": "list[float]",
+        "description": "Gradients"
+      },
+      {
+        "name": "lr",
+        "type": "float",
+        "description": "Learning rate"
+      }
+    ],
+    "output": {
+      "type": "list[float]",
+      "description": "Updated parameters"
+    },
+    "example": "gradient_descent_step([1.0, 2.0], [0.5, -1.0], 0.1) -> [0.95, 2.1]"
+  },
+  "problemFile": "problems/G006.json",
+  "testFile": "tests/test_G006.py"
+}

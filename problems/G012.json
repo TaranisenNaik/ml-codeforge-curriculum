@@ -1,0 +1,41 @@
+{
+  "id": "G012",
+  "stage": "Stage 2 \u2013 Machine Learning foundations",
+  "module": "Module 6: Gradients and optimization",
+  "title": "Implement Learning Rate Decay",
+  "file": "schedulers.py",
+  "targetSymbol": "exponential_decay",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "G006"
+  ],
+  "description": "Implement exponential_decay(initial_lr, decay_rate, step) in schedulers.py.",
+  "mathHint": "lr_t = initial_lr * exp(-decay_rate * step)",
+  "io": {
+    "inputs": [
+      {
+        "name": "initial_lr",
+        "type": "float",
+        "description": "Starting learning rate"
+      },
+      {
+        "name": "decay_rate",
+        "type": "float",
+        "description": "Exponential decay constant"
+      },
+      {
+        "name": "step",
+        "type": "int",
+        "description": "Current epoch or step"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Decayed learning rate"
+    },
+    "example": "exponential_decay(0.1, 0.1, 0) -> 0.1"
+  },
+  "problemFile": "problems/G012.json",
+  "testFile": "tests/test_G012.py"
+}

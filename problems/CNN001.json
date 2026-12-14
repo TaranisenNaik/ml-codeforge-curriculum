@@ -1,0 +1,36 @@
+{
+  "id": "CNN001",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 11: Convolutional Neural Networks",
+  "title": "Implement 2D Convolution",
+  "file": "convolution.py",
+  "targetSymbol": "conv2d",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "M010"
+  ],
+  "description": "Implement valid 2D cross-correlation conv2d(image, kernel) in convolution.py for 2D arrays (H, W) and (kH, kW).",
+  "mathHint": "out[i, j] = sum_{u=0}^{kH-1} sum_{v=0}^{kW-1} image[i+u, j+v] * kernel[u, v]",
+  "io": {
+    "inputs": [
+      {
+        "name": "image",
+        "type": "np.ndarray",
+        "description": "2D array (H, W)"
+      },
+      {
+        "name": "kernel",
+        "type": "np.ndarray",
+        "description": "2D kernel (kH, kW)"
+      }
+    ],
+    "output": {
+      "type": "np.ndarray",
+      "description": "Feature map (H - kH + 1, W - kW + 1)"
+    },
+    "example": "conv2d(np.ones((3,3)), np.ones((2,2))) -> [[4,4],[4,4]]"
+  },
+  "problemFile": "problems/CNN001.json",
+  "testFile": "tests/test_CNN001.py"
+}

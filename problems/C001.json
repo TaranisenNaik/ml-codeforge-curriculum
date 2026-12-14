@@ -1,0 +1,45 @@
+{
+  "id": "C001",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 8: Classification algorithms",
+  "title": "Implement Logistic Prediction",
+  "file": "logistic_regression.py",
+  "targetSymbol": "logistic_predict_proba",
+  "kind": "function",
+  "difficulty": "Easy",
+  "prerequisites": [
+    "A001",
+    "R001"
+  ],
+  "description": "Implement logistic_predict_proba(X, weights, bias) in logistic_regression.py returning predicted probabilities in (0, 1).",
+  "mathHint": "p = sigmoid(X @ w + b)",
+  "io": {
+    "inputs": [
+      {
+        "name": "X",
+        "type": "np.ndarray",
+        "description": "Features (n, d)"
+      },
+      {
+        "name": "weights",
+        "type": "np.ndarray",
+        "description": "Weights (d,)"
+      },
+      {
+        "name": "bias",
+        "type": "float",
+        "description": "Bias"
+      }
+    ],
+    "output": {
+      "type": "np.ndarray",
+      "description": "Probabilities (n,)"
+    },
+    "example": "logistic_predict_proba(np.array([[0.0]]), np.array([1.0]), 0.0) -> array([0.5])"
+  },
+  "problemFile": "problems/C001.json",
+  "testFile": "tests/test_C001.py",
+  "importsFrom": [
+    "from activations import sigmoid"
+  ]
+}

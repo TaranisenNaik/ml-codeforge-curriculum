@@ -1,0 +1,49 @@
+{
+  "id": "P008",
+  "stage": "Stage 1 \u2013 Foundations",
+  "module": "Module 2: Data preprocessing",
+  "title": "Implement K-Fold Splitting",
+  "file": "data_split.py",
+  "targetSymbol": "k_fold_split",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "P009"
+  ],
+  "description": "Implement k_fold_split in data_split.py returning a list of k (train_indices, val_indices) tuples.",
+  "mathHint": "Partition indices {0..n-1} into k nearly equal folds. For fold f, val = fold[f], train = union of other folds.",
+  "io": {
+    "inputs": [
+      {
+        "name": "n_samples",
+        "type": "int",
+        "description": "Total number of samples"
+      },
+      {
+        "name": "k",
+        "type": "int",
+        "default": "5",
+        "description": "Number of folds"
+      },
+      {
+        "name": "shuffle",
+        "type": "bool",
+        "default": "False",
+        "description": "Whether to shuffle indices"
+      },
+      {
+        "name": "random_state",
+        "type": "int | None",
+        "default": "None",
+        "description": "Random seed"
+      }
+    ],
+    "output": {
+      "type": "list[tuple[list[int], list[int]]]",
+      "description": "List of (train_idx, val_idx) folds"
+    },
+    "example": "k_fold_split(6, k=3) -> [([2,3,4,5], [0,1]), ...]"
+  },
+  "problemFile": "problems/P008.json",
+  "testFile": "tests/test_P008.py"
+}

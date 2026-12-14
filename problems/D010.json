@@ -1,0 +1,77 @@
+{
+  "id": "D010",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 12: Advanced Deep Learning",
+  "title": "Implement LSTM Cell",
+  "file": "lstm.py",
+  "targetSymbol": "LSTMCell",
+  "kind": "class",
+  "difficulty": "Hard",
+  "prerequisites": [
+    "D009",
+    "A001"
+  ],
+  "description": "Implement LSTMCell(input_dim, hidden_dim, seed=42) in lstm.py with forward(x_t, h_prev, c_prev) returning (h_t, c_t).",
+  "mathHint": "f = sigmoid(x@Wf + h@Uf + bf)\ni = sigmoid(x@Wi + h@Ui + bi)\ng = tanh(x@Wg + h@Ug + bg)\no = sigmoid(x@Wo + h@Uo + bo)\nc_t = f*c_prev + i*g; h_t = o*tanh(c_t)",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "LSTMCell",
+      "description": "Single-step LSTM cell"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, input_dim, hidden_dim, seed=42)",
+        "inputs": [
+          {
+            "name": "input_dim",
+            "type": "int",
+            "description": "Input dim"
+          },
+          {
+            "name": "hidden_dim",
+            "type": "int",
+            "description": "Hidden dim"
+          },
+          {
+            "name": "seed",
+            "type": "int",
+            "default": "42",
+            "description": "Seed"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "forward(self, x_t, h_prev, c_prev)",
+        "inputs": [
+          {
+            "name": "x_t",
+            "type": "np.ndarray",
+            "description": "(input_dim,)"
+          },
+          {
+            "name": "h_prev",
+            "type": "np.ndarray",
+            "description": "(hidden_dim,)"
+          },
+          {
+            "name": "c_prev",
+            "type": "np.ndarray",
+            "description": "(hidden_dim,)"
+          }
+        ],
+        "output": {
+          "type": "tuple[np.ndarray, np.ndarray]",
+          "description": "(h_t, c_t)"
+        }
+      }
+    ],
+    "example": "h, c = LSTMCell(4, 6).forward(x, np.zeros(6), np.zeros(6))"
+  },
+  "problemFile": "problems/D010.json",
+  "testFile": "tests/test_D010.py"
+}

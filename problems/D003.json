@@ -1,0 +1,48 @@
+{
+  "id": "D003",
+  "stage": "Stage 4 \u2013 Neural Network foundations",
+  "module": "Module 12: Advanced Deep Learning",
+  "title": "Implement Scaled Dot-Product Attention",
+  "file": "attention.py",
+  "targetSymbol": "scaled_dot_product_attention",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "M010",
+    "A005"
+  ],
+  "description": "Implement scaled_dot_product_attention(Q, K, V, mask=None) in attention.py returning (output, attention_weights).",
+  "mathHint": "scores = (Q @ K^T) / sqrt(d_k)\nif mask is not None: scores = where(mask == 0, -1e9, scores)\nweights = softmax(scores, axis=-1)\noutput = weights @ V",
+  "io": {
+    "inputs": [
+      {
+        "name": "Q",
+        "type": "np.ndarray",
+        "description": "Queries (..., T_q, d_k)"
+      },
+      {
+        "name": "K",
+        "type": "np.ndarray",
+        "description": "Keys (..., T_k, d_k)"
+      },
+      {
+        "name": "V",
+        "type": "np.ndarray",
+        "description": "Values (..., T_k, d_v)"
+      },
+      {
+        "name": "mask",
+        "type": "np.ndarray | None",
+        "default": "None",
+        "description": "Optional mask"
+      }
+    ],
+    "output": {
+      "type": "tuple[np.ndarray, np.ndarray]",
+      "description": "(output, attention_weights)"
+    },
+    "example": "out, attn = scaled_dot_product_attention(Q, K, V)"
+  },
+  "problemFile": "problems/D003.json",
+  "testFile": "tests/test_D003.py"
+}

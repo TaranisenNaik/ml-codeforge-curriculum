@@ -1,0 +1,75 @@
+{
+  "id": "C008",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 8: Classification algorithms",
+  "title": "Implement Decision Tree Classification",
+  "file": "decision_tree.py",
+  "targetSymbol": "DecisionTreeClassifier",
+  "kind": "class",
+  "difficulty": "Hard",
+  "prerequisites": [
+    "C007"
+  ],
+  "description": "Implement DecisionTreeClassifier(max_depth=5) in decision_tree.py recursively building a binary tree with fit(X, y) and predict(X).",
+  "mathHint": "Recursively call find_best_split until node is pure, max_depth reached, or gain == 0; leaf stores majority class.",
+  "io": {
+    "inputs": [],
+    "output": {
+      "type": "DecisionTreeClassifier",
+      "description": "CART decision tree classifier"
+    },
+    "methods": [
+      {
+        "name": "__init__(self, max_depth=5)",
+        "inputs": [
+          {
+            "name": "max_depth",
+            "type": "int",
+            "default": "5",
+            "description": "Max tree depth"
+          }
+        ],
+        "output": {
+          "type": "None",
+          "description": "Init"
+        }
+      },
+      {
+        "name": "fit(self, X, y)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "Features"
+          },
+          {
+            "name": "y",
+            "type": "np.ndarray",
+            "description": "Labels"
+          }
+        ],
+        "output": {
+          "type": "DecisionTreeClassifier",
+          "description": "self"
+        }
+      },
+      {
+        "name": "predict(self, X)",
+        "inputs": [
+          {
+            "name": "X",
+            "type": "np.ndarray",
+            "description": "Features"
+          }
+        ],
+        "output": {
+          "type": "np.ndarray",
+          "description": "Predicted labels"
+        }
+      }
+    ],
+    "example": "DecisionTreeClassifier(max_depth=3).fit(X, y).predict(X_test)"
+  },
+  "problemFile": "problems/C008.json",
+  "testFile": "tests/test_C008.py"
+}

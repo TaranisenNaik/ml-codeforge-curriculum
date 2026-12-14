@@ -1,0 +1,36 @@
+{
+  "id": "E007",
+  "stage": "Stage 3 \u2013 Classical Machine Learning algorithms",
+  "module": "Module 9: Model evaluation",
+  "title": "Calculate AUC",
+  "file": "roc_auc.py",
+  "targetSymbol": "roc_auc_score",
+  "kind": "function",
+  "difficulty": "Medium",
+  "prerequisites": [
+    "E006"
+  ],
+  "description": "Implement roc_auc_score(y_true, y_scores) in roc_auc.py integrating the ROC curve via the trapezoidal rule.",
+  "mathHint": "AUC = sum_{i} (fpr[i+1] - fpr[i]) * (tpr[i+1] + tpr[i]) / 2",
+  "io": {
+    "inputs": [
+      {
+        "name": "y_true",
+        "type": "list[int]",
+        "description": "Binary labels {0, 1}"
+      },
+      {
+        "name": "y_scores",
+        "type": "list[float]",
+        "description": "Predicted scores"
+      }
+    ],
+    "output": {
+      "type": "float",
+      "description": "Area under ROC curve in [0, 1]"
+    },
+    "example": "roc_auc_score([0, 0, 1, 1], [0.1, 0.2, 0.8, 0.9]) -> 1.0"
+  },
+  "problemFile": "problems/E007.json",
+  "testFile": "tests/test_E007.py"
+}
